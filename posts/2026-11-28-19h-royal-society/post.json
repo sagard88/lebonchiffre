@@ -1,0 +1,61 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Sciences",
+  "publier_a": "2026-11-28T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "366 ans",
+      "phrase": "Le plus vieux club de science encore en activité.",
+      "contexte": "Il est né le 28 novembre 1660, après une conférence.",
+      "image": "wren.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Christopher Wren, par Godfrey Kneller, 1711, domaine public, via Wikimedia Commons",
+      "source": "Royal Society ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Tout commence par une conférence",
+      "paragraphes": [
+        "Le **28 novembre 1660**, à Londres, Christopher Wren, alors professeur d'astronomie au Gresham College, donne une conférence.",
+        "Après son exposé, des savants présents se réunissent et décident de fonder un « collège pour la promotion de l'apprentissage expérimental ».",
+        "C'est le début de la **Royal Society**, qui se présente aujourd'hui comme la plus ancienne académie scientifique encore en activité."
+      ],
+      "source": "Royal Society ; Wikipédia"
+    },
+    {
+      "type": "liste",
+      "titre": "De la réunion au titre royal",
+      "lignes": [
+        { "gauche": "1660", "droite": "Réunion au Gresham College, à Londres", "fort": true },
+        { "gauche": "1662", "droite": "Première charte royale" },
+        { "gauche": "2026", "droite": "366 ans plus tard, la société existe toujours" }
+      ],
+      "source": "Royal Society ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "« Ne croyez personne sur parole »",
+      "paragraphes": [
+        "La devise de la Royal Society, adoptée dans sa première charte en 1662, est **« Nullius in verba »**.",
+        "On la traduit par « ne croyez personne sur parole » : une affirmation se **teste par l'expérience**, quel que soit celui qui la porte.",
+        "C'est aussi la règle de ce compte : un chiffre ne se publie qu'après vérification."
+      ],
+      "source": "Royal Society"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Royal Society : histoire de la société (royalsociety.org)",
+        "Wikipédia : Royal Society",
+        "Wikimedia Commons : portrait de Christopher Wren"
+      ],
+      "question": "Quelle découverte aurait mérité d'être testée devant vous ?"
+    }
+  ],
+  "legende": {
+    "contexte": "366 ans : c'est l'âge de la Royal Society, née le 28 novembre 1660 à Londres après une conférence de Christopher Wren au Gresham College.\n\nSa devise, « Nullius in verba », signifie « ne croyez personne sur parole » : tester plutôt que croire. Elle se présente comme la plus ancienne académie scientifique encore en activité.\n\nQuelle découverte aurait mérité d'être testée devant vous ?\n\nSources : Royal Society, Wikipédia.",
+    "hashtags": ["sciences", "histoire", "royalsociety", "actu"]
+  }
+}
