@@ -1,0 +1,61 @@
+{
+  "accent": "jaune",
+  "style": "photo",
+  "rubrique": "Espace",
+  "publier_a": "2026-11-29T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "2 tours",
+      "phrase": "Le 29 novembre 1961, un chimpanzé en orbite.",
+      "contexte": "C'était une répétition avant les vols habités.",
+      "image": "enos.jpg",
+      "cadrage": "50% 25%",
+      "credit": "Photo : NASA, domaine public, via Wikimedia Commons",
+      "source": "NASA ; Smithsonian ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Un chimpanzé aux commandes d'une capsule",
+      "paragraphes": [
+        "Le **29 novembre 1961**, la NASA lance Enos depuis Cap Canaveral, en Floride, à bord de la capsule Mercury-Atlas 5.",
+        "Il doit faire **3 tours** de la Terre. Il en fera **2**.",
+        "Pendant le vol, Enos actionne des leviers en réponse à des lumières : la NASA veut savoir si un être vivant peut travailler en orbite."
+      ],
+      "source": "Smithsonian (Air and Space) ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Pourquoi le vol a été écourté",
+      "paragraphes": [
+        "En vol, la capsule **surchauffe** et un propulseur d'orientation tombe en panne.",
+        "Le système qui distribue de petites décharges électriques lors des tests se dérègle aussi : Enos en reçoit **à répétition**.",
+        "Malgré cela, il continue de travailler. La mission est raccourcie : **2 tours au lieu de 3**."
+      ],
+      "source": "Smithsonian (Air and Space) ; Wikipédia"
+    },
+    {
+      "type": "liste",
+      "titre": "Enos, de la fusée au retour",
+      "lignes": [
+        { "gauche": "29 nov. 1961", "droite": "Lancement, 2 orbites autour de la Terre", "fort": true },
+        { "gauche": "Même jour", "droite": "Récupéré en mer par le destroyer USS Stormes" },
+        { "gauche": "4 nov. 1962", "droite": "Mort d'une dysenterie, environ un an plus tard" }
+      ],
+      "source": "NASA via Wikimedia Commons ; Smithsonian ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Smithsonian National Air and Space Museum : « Enos, the forgotten chimp »",
+        "Wikipédia : Mercury-Atlas 5 et Enos (chimpanzé)",
+        "Wikimedia Commons : photo NASA d'Enos"
+      ],
+      "question": "Seriez-vous monté à bord à sa place ?"
+    }
+  ],
+  "legende": {
+    "contexte": "2 tours : le 29 novembre 1961, le chimpanzé Enos fait deux fois le tour de la Terre à bord d'une capsule Mercury, lancée depuis la Floride.\n\nLe vol devait compter 3 orbites. La capsule surchauffe et un propulseur tombe en panne : la mission est écourtée. Enos continue pourtant de travailler.\n\nSeriez-vous monté à bord à sa place ?\n\nSources : Smithsonian National Air and Space Museum, Wikipédia.\nPhoto : NASA, domaine public.",
+    "hashtags": ["espace", "histoire", "nasa", "actu"]
+  }
+}

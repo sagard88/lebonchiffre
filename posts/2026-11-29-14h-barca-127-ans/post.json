@@ -1,0 +1,62 @@
+{
+  "accent": "rose",
+  "style": "photo",
+  "rubrique": "Football",
+  "publier_a": "2026-11-29T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "127 ans",
+      "phrase": "Le FC Barcelone est né le 29 novembre 1899.",
+      "contexte": "Tout est parti d'une petite annonce.",
+      "image": "gamper.jpg",
+      "cadrage": "50% 15%",
+      "credit": "Joan Gamper, vers 1910, auteur inconnu, domaine public, via Wikimedia Commons",
+      "source": "FC Barcelone ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Une annonce dans un magazine",
+      "paragraphes": [
+        "Le **22 octobre 1899**, un Suisse installé à Barcelone, Hans Gamper, publie une annonce dans le magazine *Los Deportes*. Il cherche des joueurs pour fonder un club de football.",
+        "Le **29 novembre 1899**, une réunion se tient au Gimnasio Solé, une salle de sport de la ville. Le club est créé sous le nom de *Foot-Ball Club Barcelona*.",
+        "Walter Wild en devient le premier président. Gamper est le capitaine de l'équipe."
+      ],
+      "source": "FC Barcelone ; Wikipédia"
+    },
+    {
+      "type": "liste",
+      "titre": "Du petit club au géant",
+      "lignes": [
+        { "gauche": "22 oct. 1899", "droite": "Annonce de Gamper dans Los Deportes" },
+        { "gauche": "29 nov. 1899", "droite": "Réunion de fondation au Gimnasio Solé", "fort": true },
+        { "gauche": "1908", "droite": "Gamper devient président, pour éviter la disparition du club" },
+        { "gauche": "2026", "droite": "127 ans plus tard, le club existe toujours" }
+      ],
+      "source": "FC Barcelone ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Le fondateur n'était pas catalan",
+      "paragraphes": [
+        "Joan Gamper s'appelait en réalité **Hans Max Gamper**. Il est né le 22 novembre 1877 à Winterthur, en Suisse.",
+        "Il arrive à Barcelone en **1898**. Un an plus tard, il fonde le club dont il adoptera le prénom en version catalane : Joan."
+      ],
+      "source": "FC Barcelone ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "FC Barcelone : « 125 years since the ad in Los Deportes » (fcbarcelona.com)",
+        "FC Barcelone : « 1899-1909. Foundation and survival »",
+        "Wikipédia : FC Barcelona, Joan Gamper",
+        "Wikimedia Commons : portrait de Joan Gamper"
+      ],
+      "question": "Quel club mérite un jour une statue pour son fondateur ?"
+    }
+  ],
+  "legende": {
+    "contexte": "127 ans : le FC Barcelone est né le 29 novembre 1899, lors d'une réunion au Gimnasio Solé, à Barcelone.\n\nTout est parti d'une annonce publiée le 22 octobre 1899 dans le magazine Los Deportes par un jeune Suisse, Hans Gamper, devenu Joan en Catalogne. Il deviendra président du club en 1908.\n\nQuel club mérite un jour une statue pour son fondateur ?\n\nSources : FC Barcelone, Wikipédia.\nPhoto : domaine public, via Wikimedia Commons.",
+    "hashtags": ["football", "histoire", "fcbarcelona", "actu"]
+  }
+}
