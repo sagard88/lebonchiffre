@@ -1,0 +1,53 @@
+{
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Pôle Sud",
+  "publier_a": "2026-11-29T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "19 h",
+      "phrase": "Presque 19 heures pour le premier survol du pôle Sud.",
+      "contexte": "C'était le 29 novembre 1929.",
+      "image": "byrd.jpg",
+      "cadrage": "50% 10%",
+      "credit": "Richard E. Byrd, Harris & Ewing, domaine public, via Wikimedia Commons",
+      "source": "History.com ; Britannica"
+    },
+    {
+      "type": "texte",
+      "titre": "Un aller-retour depuis la base",
+      "paragraphes": [
+        "Le **29 novembre 1929**, l'Américain Richard Byrd est le premier à survoler le pôle Sud, avec un avion à trois moteurs, un Ford Trimotor.",
+        "Il est parti de **Little America**, sa base installée sur la banquise de l'Antarctique, et y est revenu après un aller-retour d'**environ 19 heures**.",
+        "Selon les sources, la durée exacte varie de 18 h 37 à 19 h : on retient donc « presque 19 heures »."
+      ],
+      "source": "History.com ; Britannica ; Polar Journal"
+    },
+    {
+      "type": "liste",
+      "titre": "Quatre hommes à bord",
+      "lignes": [
+        { "gauche": "Richard Byrd", "droite": "Chef de l'expédition", "fort": true },
+        { "gauche": "Bernt Balchen", "droite": "Pilote" },
+        { "gauche": "Harold June", "droite": "Copilote et radio" },
+        { "gauche": "Ashley McKinley", "droite": "Photographe" }
+      ],
+      "source": "History.com ; Polar Journal"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com : « Byrd flies over South Pole » (29 novembre)",
+        "Britannica : Richard E. Byrd",
+        "Polar Journal : Richard E. Byrd, vol vers le pôle Sud",
+        "Wikimedia Commons : portrait de Richard E. Byrd"
+      ],
+      "question": "Quel lieu inexploré rêveriez-vous de survoler ?"
+    }
+  ],
+  "legende": {
+    "contexte": "19 h : presque 19 heures pour le premier survol du pôle Sud, le 29 novembre 1929.\n\nL'Américain Richard Byrd et trois compagnons ont décollé de Little America, en Antarctique, à bord d'un Ford Trimotor. Selon les sources, l'aller-retour a duré de 18 h 37 à 19 h.\n\nQuel lieu inexploré rêveriez-vous de survoler ?\n\nSources : History.com, Britannica, Polar Journal.",
+    "hashtags": ["histoire", "antarctique", "polesud", "actu"]
+  }
+}
