@@ -1,0 +1,51 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Espace",
+  "publier_a": "2026-11-30T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "3,9 kg",
+      "phrase": "Une météorite a traversé un toit et touché une femme.",
+      "contexte": "C'était le 30 novembre 1954, en Alabama.",
+      "image": "meteorite.jpg",
+      "cadrage": "55% 30%",
+      "credit": "Kai NeSmith, CC BY 4.0, via Wikimedia Commons",
+      "source": "Encyclopedia of Alabama ; Alabama Museum of Natural History"
+    },
+    {
+      "type": "texte",
+      "titre": "Une sieste interrompue",
+      "paragraphes": [
+        "Le **30 novembre 1954**, en plein jour, un caillou de l'espace perce le toit d'une maison près de Sylacauga, en Alabama.",
+        "Il rebondit sur un poste de radio, puis frappe **Ann Hodges**, qui faisait la sieste sur son canapé. Elle est blessée à la hanche et à la main, sans gravité.",
+        "La pierre pèse environ **8,5 livres, soit 3,9 kg**, et a la taille d'un pamplemousse."
+      ],
+      "source": "Encyclopedia of Alabama ; Alabama Museum of Natural History"
+    },
+    {
+      "type": "texte",
+      "titre": "Qui a gardé la pierre ?",
+      "paragraphes": [
+        "La propriétaire de la maison, la bailleresse **Birdie Guy**, réclame la météorite. Après un accord privé, elle renonce à sa demande en faveur du couple Hodges.",
+        "En 1956, Ann Hodges donne la pierre à l'**Alabama Museum of Natural History**, où elle est exposée aujourd'hui.",
+        "Le musée la présente comme le seul cas authentifié d'un humain touché par une météorite."
+      ],
+      "source": "Encyclopedia of Alabama ; Alabama Museum of Natural History"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Encyclopedia of Alabama : Hodges Meteorite Strike (Sylacauga Aerolite)",
+        "Alabama Museum of Natural History : panneau d'exposition, Hodges Meteorite",
+        "Wikimedia Commons : photo de Kai NeSmith, CC BY 4.0"
+      ],
+      "question": "Auriez-vous gardé la pierre ou l'auriez-vous donnée à un musée ?"
+    }
+  ],
+  "legende": {
+    "contexte": "3,9 kg : le poids de la météorite qui a traversé le toit d'Ann Hodges, le 30 novembre 1954, en Alabama.\n\nElle faisait la sieste quand la pierre a rebondi sur la radio puis l'a touchée à la hanche. Elle n'a eu que des blessures légères. Le musée d'histoire naturelle de l'Alabama présente son cas comme le seul authentifié d'un humain touché par une météorite.\n\nQu'auriez-vous fait de la pierre ?\n\nSources : Encyclopedia of Alabama, Alabama Museum of Natural History. Photo : Kai NeSmith, CC BY 4.0.",
+    "hashtags": ["espace", "meteorite", "histoire", "alabama", "actu"]
+  }
+}

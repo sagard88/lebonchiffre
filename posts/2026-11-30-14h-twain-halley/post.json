@@ -1,0 +1,51 @@
+{
+  "accent": "orange",
+  "style": "photo",
+  "rubrique": "Histoire",
+  "publier_a": "2026-11-30T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "74 ans",
+      "phrase": "Twain est né et mort avec la comète de Halley.",
+      "contexte": "Il est né le 30 novembre 1835.",
+      "image": "twain.jpg",
+      "cadrage": "50% 0%",
+      "credit": "A. F. Bradley, 1907, domaine public, via Wikimedia Commons",
+      "source": "PBS NewsHour ; Snopes ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Une prédiction devenue célèbre",
+      "paragraphes": [
+        "Mark Twain, de son vrai nom Samuel Clemens, naît le **30 novembre 1835**, dans le Missouri, aux États-Unis.",
+        "En 1909, il déclare : « Je suis arrivé avec la comète de Halley en 1835 ; elle revient l'an prochain, et je compte partir avec elle. »",
+        "Il meurt le **21 avril 1910**, dans le Connecticut, à l'âge de **74 ans**, l'année du retour de la comète."
+      ],
+      "source": "PBS NewsHour ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Une coïncidence à nuancer",
+      "paragraphes": [
+        "La comète de Halley n'était pas à son point le plus proche de la Terre les jours exacts de sa naissance et de sa mort.",
+        "La comète est pourtant bien passée près de la Terre en **1835**, puis en **1910** : ce sont les deux années que Twain citait dans sa prédiction."
+      ],
+      "source": "Snopes ; PBS NewsHour"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "PBS NewsHour : Mark Twain's weird but perfect ending",
+        "Snopes : Mark Twain and Halley's Comet",
+        "Wikipédia : Mark Twain",
+        "Wikimedia Commons : portrait par A. F. Bradley, 1907"
+      ],
+      "question": "Quelle citation de Mark Twain préférez-vous ?"
+    }
+  ],
+  "legende": {
+    "contexte": "74 ans : l'âge de Mark Twain à sa mort, le 21 avril 1910, l'année du retour de la comète de Halley.\n\nNé le 30 novembre 1835, il avait annoncé en 1909 qu'il était arrivé avec la comète et comptait repartir avec elle. La coïncidence est célèbre, même si la comète n'était pas à son point le plus proche de la Terre ces jours-là.\n\nQuelle citation de Mark Twain préférez-vous ?\n\nSources : PBS NewsHour, Snopes, Wikipédia.",
+    "hashtags": ["histoire", "marktwain", "comete", "litterature", "actu"]
+  }
+}
