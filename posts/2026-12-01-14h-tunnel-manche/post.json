@@ -1,0 +1,41 @@
+{
+  "accent": "turquoise",
+  "style": "photo",
+  "rubrique": "Tunnel sous la Manche",
+  "publier_a": "2026-12-01T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "38 km",
+      "phrase": "De tunnel sous la mer entre la France et l'Angleterre.",
+      "contexte": "Les deux équipes se sont rejointes le 1er décembre 1990.",
+      "image": "tbm.jpg",
+      "cadrage": "50% 40%",
+      "credit": "Tunnelier exposé à Folkestone en 1992, Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons",
+      "source": "Wikipédia ; History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "Le jour où l'on a ouvert le dernier mur de roche",
+      "paragraphes": [
+        "Le **1er décembre 1990**, sous la Manche, le Britannique Graham Fagg et le Français Philippe Cozette se retrouvent : le tunnel de service est enfin relié des deux côtés.",
+        "Le tunnel fait **50 km** au total, dont **environ 38 km sous la mer**.",
+        "Il a été inauguré le **6 mai 1994**, près de quatre ans après la jonction."
+      ],
+      "source": "Wikipédia ; History.com"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia (français) : Tunnel sous la Manche",
+        "Wikipédia (anglais) : Channel Tunnel",
+        "History.com : Chunnel makes breakthrough (1er décembre 1990)"
+      ],
+      "question": "Avez-vous déjà traversé la Manche en train ?"
+    }
+  ],
+  "legende": {
+    "contexte": "38 km : la partie du tunnel sous la Manche qui passe sous la mer, sur environ 50 km au total.\n\nLe 1er décembre 1990, le Britannique Graham Fagg et le Français Philippe Cozette se sont retrouvés sous la mer : le tunnel de service était relié. Le tunnel a été inauguré le 6 mai 1994.\n\nAvez-vous déjà traversé la Manche en train ?\n\nSources : Wikipédia, History.com.",
+    "hashtags": ["histoire", "actu", "tunnelsouslamanche", "ingenierie"]
+  }
+}
