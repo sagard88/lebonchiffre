@@ -1,0 +1,65 @@
+{
+  "accent": "rouge",
+  "style": "photo",
+  "rubrique": "Dette de la France",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "119 %",
+      "phrase": "Dette de la France fin juin 2026, part du PIB.",
+      "contexte": "Seules la Grèce et l'Italie font pire.",
+      "image": "bercy.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Ministère de l'Économie à Bercy, Arthur Weidmann, CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "Insee ; Eurostat"
+    },
+    {
+      "type": "texte",
+      "titre": "Ce que veut dire 119 % du PIB",
+      "paragraphes": [
+        "Fin juin 2026, la dette publique française atteint **3 595,5 milliards d'euros**, soit **119,0 %** du PIB, c'est-à-dire de toute la richesse produite en un an.",
+        "Elle a augmenté de **59,6 Md€** en trois mois : environ **650 millions d'euros de plus chaque jour**.",
+        "Trois mois plus tôt, fin mars 2026, elle représentait 117,5 % du PIB."
+      ],
+      "source": "Insee, 29 septembre 2026"
+    },
+    {
+      "type": "graphique",
+      "titre": "La France est la 3e plus endettée de l'Union",
+      "unite": "Dette publique, en % du PIB, fin juin 2026",
+      "sens": "horizontal",
+      "barres": [
+        { "label": "Grèce", "valeur": 140.8, "affiche": "140,8" },
+        { "label": "Italie", "valeur": 139.9, "affiche": "139,9" },
+        { "label": "France", "valeur": 119.1, "affiche": "119,1", "jour": true },
+        { "label": "Espagne", "valeur": 101.4, "affiche": "101,4" },
+        { "label": "Zone euro", "valeur": 88.8, "affiche": "88,8" },
+        { "label": "Union européenne", "valeur": 82.9, "affiche": "82,9" }
+      ],
+      "source": "Eurostat, 21 octobre 2026 ; Banco de España (Espagne)"
+    },
+    {
+      "type": "texte",
+      "titre": "Un écart qui se resserre en haut du classement",
+      "paragraphes": [
+        "Entre la Grèce et l'Italie, il ne reste que **0,9 point** d'écart : l'Italie a gagné 1,3 point sur le seul 2e trimestre 2026.",
+        "La France se situe à **30 points de la zone euro** (88,8 %), l'écart entre 119,1 % et 88,8 %.",
+        "L'Allemagne n'est pas dans le graphique : son chiffre de fin juin 2026 n'est pas confirmé. Fin 2025, elle était à **62,8 %** du PIB."
+      ],
+      "source": "Eurostat ; Euronews"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Insee : dette trimestrielle de Maastricht, 2e trimestre 2026 (29 septembre 2026)",
+        "Eurostat : dette publique, 2e trimestre 2026 (21 octobre 2026), via Euronews et Eunews",
+        "Banco de España : dette des administrations publiques, 2e trimestre 2026"
+      ],
+      "question": "Une dette élevée vous inquiète-t-elle pour l'avenir ?"
+    }
+  ],
+  "legende": {
+    "contexte": "119 % : la dette publique de la France représente 119 % du PIB fin juin 2026, soit 3 595,5 milliards d'euros (Insee).\n\nSeules la Grèce (140,8 %) et l'Italie (139,9 %) sont plus endettées dans l'Union européenne ; la zone euro est à 88,8 % (Eurostat). La dette française a augmenté de 59,6 milliards d'euros en trois mois.\n\nUne dette élevée vous inquiète-t-elle pour l'avenir ?\n\nSources : Insee, Eurostat, Banco de España.",
+    "hashtags": ["dette", "actu", "economie", "france", "europe"]
+  }
+}
