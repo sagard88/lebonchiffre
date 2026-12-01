@@ -1,0 +1,42 @@
+{
+  "accent": "orange",
+  "style": "photo",
+  "rubrique": "Costa Rica",
+  "publier_a": "2026-12-01T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "78 ans",
+      "phrase": "Sans armée : le Costa Rica l'a supprimée en 1948.",
+      "contexte": "Sa caserne est devenue un musée.",
+      "image": "bellavista.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Ancien cuartel Bellavista, aujourd'hui Musée national du Costa Rica. Photo : Mariordo, CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "Tico Times ; CNN en Español"
+    },
+    {
+      "type": "texte",
+      "titre": "Un coup de masse sur le mur d'une caserne",
+      "paragraphes": [
+        "Le **1er décembre 1948**, José Figueres, qui dirige alors le gouvernement provisoire, frappe symboliquement un mur de la caserne Bellavista, à San José, avec une masse.",
+        "Le Costa Rica met fin à son armée. La sécurité du pays est confiée à une **garde civile**.",
+        "La caserne est devenue le **Musée national** du pays. Le pays commémore ce jour chaque 1er décembre.",
+        "De 1948 à 2026, cela fait **78 ans** sans armée permanente."
+      ],
+      "source": "Tico Times ; Harvard DRCLAS"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Tico Times : « Dec. 1, 1948: Costa Rica's peaceful revolution » (1er décembre 2023)",
+        "CNN en Español : Costa Rica, 75 ans sans armée (1er décembre 2023)",
+        "Harvard DRCLAS : « From Barracks to Museum »"
+      ],
+      "question": "Un pays peut-il vraiment se passer d'armée ?"
+    }
+  ],
+  "legende": {
+    "contexte": "78 ans sans armée : le Costa Rica l'a supprimée le 1er décembre 1948.\n\nCe jour-là, José Figueres, à la tête du gouvernement provisoire, a symboliquement frappé d'un coup de masse un mur de la caserne Bellavista, à San José. Le bâtiment abrite aujourd'hui le Musée national, et la sécurité du pays est confiée à une garde civile.\n\nUn pays peut-il vraiment se passer d'armée ?\n\nSources : Tico Times, CNN en Español, Harvard DRCLAS.",
+    "hashtags": ["histoire", "actu", "costarica", "paix"]
+  }
+}
