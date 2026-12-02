@@ -1,0 +1,42 @@
+{
+  "accent": "rose",
+  "style": "photo",
+  "rubrique": "Cœur artificiel",
+  "publier_a": "2026-12-02T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "112",
+      "phrase": "Jours de survie du premier receveur d'un cœur artificiel.",
+      "contexte": "Posé le 2 décembre 1982, relié à une machine.",
+      "image": "coeur.jpg",
+      "cadrage": "50% 70%",
+      "credit": "Prototype du cœur artificiel Jarvik-7, National Museum of American History. Photo : Votpuske, CC BY 4.0, via Wikimedia Commons",
+      "source": "Smithsonian ; History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "Le premier homme à recevoir un cœur artificiel",
+      "paragraphes": [
+        "Le **2 décembre 1982**, l'Américain Barney Clark devient le premier receveur d'un cœur artificiel, un modèle appelé **Jarvik-7**, implanté à l'université de l'Utah.",
+        "Il survit **112 jours** avec cet appareil, selon les sources, et meurt au printemps 1983.",
+        "Ce cœur ne fonctionnait pas seul : un tuyau le reliait à un **gros compresseur d'air**, dont Barney Clark ne pouvait pas s'éloigner.",
+        "Son cas a ouvert la voie aux cœurs artificiels suivants, qui ont eux aussi été implantés à des patients."
+      ],
+      "source": "Smithsonian ; Université de l'Utah"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Smithsonian Magazine : « Remembering Barney Clark »",
+        "History.com : « Artificial heart patient dies »",
+        "Université de l'Utah : « First artificial heart, 30 years later »"
+      ],
+      "question": "Accepteriez-vous de vivre relié à une machine pour gagner du temps ?"
+    }
+  ],
+  "legende": {
+    "contexte": "112 jours : la durée de vie de Barney Clark avec le premier cœur artificiel, implanté le 2 décembre 1982.\n\nLe Jarvik-7 lui a été posé à l'université de l'Utah. Il restait relié à un gros compresseur d'air et n'a pas pu s'en éloigner. Il est mort au printemps 1983.\n\nAccepteriez-vous de vivre relié à une machine pour gagner du temps ?\n\nSources : Smithsonian Magazine, History.com, Université de l'Utah.",
+    "hashtags": ["sante", "actu", "histoire", "science"]
+  }
+}

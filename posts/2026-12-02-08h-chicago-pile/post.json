@@ -1,0 +1,51 @@
+{
+  "accent": "bleu",
+  "rubrique": "Nucléaire",
+  "publier_a": "2026-12-02T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "0,5 W",
+      "phrase": "La puissance du premier réacteur nucléaire, le 2 décembre 1942.",
+      "contexte": "À peine de quoi alimenter une petite ampoule.",
+      "image": "pile.jpg",
+      "credit": "Dessin du réacteur Chicago Pile-1 par Melvin A. Miller, Argonne National Laboratory, domaine public, via Wikimedia Commons",
+      "source": "Wikipédia ; NOVA (PBS)"
+    },
+    {
+      "type": "texte",
+      "titre": "Un tas de graphite sous les gradins d'un stade",
+      "paragraphes": [
+        "Le **2 décembre 1942**, à Chicago, l'équipe d'Enrico Fermi réussit la première réaction nucléaire en chaîne **entretenue** par l'être humain.",
+        "L'expérience a lieu dans une salle de squash, sous les tribunes du stade universitaire Stagg Field.",
+        "Le réacteur, appelé Chicago Pile-1, est un empilement de blocs de **graphite** et d'**uranium** haut d'environ 6 mètres. Il ne produit qu'environ **0,5 watt**.",
+        "C'est le point de départ de toute l'énergie nucléaire, civile comme militaire."
+      ],
+      "source": "Wikipédia ; Université de Chicago"
+    },
+    {
+      "type": "chiffres",
+      "titre": "L'expérience en trois chiffres",
+      "chiffres": [
+        { "valeur": "49", "texte": "scientifiques assistent à l'expérience, le 2 décembre 1942." },
+        { "valeur": "6 m", "texte": "de hauteur pour l'empilement de graphite et d'uranium (20 pieds)." },
+        { "valeur": "0,5 W", "texte": "de puissance : beaucoup moins qu'une ampoule de salon." }
+      ],
+      "source": "Argonne ; Université de Chicago ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia : « Chicago Pile-1 »",
+        "Université de Chicago : « First nuclear reactor explained »",
+        "Argonne National Laboratory : « 7 things you might not know about the world's first nuclear reactor »",
+        "NOVA (PBS) : « First nuclear chain reaction changed the world 75 years ago today »"
+      ],
+      "question": "Auriez-vous imaginé que tout a commencé à 0,5 watt ?"
+    }
+  ],
+  "legende": {
+    "contexte": "0,5 W : la puissance du premier réacteur nucléaire, le 2 décembre 1942.\n\nCe jour-là, à Chicago, l'équipe d'Enrico Fermi a réussi la première réaction nucléaire en chaîne entretenue, dans une salle de squash sous les tribunes d'un stade. 49 scientifiques assistaient à l'expérience, et le réacteur, un empilement d'environ 6 mètres de graphite et d'uranium, ne produisait qu'environ 0,5 watt.\n\nAuriez-vous imaginé que tout a commencé à 0,5 watt ?\n\nSources : Wikipédia, Université de Chicago, Argonne National Laboratory, NOVA (PBS).",
+    "hashtags": ["science", "actu", "nucleaire", "histoire"]
+  }
+}
