@@ -1,0 +1,51 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Émirats arabes unis",
+  "publier_a": "2026-12-02T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "55 ans",
+      "phrase": "Les Émirats arabes unis fêtent leur naissance, le 2 décembre.",
+      "contexte": "Au départ, ils étaient six.",
+      "image": "union.jpg",
+      "credit": "Les dirigeants de la fédération à Union House, Dubaï, le 2 décembre 1971. Photo : Noor Ali Rashid, domaine public, via Wikimedia Commons",
+      "source": "History.com ; Gulf News"
+    },
+    {
+      "type": "texte",
+      "titre": "Un pays né de six émirats, puis de sept",
+      "paragraphes": [
+        "Le **2 décembre 1971**, six émirats du Golfe proclament leur union : **Abu Dhabi, Dubaï, Charjah, Ajman, Fujaïrah et Oumm al-Qaïwaïn**.",
+        "Ils forment un seul pays indépendant, les Émirats arabes unis. Le 2 décembre 2026, cela fait donc **55 ans**.",
+        "Le septième émirat, **Ras el-Khaïmah**, n'était pas là ce jour-là. Il a rejoint la fédération en **février 1972**, quelques semaines plus tard.",
+        "Le pays compte aujourd'hui sept émirats, et le 2 décembre est sa fête nationale."
+      ],
+      "source": "History.com ; Gulf News"
+    },
+    {
+      "type": "liste",
+      "titre": "De six à sept émirats en quelques semaines",
+      "lignes": [
+        { "gauche": "2 décembre 1971", "droite": "Six émirats proclament l'union", "fort": true },
+        { "gauche": "Février 1972", "droite": "Ras el-Khaïmah rejoint la fédération" },
+        { "gauche": "2 décembre 2026", "droite": "55 ans après la proclamation" }
+      ],
+      "source": "History.com ; Gulf News"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com : « United Arab Emirates is formed », 2 décembre",
+        "Gulf News : « UAE National Day: 7 key facts about how the UAE was formed »",
+        "Wikimedia Commons : photo de Noor Ali Rashid, domaine public"
+      ],
+      "question": "Connaissiez-vous la date de naissance des Émirats arabes unis ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 2 décembre 1971, six émirats du Golfe (Abu Dhabi, Dubaï, Charjah, Ajman, Fujaïrah et Oumm al-Qaïwaïn) proclament leur union et créent les Émirats arabes unis. Cela fait 55 ans aujourd'hui.\n\nLe septième émirat, Ras el-Khaïmah, a rejoint la fédération en février 1972, quelques semaines plus tard. Le 2 décembre est la fête nationale du pays.",
+    "hashtags": ["emiratsarabesunis", "actu", "histoire", "dubai"]
+  }
+}
