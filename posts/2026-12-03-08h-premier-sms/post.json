@@ -1,0 +1,50 @@
+{
+  "accent": "jaune",
+  "style": "photo",
+  "rubrique": "Premier SMS",
+  "publier_a": "2026-12-03T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "15",
+      "phrase": "Caractères : le premier SMS, envoyé le 3 décembre 1992.",
+      "contexte": "Il disait simplement « Merry Christmas ».",
+      "image": "nokia.jpg",
+      "cadrage": "50% 15%",
+      "credit": "Un Nokia 1011 (1993), téléphone de la même époque, pas celui du premier SMS. Photo : Jkbw, CC BY 3.0, via Wikimedia Commons",
+      "source": "Vodafone ; History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "Un message de vœux envoyé depuis un ordinateur",
+      "paragraphes": [
+        "Le **3 décembre 1992**, Neil Papworth, ingénieur de **22 ans**, envoie « Merry Christmas » (« Joyeux Noël ») au réseau britannique Vodafone.",
+        "Le message est tapé sur un **ordinateur**, pas sur un téléphone. Il arrive sur le mobile de **Richard Jarvis**, un responsable de Vodafone, qui participe à une fête de fin d'année.",
+        "« Merry Christmas » fait **15 caractères**, espace compris. C'est le tout premier SMS de l'histoire selon Vodafone."
+      ],
+      "source": "Vodafone ; History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "Les premiers SMS étaient limités à 160 caractères",
+      "paragraphes": [
+        "Un SMS (« Short Message Service », service de messages courts) ne pouvait pas dépasser **160 caractères**.",
+        "Ce premier message en utilisait donc **moins d'un dixième** : 15 caractères sur 160 possibles."
+      ],
+      "source": "Vodafone ; History.com"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Vodafone, « 25 ans du SMS », 4 décembre 2017",
+        "History.com, « First SMS text message sent »",
+        "IET, « How a Christmas greeting changed the world »"
+      ],
+      "question": "Quel est le plus ancien SMS que vous ayez gardé ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 3 décembre 1992, un ingénieur de 22 ans envoie le premier SMS de l'histoire : « Merry Christmas », 15 caractères, tapés sur un ordinateur.\n\nIl arrive sur le téléphone d'un responsable de Vodafone. À l'époque, un SMS ne dépassait pas 160 caractères.",
+    "hashtags": ["sms", "actu", "histoire", "technologie"]
+  }
+}

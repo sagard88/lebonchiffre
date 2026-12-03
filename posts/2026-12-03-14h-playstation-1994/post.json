@@ -1,0 +1,40 @@
+{
+  "accent": "turquoise",
+  "style": "photo",
+  "rubrique": "PlayStation",
+  "publier_a": "2026-12-03T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "100 M",
+      "phrase": "De consoles : la première PlayStation a franchi ce cap.",
+      "contexte": "Sortie au Japon le 3 décembre 1994.",
+      "image": "ps1.jpg",
+      "cadrage": "46% 30%",
+      "credit": "Photo : Evan-Amos, domaine public, via Wikimedia Commons",
+      "source": "PlayStation Blog ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "La première console à dépasser 100 millions",
+      "paragraphes": [
+        "La première PlayStation est sortie au **Japon le 3 décembre 1994**, il y a 32 ans.",
+        "Selon Sony, **100 000 exemplaires** se sont vendus le jour même, au Japon.",
+        "Elle est devenue la **première console de salon à dépasser 100 millions d'exemplaires** vendus dans le monde."
+      ],
+      "source": "PlayStation Blog ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "PlayStation Blog, « Celebrating 25 Years of Play », 2 décembre 2019",
+        "Wikipédia, « PlayStation (console) »"
+      ],
+      "question": "Quel a été votre premier jeu PlayStation ?"
+    }
+  ],
+  "legende": {
+    "contexte": "La première PlayStation est sortie au Japon le 3 décembre 1994. Elle s'est vendue à 100 000 exemplaires dès le premier jour, selon Sony.\n\nElle est devenue la première console de salon à dépasser 100 millions d'exemplaires vendus.",
+    "hashtags": ["playstation", "actu", "jeuxvideo", "sony"]
+  }
+}
