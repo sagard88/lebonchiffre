@@ -1,0 +1,42 @@
+{
+  "accent": "orange",
+  "style": "photo",
+  "rubrique": "Greffe du cœur",
+  "publier_a": "2026-12-03T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "18 jours",
+      "phrase": "Après la toute première greffe du cœur.",
+      "contexte": "Le 3 décembre 1967, au Cap.",
+      "image": "barnard.jpg",
+      "cadrage": "50% 45%",
+      "credit": "Photo : Ron Kroon / Anefo, Nationaal Archief, CC0, via Wikimedia Commons (le chirurgien Christiaan Barnard en 1968)",
+      "source": "History.com ; Britannica"
+    },
+    {
+      "type": "texte",
+      "titre": "La première greffe du cœur entre deux humains",
+      "paragraphes": [
+        "Le **3 décembre 1967**, il y a 59 ans, le chirurgien sud-africain **Christiaan Barnard** greffe un cœur humain à l'hôpital Groote Schuur, au Cap.",
+        "Le patient, **Louis Washkansky**, souffrait d'une maladie du cœur arrivée à un stade terminal. Le cœur venait d'une femme morte dans un accident de la route.",
+        "Washkansky a vécu **18 jours** avec son nouveau cœur. Il est mort d'une pneumonie.",
+        "Le cœur greffé battait encore bien : c'est une infection qui l'a emporté."
+      ],
+      "source": "History.com ; Britannica ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com, « First human heart transplant », 3 décembre 1967",
+        "Britannica, « Christiaan Barnard »",
+        "Wikipédia, « Louis Washkansky »"
+      ],
+      "question": "Seriez-vous prêt à donner vos organes ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 3 décembre 1967, au Cap (Afrique du Sud), le chirurgien Christiaan Barnard réalise la première greffe du cœur entre deux humains.\n\nLe patient, Louis Washkansky, a vécu 18 jours avec son nouveau cœur avant de mourir d'une pneumonie, selon les sources.",
+    "hashtags": ["greffe", "actu", "histoire", "medecine"]
+  }
+}
