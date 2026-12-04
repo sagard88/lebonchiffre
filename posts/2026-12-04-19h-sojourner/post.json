@@ -1,0 +1,40 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Mars",
+  "publier_a": "2026-12-04T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "83 jours",
+      "phrase": "Sur Mars, pour un robot prévu pour 7 jours.",
+      "contexte": "Sojourner a vécu bien plus longtemps que prévu.",
+      "image": "sojourner.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Image : NASA/JPL",
+      "source": "NASA/JPL ; USGS"
+    },
+    {
+      "type": "texte",
+      "titre": "Le premier robot à rouler sur Mars a tenu près de 12 fois plus que prévu",
+      "paragraphes": [
+        "La mission **Mars Pathfinder** a décollé le **4 décembre 1996**. Elle s'est posée sur Mars le **4 juillet 1997**.",
+        "À son bord, le petit robot **Sojourner**. Il était conçu pour fonctionner **7 sols**, c'est-à-dire 7 jours martiens, et peut-être jusqu'à 30.",
+        "Il a finalement exploré le sol martien pendant **83 sols**, soit 83 jours martiens. Un jour martien dure un peu plus de 24 heures."
+      ],
+      "source": "NASA/JPL ; USGS"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NASA/JPL, « Mars Pathfinder & Sojourner Rover »",
+        "USGS Astrogeology, « A month in history: the first rover to rove on Mars »"
+      ],
+      "question": "Quel objet vous a déjà tenu bien plus longtemps que prévu ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 4 décembre 1996, la NASA lançait Mars Pathfinder. Son petit robot Sojourner, posé sur Mars le 4 juillet 1997, était conçu pour 7 jours martiens (sols), peut-être 30.\n\nIl en a tenu 83. Un sol dure un peu plus de 24 heures.",
+    "hashtags": ["mars", "actu", "nasa", "espace"]
+  }
+}
