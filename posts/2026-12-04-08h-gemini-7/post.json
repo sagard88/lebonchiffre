@@ -1,0 +1,41 @@
+{
+  "accent": "rouge",
+  "style": "photo",
+  "rubrique": "Espace",
+  "publier_a": "2026-12-04T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "13 jours",
+      "phrase": "Dans l'espace : Gemini 7 décollait le 4 décembre 1965.",
+      "contexte": "Un record de durée qui a tenu 5 ans.",
+      "image": "gemini7.jpg",
+      "cadrage": "50% 40%",
+      "credit": "Photo : NASA (domaine public), via Wikimedia Commons",
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Deux astronautes, une cabine minuscule",
+      "paragraphes": [
+        "Le **4 décembre 1965**, Frank Borman et Jim Lovell décollent du cap Canaveral à bord de Gemini 7.",
+        "Ils reviennent le 18 décembre, après **13 jours, 18 heures et 35 minutes** de vol et 206 tours de la Terre.",
+        "Ce fut le **vol spatial le plus long** jusqu'en juin 1970, avec la mission soviétique Soyuz 9.",
+        "Le 15 décembre, ils ont retrouvé en orbite Gemini 6A : la photo de couverture a été prise depuis cet autre vaisseau."
+      ],
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NASA, page de la mission Gemini VII",
+        "Wikipédia, « Gemini 7 »"
+      ],
+      "question": "Auriez-vous tenu 13 jours dans une cabine si petite ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 4 décembre 1965, Gemini 7 décollait avec deux astronautes, Frank Borman et Jim Lovell. Ils sont restés 13 jours, 18 heures et 35 minutes dans l'espace.\n\nCe fut le vol spatial le plus long jusqu'en juin 1970. Le 15 décembre, ils ont retrouvé en orbite le vaisseau Gemini 6A.",
+    "hashtags": ["espace", "actu", "nasa", "histoire"]
+  }
+}

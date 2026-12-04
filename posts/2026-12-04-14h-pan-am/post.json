@@ -1,0 +1,40 @@
+{
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Aviation",
+  "publier_a": "2026-12-04T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "64 ans",
+      "phrase": "De vols : Pan Am s'arrêtait le 4 décembre 1991.",
+      "contexte": "Une compagnie devenue légendaire.",
+      "image": "panam.jpg",
+      "cadrage": "50% 40%",
+      "credit": "Photo : Paul Seymour, CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "Britannica ; Gulf News"
+    },
+    {
+      "type": "texte",
+      "titre": "La fin d'une compagnie mythique",
+      "paragraphes": [
+        "Pan American World Airways, ou **Pan Am**, a été fondée en **1927**, aux États-Unis.",
+        "Elle a cessé toutes ses activités le **4 décembre 1991**, après une faillite : **64 ans** de service.",
+        "Les Boeing 747 de la compagnie, comme celui de la photo, ont longtemps symbolisé les voyages intercontinentaux."
+      ],
+      "source": "Britannica ; Gulf News"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Britannica, « Pan American World Airways, Inc. »",
+        "Gulf News, « December 4, 1991: Pan Am shuts down »"
+      ],
+      "question": "Avez-vous déjà volé sur une compagnie qui n'existe plus ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 4 décembre 1991, la compagnie américaine Pan Am cessait toute activité, après 64 ans de service. Elle avait été fondée en 1927.\n\nSes Boeing 747 ont longtemps symbolisé les voyages intercontinentaux.",
+    "hashtags": ["aviation", "actu", "panam", "histoire"]
+  }
+}
