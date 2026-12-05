@@ -1,0 +1,42 @@
+{
+  "accent": "turquoise",
+  "style": "photo",
+  "rubrique": "Pollution",
+  "publier_a": "2026-12-05T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "12 000",
+      "phrase": "morts estimés après le grand smog de Londres de 1952.",
+      "contexte": "Il a commencé le 5 décembre.",
+      "image": "smog.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Photo : N T Stobbs, CC BY-SA 2.0",
+      "source": "London Museum ; Étude PMC, 2012"
+    },
+    {
+      "type": "texte",
+      "titre": "Un brouillard de fumée de charbon a paralysé Londres cinq jours",
+      "paragraphes": [
+        "Le **5 décembre 1952**, un épais brouillard mêlé à la fumée du charbon s'installe sur Londres. Il dure **cinq jours**, jusqu'au 9 décembre.",
+        "À l'époque, les autorités comptent environ **4 000 morts**.",
+        "Des analyses faites ensuite estiment à environ **12 000** le nombre de décès en excès, de décembre 1952 à février 1953.",
+        "Les chiffres varient selon les études : certaines parlent de 6 000 à 12 000 morts."
+      ],
+      "source": "History.com ; London Museum ; Étude PMC, 2012"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "London Museum, « Five days of pollution which killed 12,000 »",
+        "History.com, « Smog kills thousands in England »",
+        "Étude publiée sur PubMed Central (PMC), 2012"
+      ],
+      "question": "Respirez-vous un air que vous trouvez de bonne qualité chez vous ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 5 décembre 1952, un brouillard mêlé à la fumée du charbon s'abat sur Londres pour cinq jours. Les autorités comptent alors environ 4 000 morts.\n\nDes analyses faites ensuite estiment à environ 12 000 le nombre de décès en excès de décembre 1952 à février 1953. Les estimations varient selon les études.",
+    "hashtags": ["histoire", "actu", "pollution", "londres"]
+  }
+}
