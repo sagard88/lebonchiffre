@@ -1,0 +1,41 @@
+{
+  "accent": "violet",
+  "style": "photo",
+  "rubrique": "Mystère",
+  "publier_a": "2026-12-05T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "27",
+      "phrase": "Hommes disparus avec le Vol 19, le 5 décembre 1945.",
+      "contexte": "Six avions partis, aucun retour.",
+      "image": "avenger.jpg",
+      "cadrage": "50% 40%",
+      "credit": "Photo : US Navy, domaine public (avions de la même famille, 1945)",
+      "source": "History.com ; US Navy"
+    },
+    {
+      "type": "texte",
+      "titre": "Le Vol 19 : cinq avions, puis un sixième parti à leur recherche",
+      "paragraphes": [
+        "Le **5 décembre 1945**, cinq bombardiers Avenger de la marine américaine décollent de Fort Lauderdale, en Floride, pour un vol d'entraînement. À bord : **14 hommes**.",
+        "Le chef de l'escadrille signale des **pannes de compas**. Les avions ne reviennent jamais.",
+        "Un hydravion de secours, le Mariner, part à leur recherche avec **13 hommes**. Lui non plus ne revient pas.",
+        "Au total : **6 avions** et **27 hommes** disparus. Cette affaire a nourri la légende du triangle des Bermudes."
+      ],
+      "source": "History.com ; US Navy"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com, « Aircraft squadron lost in the Bermuda Triangle »",
+        "US Navy, Naval History and Heritage Command, « The Disappearance of Flight 19 and Training 49 »"
+      ],
+      "question": "Mystère ou simple erreur de navigation : qu'en pensez-vous ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 5 décembre 1945, cinq bombardiers Avenger de la marine américaine décollent de Floride pour un vol d'entraînement, avec 14 hommes à bord. Ils ne reviennent pas.\n\nUn hydravion Mariner, parti à leur recherche avec 13 hommes, disparaît aussi. Au total : 6 avions et 27 hommes.\n\nLa photo montre des avions de la même famille en 1945, pas ceux du Vol 19.",
+    "hashtags": ["histoire", "actu", "vol19", "bermudes"]
+  }
+}

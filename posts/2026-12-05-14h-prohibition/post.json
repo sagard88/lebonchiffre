@@ -1,0 +1,41 @@
+{
+  "accent": "rose",
+  "style": "photo",
+  "rubrique": "Prohibition",
+  "publier_a": "2026-12-05T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "36e État",
+      "phrase": "Le 5 décembre 1933, l'Utah met fin à la Prohibition.",
+      "contexte": "Il fallait les trois quarts des États.",
+      "image": "prohibition.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Photo : archives américaines, domaine public",
+      "source": "History.com ; National Constitution Center"
+    },
+    {
+      "type": "texte",
+      "titre": "Il a fallu 36 États sur 48 pour rendre l'alcool légal",
+      "paragraphes": [
+        "La Prohibition, qui interdisait de fabriquer et de vendre de l'alcool, était entrée en vigueur le **17 janvier 1920**.",
+        "Le **5 décembre 1933**, la Pennsylvanie, l'Ohio puis l'**Utah** approuvent le 21e amendement. L'Utah est le **36e État** : le seuil des trois quarts est atteint.",
+        "Détail étonnant : cet amendement a été ratifié par des **conventions d'États**, et non par leurs parlements.",
+        "Chaque État gardait ensuite la main sur l'alcool. Le dernier État « sec », le Mississippi, n'a levé sa Prohibition qu'en **1966**."
+      ],
+      "source": "History.com ; National Constitution Center"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com, « Prohibition ends »",
+        "National Constitution Center, « Five interesting facts about Prohibition's end in 1933 »"
+      ],
+      "question": "Quelle loi vous semble disparaître un jour, comme la Prohibition ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 5 décembre 1933, l'Utah devient le 36e État à approuver le 21e amendement. Les trois quarts des États sont atteints : la Prohibition prend fin aux États-Unis.\n\nElle était en vigueur depuis le 17 janvier 1920. Le Mississippi, dernier État « sec », n'a levé sa propre interdiction qu'en 1966.",
+    "hashtags": ["histoire", "actu", "prohibition", "etatsunis"]
+  }
+}
