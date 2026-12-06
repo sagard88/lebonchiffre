@@ -1,0 +1,41 @@
+{
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Washington Monument",
+  "publier_a": "2026-12-06T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "36 ans",
+      "phrase": "pour bâtir le Washington Monument, achevé le 6 décembre 1884.",
+      "contexte": "Son sommet est en aluminium.",
+      "image": "monument.jpg",
+      "cadrage": "50% 15%",
+      "credit": "Photo : APK, CC BY 4.0",
+      "source": "National Park Service ; National Archives"
+    },
+    {
+      "type": "texte",
+      "titre": "Un chantier de 36 ans, couronné par un métal rare",
+      "paragraphes": [
+        "La première pierre est posée le **4 juillet 1848**. Le chantier s'arrête, puis reprend, et s'achève le **6 décembre 1884**.",
+        "Ce jour-là, on place au sommet une pyramide d'**aluminium de 100 onces** (environ 2,8 kg), haute de 8,9 pouces (environ 23 cm). À l'époque, l'aluminium coûtait aussi cher que l'argent.",
+        "Avec **555 pieds et 5 pouces** (environ 169 m), le monument dépasse alors la cathédrale de Cologne et devient le plus haut édifice du monde."
+      ],
+      "source": "National Park Service ; National Archives (Prologue)"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "National Park Service, « Washington Monument Construction Timeline »",
+        "National Park Service, « The Washington Monument capstone »",
+        "National Archives, Prologue, « The Aluminum Tip of the Monument »"
+      ],
+      "question": "Auriez-vous deviné que ce sommet était en aluminium ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 6 décembre 1884, le Washington Monument est achevé, 36 ans après la pose de sa première pierre (4 juillet 1848).\n\nOn place alors à son sommet une pyramide d'aluminium de 100 onces. À l'époque, ce métal coûtait aussi cher que l'argent. Avec environ 169 m, c'est le plus haut édifice du monde.",
+    "hashtags": ["histoire", "actu", "washington", "monument"]
+  }
+}
