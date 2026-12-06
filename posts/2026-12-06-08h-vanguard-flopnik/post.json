@@ -1,0 +1,41 @@
+{
+  "accent": "rouge",
+  "style": "photo",
+  "rubrique": "Espace",
+  "publier_a": "2026-12-06T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "1,2 m",
+      "phrase": "6 décembre 1957 : la fusée américaine retombe et explose.",
+      "contexte": "Un échec surnommé « Flopnik ».",
+      "image": "vanguard.jpg",
+      "cadrage": "50% 60%",
+      "credit": "Photo : US Navy, domaine public",
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "La fusée Vanguard s'est élevée de quatre pieds, puis elle est retombée",
+      "paragraphes": [
+        "Le **6 décembre 1957**, les États-Unis tentent de lancer leur premier satellite avec la fusée Vanguard TV3, en Floride.",
+        "Elle monte d'environ **4 pieds, soit 1,2 m**. Le moteur perd sa poussée : elle retombe sur son pas de tir et explose en une boule de feu.",
+        "Le petit satellite, une sphère d'une **quinzaine de centimètres**, est projeté hors de l'explosion et retrouvé. Il est aujourd'hui exposé au musée national de l'Air et de l'Espace, à Washington.",
+        "La presse américaine rebaptise la fusée « Flopnik » ou « Kaputnik », en clin d'œil à Spoutnik."
+      ],
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NASA, « 60 Years Ago: Vanguard Fails to Reach Orbit »",
+        "Wikipédia, « Vanguard TV-3 »"
+      ],
+      "question": "Quel échec célèbre a fini par ouvrir la voie à une vraie réussite ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 6 décembre 1957, la fusée américaine Vanguard TV3 s'élève d'environ 1,2 m (4 pieds), perd la poussée de son moteur, retombe sur son pas de tir et explose.\n\nLe petit satellite qu'elle portait a été projeté hors de l'explosion et retrouvé. La presse américaine a surnommé l'engin « Flopnik » ou « Kaputnik », en écho à Spoutnik.",
+    "hashtags": ["espace", "histoire", "actu", "nasa"]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "accent": "orange",
+  "style": "photo",
+  "rubrique": "Halifax 1917",
+  "publier_a": "2026-12-06T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "9 000",
+      "phrase": "blessés le 6 décembre 1917, quand un port a explosé.",
+      "contexte": "Tout part d'une collision entre deux navires.",
+      "image": "halifax.jpg",
+      "cadrage": "50% 40%",
+      "credit": "Photo : William James, City of Toronto Archives, domaine public",
+      "source": "History.com ; Britannica"
+    },
+    {
+      "type": "texte",
+      "titre": "À Halifax, un navire chargé d'explosifs a détruit une partie de la ville",
+      "paragraphes": [
+        "Le **6 décembre 1917**, à 9 h 05, le cargo français Mont-Blanc, chargé de munitions, entre en collision avec le navire norvégien Imo dans le port d'Halifax, au Canada.",
+        "L'explosion fait **près de 2 000 morts** selon Britannica et Parks Canada (plus de 1 800 selon History.com). Environ **9 000 personnes** sont blessées, dont **200 aveuglées**.",
+        "Le souffle a brisé des vitres jusqu'à **80 km** de distance (50 miles)."
+      ],
+      "source": "History.com ; Britannica ; Parks Canada"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com, « The Great Halifax Explosion »",
+        "Encyclopædia Britannica, « Halifax explosion »",
+        "Parks Canada, « The Halifax Explosion »"
+      ],
+      "question": "Connaissiez-vous cette catastrophe d'Halifax ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 6 décembre 1917, le cargo français Mont-Blanc, chargé de munitions, entre en collision avec un navire norvégien dans le port d'Halifax (Canada). L'explosion fait près de 2 000 morts et environ 9 000 blessés.\n\nLe souffle a brisé des vitres jusqu'à 80 km (50 miles).",
+    "hashtags": ["histoire", "actu", "canada", "halifax"]
+  }
+}
