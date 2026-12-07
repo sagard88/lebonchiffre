@@ -1,0 +1,42 @@
+{
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Pearl Harbor",
+  "publier_a": "2026-12-07T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "1 177",
+      "phrase": "morts sur l'USS Arizona, le 7 décembre 1941.",
+      "contexte": "C'est près de la moitié des victimes de Pearl Harbor.",
+      "image": "arizona.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Photo : U.S. Navy, domaine public",
+      "source": "National Park Service ; Britannica"
+    },
+    {
+      "type": "texte",
+      "titre": "Un navire, près de la moitié des morts",
+      "paragraphes": [
+        "Le **7 décembre 1941**, l'attaque japonaise sur Pearl Harbor, à Hawaï, dure moins de deux heures.",
+        "Le cuirassé américain USS Arizona explose et coule. **1 177 membres d'équipage** meurent à bord.",
+        "Le bilan humain total de l'attaque dépasse 2 300 morts américains. L'Arizona seul en compte donc près de la moitié.",
+        "Le navire n'a jamais été sorti de l'eau : il repose toujours dans la rade, et un mémorial a été bâti au-dessus de lui."
+      ],
+      "source": "National Park Service ; Britannica"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "National Park Service, « USS Arizona », nps.gov/perl",
+        "National Park Service, « Military Casualties », nps.gov/perl",
+        "Britannica, « USS Arizona »"
+      ],
+      "question": "Avez-vous déjà visité un lieu de mémoire de la Seconde Guerre mondiale ?"
+    }
+  ],
+  "legende": {
+    "contexte": "1 177 morts sur un seul navire : l'USS Arizona, coulé lors de l'attaque japonaise sur Pearl Harbor, le 7 décembre 1941.\n\nL'attaque a duré moins de deux heures et fait plus de 2 300 morts américains au total. L'Arizona en compte près de la moitié. Il repose toujours au fond de la rade, sous un mémorial.\n\nAvez-vous déjà visité un lieu de mémoire de la Seconde Guerre mondiale ?\n\nSources : National Park Service, Britannica.",
+    "hashtags": ["histoire", "actu", "pearlharbor", "ww2"]
+  }
+}
