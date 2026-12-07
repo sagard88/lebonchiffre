@@ -1,0 +1,41 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Sonde Galileo",
+  "publier_a": "2026-12-07T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "48 km/s",
+      "phrase": "la vitesse de Galileo dans Jupiter, le 7 décembre 1995.",
+      "contexte": "Elle a transmis pendant plus d'une heure.",
+      "image": "sonde.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Illustration : NASA/JPL (vue d'artiste)",
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Une heure de plongée dans Jupiter",
+      "paragraphes": [
+        "Le **7 décembre 1995**, la sonde larguée par Galileo entre dans l'atmosphère de Jupiter à environ **48 km/s**, soit près de 170 000 km/h.",
+        "Le frottement porte l'air autour d'elle à environ **16 000 °C**.",
+        "Elle freine en quelques minutes jusqu'à la vitesse du son et envoie ses mesures : le dernier signal arrive **61 minutes** après l'entrée."
+      ],
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NASA, « Galileo Probe », science.nasa.gov",
+        "NASA NSSDC, « Galileo Probe Entry Timeline »",
+        "Wikipédia, « Galileo (sonde spatiale) »"
+      ],
+      "question": "Seriez-vous prêt à voyager à 48 km/s ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 7 décembre 1995, la sonde larguée par Galileo entre dans l'atmosphère de Jupiter à environ 48 km/s, soit près de 170 000 km/h.\n\nL'air autour d'elle monte à environ 16 000 °C. Elle transmet ses mesures pendant plus d'une heure : le dernier signal arrive 61 minutes après l'entrée.",
+    "hashtags": ["espace", "actu", "jupiter", "nasa"]
+  }
+}

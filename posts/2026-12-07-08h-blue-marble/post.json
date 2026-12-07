@@ -1,0 +1,41 @@
+{
+  "accent": "violet",
+  "style": "photo",
+  "rubrique": "Blue Marble",
+  "publier_a": "2026-12-07T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "5 h",
+      "phrase": "après le décollage d'Apollo 17, le 7 décembre 1972.",
+      "contexte": "Une des photos les plus célèbres de l'histoire.",
+      "image": "terre.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Photo : NASA / équipage d'Apollo 17, domaine public",
+      "source": "NASA ; Science Museum"
+    },
+    {
+      "type": "texte",
+      "titre": "La photo « Blue Marble », prise en route vers la Lune",
+      "paragraphes": [
+        "Apollo 17 décolle le **7 décembre 1972**, de nuit : c'est le premier lancement de nuit du programme américain de vols habités.",
+        "Environ **cinq heures plus tard**, l'équipage photographie la Terre entière, en route vers la Lune. Le Soleil est dans leur dos : le globe est donc totalement éclairé.",
+        "Apollo 17 est la **dernière mission Apollo** à se poser sur la Lune. La photo, elle, a gardé le nom de « Blue Marble » (la bille bleue)."
+      ],
+      "source": "NASA ; Science Museum"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NASA Scientific Visualization Studio, « The Blue Marble From Apollo 17 »",
+        "NASA, « 50 years ago: Apollo 17 lights up the night sky »",
+        "Science Museum Group, « Apollo 17: one last view of the Blue Marble »"
+      ],
+      "question": "Si vous pouviez voir la Terre ainsi, qu'est-ce qui vous frapperait d'abord ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 7 décembre 1972, Apollo 17 décolle, de nuit. Environ cinq heures plus tard, son équipage photographie la Terre entière : la célèbre « Blue Marble ».\n\nLe Soleil était dans le dos des astronautes, ce qui explique le globe totalement éclairé. Apollo 17 fut la dernière mission Apollo à se poser sur la Lune.",
+    "hashtags": ["espace", "actu", "apollo17", "nasa"]
+  }
+}
