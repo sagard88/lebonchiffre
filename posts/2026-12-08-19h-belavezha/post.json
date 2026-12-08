@@ -1,0 +1,40 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Fin de l'URSS",
+  "publier_a": "2026-12-08T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "3",
+      "phrase": "dirigeants déclarent l'URSS disparue, le 8 décembre 1991.",
+      "contexte": "Dans un pavillon de chasse, en forêt.",
+      "image": "viskuli.jpg",
+      "cadrage": "50% 20%",
+      "credit": "Photo : Yuriy Ivanov / RIA Novosti, CC BY-SA 3.0",
+      "source": "AP ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Trois hommes, une forêt, un pays rayé",
+      "paragraphes": [
+        "Le **8 décembre 1991**, Boris Eltsine (Russie), Leonid Kravtchouk (Ukraine) et Stanislav Chouchkievitch (Biélorussie) se retrouvent dans un pavillon de chasse à Viskouli, en Biélorussie, près de la Pologne.",
+        "Ils déclarent que l'URSS « cesse d'exister en tant que sujet du droit international et en tant que réalité géopolitique ». Ils créent aussi la **Communauté des États indépendants**.",
+        "Les autres républiques n'étaient pas à la table : **huit d'entre elles** rejoignent l'accord le 21 décembre 1991."
+      ],
+      "source": "AP ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Associated Press, « USSR's death blow was struck 30 years ago in a hunting lodge », 8 décembre 2021",
+        "Wikipédia, « Accords de Belovej »"
+      ],
+      "question": "Vous aviez entendu parler de cet accord signé dans un pavillon de chasse ?"
+    }
+  ],
+  "legende": {
+    "contexte": "3 dirigeants : c'est tout ce qu'il a fallu, le 8 décembre 1991, pour déclarer que l'URSS n'existait plus.\n\nBoris Eltsine, Leonid Kravtchouk et Stanislav Chouchkievitch se réunissent dans un pavillon de chasse en Biélorussie et créent la Communauté des États indépendants. Huit autres républiques les rejoignent le 21 décembre 1991.\n\nVous aviez entendu parler de cet accord signé dans un pavillon de chasse ?\n\nSources : Associated Press, Wikipédia. Photo : Yuriy Ivanov / RIA Novosti, CC BY-SA 3.0.",
+    "hashtags": ["urss", "actu", "histoire", "russie"]
+  }
+}
