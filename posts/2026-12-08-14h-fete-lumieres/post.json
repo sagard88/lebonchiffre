@@ -1,0 +1,51 @@
+{
+  "accent": "rouge",
+  "style": "photo",
+  "rubrique": "Fête des Lumières",
+  "publier_a": "2026-12-08T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "174 ans",
+      "phrase": "depuis le 8 décembre 1852, naissance de la fête.",
+      "contexte": "Elle devait pourtant avoir lieu le 8 septembre.",
+      "image": "lyon.jpg",
+      "cadrage": "50% 40%",
+      "credit": "Photo : AlSepPhoenix, CC BY-SA 4.0",
+      "source": "Ville de Lyon ; Lyon Capitale"
+    },
+    {
+      "type": "texte",
+      "titre": "Une statue, un report, une tradition",
+      "paragraphes": [
+        "Le **8 décembre 1852**, Lyon inaugure la statue dorée de la Vierge sur la colline de Fourvière. Selon la Ville de Lyon, c'est l'origine de la Fête des Lumières.",
+        "La cérémonie était prévue le **8 septembre**. Elle est repoussée au 8 décembre : la Ville de Lyon parle d'une crue de la Saône.",
+        "Chaque 8 décembre, la Ville invite les habitants à poser des **lumignons** à leurs fenêtres."
+      ],
+      "source": "Ville de Lyon ; Lyon Capitale ; icalendrier.fr"
+    },
+    {
+      "type": "liste",
+      "titre": "Du 8 septembre au 8 décembre 1852",
+      "lignes": [
+        { "gauche": "8 septembre 1852", "droite": "Date prévue de l'inauguration" },
+        { "gauche": "8 décembre 1852", "droite": "Inauguration de la statue de Fourvière", "fort": true },
+        { "gauche": "8 décembre 2026", "droite": "174 ans plus tard, Lyon s'illumine" }
+      ],
+      "source": "Ville de Lyon ; Lyon Capitale"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Ville de Lyon, lyon.fr, « Fête des Lumières »",
+        "Lyon Capitale, « Ça s'est passé un 8 décembre à Lyon »",
+        "icalendrier.fr, « Fête des Lumières »"
+      ],
+      "question": "Avez-vous déjà vu la Fête des Lumières en vrai ?"
+    }
+  ],
+  "legende": {
+    "contexte": "174 ans : c'est le temps écoulé depuis le 8 décembre 1852, jour de l'inauguration de la statue de la Vierge sur Fourvière, à l'origine de la Fête des Lumières de Lyon.\n\nLa cérémonie était prévue le 8 septembre. Elle a été repoussée au 8 décembre.\n\nAvez-vous déjà vu la Fête des Lumières en vrai ?\n\nSources : Ville de Lyon, Lyon Capitale, icalendrier.fr.",
+    "hashtags": ["lyon", "actu", "fetedeslumieres", "histoire"]
+  }
+}

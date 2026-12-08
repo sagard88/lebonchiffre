@@ -1,0 +1,52 @@
+{
+  "accent": "jaune",
+  "style": "photo",
+  "rubrique": "Désarmement",
+  "publier_a": "2026-12-08T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "2 692",
+      "phrase": "missiles détruits après le traité du 8 décembre 1987.",
+      "contexte": "Les Soviétiques en ont détruit plus du double.",
+      "image": "inf.jpg",
+      "cadrage": "50% 20%",
+      "credit": "Photo : Maison-Blanche (Reagan Library), domaine public",
+      "source": "NATO ; Arms Control Association"
+    },
+    {
+      "type": "texte",
+      "titre": "Deux ennemis détruisent leurs propres missiles",
+      "paragraphes": [
+        "Le **8 décembre 1987**, à la Maison-Blanche, le président américain Ronald Reagan et le dirigeant soviétique Mikhaïl Gorbatchev signent le traité INF.",
+        "Il vise les missiles lancés depuis le sol, d'une portée de **500 à 5 500 km**. Les deux camps doivent les détruire.",
+        "Au total, **2 692 missiles** disparaissent : **1 846 soviétiques** et **846 américains**.",
+        "Les deux pays acceptent aussi des inspections sur place pour vérifier la destruction."
+      ],
+      "source": "NATO ; Arms Control Association ; Reagan Library"
+    },
+    {
+      "type": "liste",
+      "titre": "De la signature à la dernière destruction",
+      "lignes": [
+        { "gauche": "8 décembre 1987", "droite": "Signature à Washington" },
+        { "gauche": "1er juin 1988", "droite": "Entrée en vigueur du traité" },
+        { "gauche": "1er juin 1991", "droite": "Date limite : 2 692 missiles détruits", "fort": true }
+      ],
+      "source": "Arms Control Association ; NATO"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NATO, « NATO and the INF Treaty »",
+        "Arms Control Association, « The INF Treaty at a Glance »",
+        "Reagan Library, remarques à la signature du 8 décembre 1987"
+      ],
+      "question": "Un tel désarmement vous semble-t-il encore possible aujourd'hui ?"
+    }
+  ],
+  "legende": {
+    "contexte": "2 692 missiles détruits : le bilan du traité INF, signé le 8 décembre 1987 par Ronald Reagan et Mikhaïl Gorbatchev.\n\nLe traité visait les missiles lancés depuis le sol, d'une portée de 500 à 5 500 km. Les Soviétiques en ont détruit 1 846, les Américains 846, avant la date limite du 1er juin 1991.\n\nUn tel désarmement vous semble-t-il encore possible aujourd'hui ?\n\nSources : NATO, Arms Control Association, Reagan Library.",
+    "hashtags": ["histoire", "actu", "guerrefroide", "desarmement"]
+  }
+}
