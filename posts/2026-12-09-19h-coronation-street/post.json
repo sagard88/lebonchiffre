@@ -1,0 +1,40 @@
+{
+  "accent": "rose",
+  "style": "photo",
+  "rubrique": "Télévision",
+  "publier_a": "2026-12-09T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "10 000",
+      "phrase": "épisodes de Coronation Street, lancée le 9 décembre 1960.",
+      "contexte": "Le premier a été diffusé en direct.",
+      "image": "rue.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Photo : vagueonthehow, CC BY 2.0",
+      "source": "ITV ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Un feuilleton britannique né en direct à la télévision",
+      "paragraphes": [
+        "Le **9 décembre 1960**, à 19 h, la chaîne britannique ITV diffuse le premier épisode de Coronation Street, **en direct**. Le feuilleton se passe dans une rue ouvrière du nord de l'Angleterre.",
+        "À l'époque, il passe **deux fois par semaine**. Le **7 février 2020**, il atteint son **10 000e épisode**, un épisode spécial d'une heure.",
+        "Entre le premier et le 10 000e, il s'est écoulé **un peu plus de 59 ans**."
+      ],
+      "source": "ITV ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "ITV News, « Coronation Street marks 10,000th episode », 7 février 2020",
+        "Wikipédia, « Coronation Street » (premier épisode, 10 000e épisode)"
+      ],
+      "question": "Quel feuilleton avez-vous suivi le plus longtemps ?"
+    }
+  ],
+  "legende": {
+    "contexte": "10 000 épisodes : le cap atteint le 7 février 2020 par Coronation Street, feuilleton britannique dont le premier épisode a été diffusé en direct par ITV le 9 décembre 1960.\n\nDiffusé d'abord deux fois par semaine, il a mis un peu plus de 59 ans à atteindre ce cap.\n\nQuel feuilleton avez-vous suivi le plus longtemps ?\n\nSources : ITV News, Wikipédia. Photo : vagueonthehow, CC BY 2.0.",
+    "hashtags": ["television", "actu", "histoire", "royaumeuni"]
+  }
+}
