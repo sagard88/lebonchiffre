@@ -1,0 +1,50 @@
+{
+  "accent": "violet",
+  "rubrique": "Variole",
+  "publier_a": "2026-12-09T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "300 M",
+      "phrase": "de morts de la variole au XXe siècle.",
+      "contexte": "Le 9 décembre 1979, elle était déclarée vaincue.",
+      "image": "niger.jpg",
+      "cadrage": "50% 20%",
+      "credit": "Photo : CDC / Dr J. D. Millar, domaine public",
+      "source": "OMS ; National Geographic"
+    },
+    {
+      "type": "texte",
+      "titre": "Le 9 décembre 1979, la fin d'une maladie",
+      "paragraphes": [
+        "Le **9 décembre 1979**, une commission de **19 membres** réunie à Genève certifie que la variole a disparu du monde, selon l'OMS.",
+        "Le dernier cas connu de variole « naturelle » remonte à **1977**, en Somalie.",
+        "L'Assemblée mondiale de la santé le proclame officiellement en **mai 1980**. La variole touchait l'humanité depuis au moins **3 000 ans**."
+      ],
+      "source": "OMS, 13 décembre 2019"
+    },
+    {
+      "type": "liste",
+      "titre": "De la variole à sa disparition",
+      "lignes": [
+        { "gauche": "XXe siècle", "droite": "Environ 300 millions de morts" },
+        { "gauche": "1977", "droite": "Dernier cas naturel connu, en Somalie" },
+        { "gauche": "9 décembre 1979", "droite": "La commission certifie l'éradication", "fort": true },
+        { "gauche": "Mai 1980", "droite": "Déclaration officielle de l'Assemblée mondiale de la santé" }
+      ],
+      "source": "OMS ; National Geographic"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "OMS, « WHO commemorates the 40th anniversary of smallpox eradication », 13 décembre 2019",
+        "National Geographic, « Smallpox facts »"
+      ],
+      "question": "Quelle maladie aimeriez-vous voir disparaître ensuite ?"
+    }
+  ],
+  "legende": {
+    "contexte": "300 millions : c'est le nombre estimé de morts de la variole au XXe siècle. Le 9 décembre 1979, une commission de 19 membres certifiait à Genève que la maladie avait disparu.\n\nLe dernier cas naturel connu date de 1977, en Somalie. La déclaration officielle a suivi en mai 1980.\n\nQuelle maladie aimeriez-vous voir disparaître ensuite ?\n\nSources : OMS, National Geographic.",
+    "hashtags": ["variole", "actu", "sante", "histoire"]
+  }
+}

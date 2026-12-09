@@ -1,0 +1,40 @@
+{
+  "accent": "turquoise",
+  "style": "photo",
+  "rubrique": "Informatique",
+  "publier_a": "2026-12-09T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "90 min",
+      "phrase": "de démo, le 9 décembre 1968 : souris dévoilée.",
+      "contexte": "Elle était en bois, avec un seul bouton.",
+      "image": "souris.jpg",
+      "cadrage": "30% 50%",
+      "credit": "Photo : Michael Hicks (réplique du prototype), CC BY 2.0",
+      "source": "Doug Engelbart Institute ; DARPA"
+    },
+    {
+      "type": "texte",
+      "titre": "Une démonstration en direct, à San Francisco",
+      "paragraphes": [
+        "Le **9 décembre 1968**, l'ingénieur Douglas Engelbart présente son système à une conférence d'informatique à San Francisco. Sa démonstration dure environ **90 minutes**.",
+        "Il pilote l'écran avec une **souris**. Selon la DARPA, c'est la première démonstration publique de cet objet.",
+        "L'écran géant mesure **22 pieds** de haut, soit environ 6,7 mètres. L'ordinateur, lui, est à environ **30 miles** (près de 48 km), à Menlo Park, relié par des lignes téléphoniques."
+      ],
+      "source": "DARPA ; Doug Engelbart Institute"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Doug Engelbart Institute, « The Demo »",
+        "DARPA, « The Mother of All Demos »"
+      ],
+      "question": "Vous souvenez-vous de votre première souris d'ordinateur ?"
+    }
+  ],
+  "legende": {
+    "contexte": "90 minutes : la durée de la démonstration donnée par Douglas Engelbart le 9 décembre 1968 à San Francisco. Il y pilote un écran géant avec une souris, première démonstration publique de cet objet selon la DARPA.\n\nSon ordinateur se trouvait à environ 30 miles (près de 48 km), relié par des lignes téléphoniques. La photo montre une réplique du prototype de souris, en bois et à un seul bouton.\n\nVous souvenez-vous de votre première souris d'ordinateur ?\n\nSources : Doug Engelbart Institute, DARPA.",
+    "hashtags": ["informatique", "actu", "tech", "histoire"]
+  }
+}
