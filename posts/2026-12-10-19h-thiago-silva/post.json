@@ -1,0 +1,53 @@
+{
+  "accent": "rouge",
+  "style": "photo",
+  "rubrique": "Thiago Silva",
+  "publier_a": "2026-12-10T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "315",
+      "phrase": "matchs sous le maillot du PSG. Samedi, hommage au Parc.",
+      "contexte": "Six ans après son départ.",
+      "image": "photo.jpg",
+      "cadrage": "50% 10%",
+      "credit": "Photo : Ben Sutherland, CC BY 2.0, Wikimedia Commons",
+      "source": "PSG ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Le PSG rend hommage à Thiago Silva ce samedi 12 décembre",
+      "paragraphes": [
+        "Le défenseur brésilien est resté de **2012 à 2020** à Paris. Il y a joué **315 matchs**, selon le site officiel du club.",
+        "Samedi 12 décembre 2026, il sera honoré au Parc des Princes, **lors du derby contre le Paris FC**, selon L'Équipe et Le Parisien.",
+        "Avec Paris, il a été **sept fois champion de France**, d'après Ligue 1."
+      ],
+      "source": "PSG ; L'Équipe ; Le Parisien ; Ligue 1"
+    },
+    {
+      "type": "liste",
+      "titre": "Thiago Silva à Paris, de son arrivée à cet hommage",
+      "lignes": [
+        { "gauche": "2012", "droite": "Arrivée au PSG" },
+        { "gauche": "2012-2020", "droite": "315 matchs, 7 titres de champion de France" },
+        { "gauche": "Juillet 2020", "droite": "Adieu au Parc lors d'un amical contre le Celtic (4-0)" },
+        { "gauche": "12 décembre 2026", "droite": "Hommage au Parc des Princes", "fort": true }
+      ],
+      "source": "PSG ; Ligue 1 ; L'Équipe"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "PSG, « Thiago Silva, a heart of Rouge et Bleu » (315 matchs)",
+        "Ligue 1, « Thiago Silva's PSG career in stats » (7 titres)",
+        "L'Équipe et Le Parisien, 10 décembre 2026 (hommage samedi)",
+        "psg.fr et Ligue 1, juillet 2020 (adieu face au Celtic)"
+      ],
+      "question": "Quel joueur mériterait le prochain hommage au Parc ?"
+    }
+  ],
+  "legende": {
+    "contexte": "315 matchs sous le maillot du PSG : Thiago Silva, parti en 2020, sera honoré au Parc des Princes ce samedi 12 décembre, lors du derby contre le Paris FC.\n\nLe défenseur brésilien est resté de 2012 à 2020 à Paris et a été sept fois champion de France. Son dernier match au Parc en 2020 était un amical contre le Celtic (4-0).\n\nQuel joueur mériterait le prochain hommage au Parc ?\n\nSources : PSG, Ligue 1, L'Équipe, Le Parisien. Photo : Ben Sutherland, CC BY 2.0.",
+    "hashtags": ["psg", "football", "actu", "thiagosilva"]
+  }
+}
