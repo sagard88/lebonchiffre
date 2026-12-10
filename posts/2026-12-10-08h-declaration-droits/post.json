@@ -1,0 +1,50 @@
+{
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Droits humains",
+  "publier_a": "2026-12-10T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "48",
+      "phrase": "voix pour, aucune contre, la Déclaration des droits de l'homme.",
+      "contexte": "Adoptée à Paris le 10 décembre 1948.",
+      "image": "roosevelt.jpg",
+      "cadrage": "50% 20%",
+      "credit": "Photo : FDR Presidential Library & Museum, CC BY 2.0",
+      "source": "ONU"
+    },
+    {
+      "type": "texte",
+      "titre": "Un texte voté à Paris par l'ONU, sans aucune opposition",
+      "paragraphes": [
+        "Le **10 décembre 1948**, l'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, dans la grande salle du **palais de Chaillot, à Paris**.",
+        "Le texte recueille **48 voix pour**, **aucune contre** et **8 abstentions**. Il n'oblige pas les pays comme un traité : c'est une déclaration commune.",
+        "Depuis, le **10 décembre** est devenu la Journée des droits de l'homme."
+      ],
+      "source": "ONU, résolution 217 A (III)"
+    },
+    {
+      "type": "chiffres",
+      "titre": "Comment les 58 États membres ont voté",
+      "chiffres": [
+        { "valeur": "48", "texte": "États ont voté pour la Déclaration." },
+        { "valeur": "8", "texte": "États se sont abstenus : ils n'ont dit ni oui ni non." },
+        { "valeur": "2", "texte": "États membres n'ont pas pris part au vote." }
+      ],
+      "source": "ONU, Bibliothèque numérique"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "ONU, Bibliothèque numérique, résolution 217 A (III), 10 décembre 1948",
+        "Bibliothèque de recherche de l'ONU, séance plénière de l'Assemblée générale"
+      ],
+      "question": "Quel droit vous semble le plus important aujourd'hui ?"
+    }
+  ],
+  "legende": {
+    "contexte": "48 voix pour, aucune contre : le 10 décembre 1948, l'Assemblée générale de l'ONU adopte la Déclaration universelle des droits de l'homme, à Paris.\n\nSur les 58 États membres, 8 se sont abstenus et 2 n'ont pas pris part au vote. Aucun n'a voté contre.\n\nQuel droit vous semble le plus important aujourd'hui ?\n\nSources : ONU (Bibliothèque numérique, résolution 217 A (III) ; recherche de l'ONU). Photo : FDR Presidential Library & Museum, CC BY 2.0.",
+    "hashtags": ["droitshumains", "actu", "onu", "histoire"]
+  }
+}

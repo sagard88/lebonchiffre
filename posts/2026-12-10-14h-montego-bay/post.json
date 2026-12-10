@@ -1,0 +1,49 @@
+{
+  "accent": "jaune",
+  "style": "photo",
+  "rubrique": "Océans",
+  "publier_a": "2026-12-10T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "119",
+      "phrase": "signatures en un jour pour le traité sur la mer.",
+      "contexte": "Un record, le 10 décembre 1982.",
+      "image": "illustration.jpg",
+      "ia": true,
+      "source": "ONU"
+    },
+    {
+      "type": "texte",
+      "titre": "Le jour où 119 signatures ont été posées sur un seul traité",
+      "paragraphes": [
+        "Le **10 décembre 1982**, à Montego Bay, en Jamaïque, la Convention des Nations unies sur le droit de la mer est ouverte à la signature. Elle fixe les règles d'usage des océans.",
+        "Ce jour-là, **119 signatures** sont apposées : celles de **117 États**, des îles Cook et du Conseil des Nations unies pour la Namibie.",
+        "C'est, selon l'Autorité internationale des fonds marins, **le plus grand nombre de signatures jamais posées en une journée** sur un traité."
+      ],
+      "source": "ONU ; Autorité internationale des fonds marins"
+    },
+    {
+      "type": "liste",
+      "titre": "Du jour de la signature à l'entrée en vigueur",
+      "lignes": [
+        { "gauche": "10 décembre 1982", "droite": "119 signatures à Montego Bay", "fort": true },
+        { "gauche": "1994", "droite": "La convention entre en vigueur" }
+      ],
+      "source": "ONU"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "ONU, « 10 December 1982 - Montego Bay, Jamaica »",
+        "Autorité internationale des fonds marins (ISA)",
+        "ONU Info, 20 ans de la convention, décembre 2002"
+      ],
+      "question": "Selon vous, à qui appartient la haute mer ?"
+    }
+  ],
+  "legende": {
+    "contexte": "119 signatures en un jour : le 10 décembre 1982, à Montego Bay (Jamaïque), la Convention des Nations unies sur le droit de la mer est ouverte à la signature.\n\nLes 119 signatures viennent de 117 États, des îles Cook et du Conseil des Nations unies pour la Namibie. Selon l'Autorité internationale des fonds marins, c'est le plus grand nombre de signatures posées en un jour sur un traité. La convention est entrée en vigueur en 1994.\n\nSelon vous, à qui appartient la haute mer ?\n\nSources : ONU, Autorité internationale des fonds marins. Illustration générée par IA.",
+    "hashtags": ["oceans", "actu", "histoire", "onu"]
+  }
+}
