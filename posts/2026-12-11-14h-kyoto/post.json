@@ -1,0 +1,52 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Climat",
+  "publier_a": "2026-12-11T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "5,2 %",
+      "phrase": "de baisse des émissions promise à Kyoto.",
+      "contexte": "Protocole adopté le 11 décembre 1997.",
+      "image": "photo.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Photo : 663highland, CC BY-SA 4.0, Wikimedia Commons",
+      "source": "Insee ; ONU"
+    },
+    {
+      "type": "texte",
+      "titre": "Ce que les pays riches avaient promis à Kyoto",
+      "paragraphes": [
+        "Le **11 décembre 1997**, à Kyoto (Japon), les pays réunis pour la 3e conférence de l'ONU sur le climat adoptent un protocole.",
+        "Les pays industrialisés doivent réduire leurs émissions des principaux gaz à effet de serre de **5,2 %** en moyenne, **entre 2008 et 2012**, par rapport à 1990.",
+        "Le texte n'est pourtant pas appliqué tout de suite : il n'entre en vigueur que le **16 février 2005**, plus de sept ans plus tard."
+      ],
+      "source": "Insee ; ONU, Recueil des traités"
+    },
+    {
+      "type": "liste",
+      "titre": "Le protocole de Kyoto en quatre dates",
+      "lignes": [
+        { "gauche": "1990", "droite": "Année de référence pour mesurer les baisses" },
+        { "gauche": "11 décembre 1997", "droite": "Adoption à Kyoto", "fort": true },
+        { "gauche": "16 février 2005", "droite": "Entrée en vigueur" },
+        { "gauche": "2008-2012", "droite": "Période pour atteindre les -5,2 %" }
+      ],
+      "source": "Insee ; ONU, Recueil des traités"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Insee, définition « Protocole de Kyoto » (5,2 %, 1990, 2008-2012, 16 février 2005)",
+        "ONU, Recueil des traités, « Protocole de Kyoto » (adoption le 11 décembre 1997)",
+        "Vie-publique.fr, « Qu'est-ce que le protocole de Kyoto ? »"
+      ],
+      "question": "Les promesses climatiques vous semblent-elles tenables ?"
+    }
+  ],
+  "legende": {
+    "contexte": "5,2 % de baisse des gaz à effet de serre promise à Kyoto : le protocole a été adopté le 11 décembre 1997.\n\nLes pays industrialisés devaient réduire leurs émissions de 5,2 % en moyenne entre 2008 et 2012, par rapport à 1990. Le texte n'est entré en vigueur que le 16 février 2005, plus de sept ans après son adoption.\n\nLes promesses climatiques vous semblent-elles tenables ?\n\nSources : Insee, ONU, Vie-publique.fr. Photo : 663highland, CC BY-SA 4.0.",
+    "hashtags": ["climat", "actu", "kyoto", "environnement"]
+  }
+}
