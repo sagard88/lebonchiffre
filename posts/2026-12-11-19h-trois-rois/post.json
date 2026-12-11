@@ -1,0 +1,52 @@
+{
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Royaume-Uni",
+  "publier_a": "2026-12-11T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "3 rois",
+      "phrase": "en une seule année au Royaume-Uni : 1936.",
+      "contexte": "Le 11 décembre 1936, l'un d'eux abdiquait.",
+      "image": "photo.jpg",
+      "cadrage": "50% 15%",
+      "credit": "Photo : Lafayette, domaine public, Wikimedia Commons",
+      "source": "royal.uk ; Wikipédia"
+    },
+    {
+      "type": "liste",
+      "titre": "1936, l'année où le trône a changé deux fois",
+      "lignes": [
+        { "gauche": "20 janvier 1936", "droite": "Mort de George V. Son fils aîné devient Édouard VIII." },
+        { "gauche": "10 décembre 1936", "droite": "Édouard VIII signe son acte d'abdication." },
+        { "gauche": "11 décembre 1936", "droite": "L'abdication prend effet. Son frère devient George VI.", "fort": true },
+        { "gauche": "12 mai 1937", "droite": "Couronnement de George VI." }
+      ],
+      "source": "royal.uk ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Un roi qui n'a jamais été couronné",
+      "paragraphes": [
+        "Édouard VIII a renoncé au trône pour épouser **Wallis Simpson**, une Américaine divorcée.",
+        "Selon le site de la famille royale, il n'a **jamais été couronné**.",
+        "C'est son frère cadet Albert qui lui succède, sous le nom de **George VI**. Son couronnement a lieu le 12 mai 1937."
+      ],
+      "source": "royal.uk ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "royal.uk, « Edward VIII (Jan-Dec 1936) » (abdication signée le 10, effective le 11 décembre 1936, jamais couronné)",
+        "Wikipédia, « George V » et « Édouard VIII » (mort de George V le 20 janvier 1936, succession)",
+        "Wikipédia, « George VI » (couronnement le 12 mai 1937)"
+      ],
+      "question": "Auriez-vous renoncé à un trône par amour ?"
+    }
+  ],
+  "legende": {
+    "contexte": "3 rois en une seule année au Royaume-Uni : 1936. George V meurt le 20 janvier, son fils Édouard VIII abdique le 11 décembre, et son frère devient George VI.\n\nÉdouard VIII a renoncé au trône pour épouser Wallis Simpson, une Américaine divorcée. Il n'a jamais été couronné ; George VI l'a été le 12 mai 1937.\n\nAuriez-vous renoncé à un trône par amour ?\n\nSources : royal.uk, Wikipédia. Photo : Lafayette, domaine public.",
+    "hashtags": ["histoire", "royaumeuni", "actu", "edouardviii"]
+  }
+}
