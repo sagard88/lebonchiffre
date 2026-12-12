@@ -1,0 +1,52 @@
+{
+  "accent": "orange",
+  "style": "photo",
+  "rubrique": "Géminides",
+  "publier_a": "2026-12-12T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "1,4 an",
+      "phrase": "Un tour du Soleil pour l'astéroïde des Géminides.",
+      "contexte": "Ses débris brillent dans la nuit du 13 au 14 décembre.",
+      "image": "photo.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : Amir Shahcheraghian, CC BY-SA 4.0, Wikimedia Commons",
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Les étoiles filantes de décembre viennent d'un astéroïde",
+      "paragraphes": [
+        "Les Géminides sont une pluie d'étoiles filantes. Chaque mois de décembre, la Terre traverse une traînée de débris.",
+        "Ces débris viennent de **(3200) Phaéton**. Selon la NASA, c'est un astéroïde, ou peut-être une « comète rocheuse ».",
+        "Phaéton met **environ 1,4 an** à faire un tour du Soleil. Wikipédia donne 523,6 jours."
+      ],
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Quand les regarder",
+      "paragraphes": [
+        "Selon l'Organisation internationale des météores, le maximum a lieu le **14 décembre 2026**, vers 15 h à Paris, en plein jour.",
+        "La meilleure nuit pour observer est donc celle du **13 au 14 décembre**.",
+        "La Lune se couche vers 21 h 20 : le ciel est ensuite bien noir."
+      ],
+      "source": "IMO ; Royal Museums Greenwich"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NASA, page « Geminids » (corps parent 3200 Phaethon, 1,4 an par orbite)",
+        "Wikipédia, « 3200 Phaethon » (période orbitale 523,6 jours, corps parent des Géminides)",
+        "Organisation internationale des météores, calendrier 2026 (maximum le 14 décembre)",
+        "Royal Museums Greenwich (coucher de Lune vers 21 h 20)"
+      ],
+      "question": "Allez-vous lever les yeux cette nuit ?"
+    }
+  ],
+  "legende": {
+    "contexte": "1,4 an : le temps que met l'astéroïde Phaéton à faire un tour du Soleil. C'est lui qui laisse derrière lui les débris des Géminides.\n\nLe maximum de la pluie d'étoiles filantes est attendu le 14 décembre 2026. La meilleure nuit pour observer : celle du 13 au 14 décembre.\n\nAllez-vous lever les yeux cette nuit ?\n\nSources : NASA, Wikipédia, Organisation internationale des météores, Royal Museums Greenwich. Photo : Amir Shahcheraghian, CC BY-SA 4.0.",
+    "hashtags": ["espace", "geminides", "actu", "etoilesfilantes"]
+  }
+}
