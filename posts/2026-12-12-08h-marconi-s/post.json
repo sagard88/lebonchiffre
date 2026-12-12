@@ -1,0 +1,50 @@
+{
+  "accent": "jaune",
+  "style": "photo",
+  "rubrique": "Radio",
+  "publier_a": "2026-12-12T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "3 points",
+      "phrase": "Le 12 décembre 1901, un signal traverse l'Atlantique.",
+      "contexte": "Le premier message sans fil entre deux continents.",
+      "image": "photo.jpg",
+      "cadrage": "50% 25%",
+      "credit": "Photo : Guglielmo Marconi, domaine public, Wikimedia Commons",
+      "source": "IEEE ; Musée d'histoire des sciences d'Oxford"
+    },
+    {
+      "type": "texte",
+      "titre": "Un « S » reçu à Terre-Neuve",
+      "paragraphes": [
+        "Le 12 décembre 1901, Guglielmo Marconi et son équipe entendent **trois points** dans un écouteur à Signal Hill, à Terre-Neuve (Canada).",
+        "En code morse, trois points forment la lettre **S**. Le signal a été envoyé depuis Poldhu, en Cornwall (Angleterre).",
+        "Entre les deux : **plus de 3 000 km** d'océan et aucun câble."
+      ],
+      "source": "IEEE ; Musée d'histoire des sciences d'Oxford"
+    },
+    {
+      "type": "texte",
+      "titre": "Une antenne portée par un cerf-volant",
+      "paragraphes": [
+        "À Terre-Neuve, l'antenne de réception était un fil **soulevé par un cerf-volant**.",
+        "Le matériel de réception était **un détecteur sensible relié à un simple téléphone**."
+      ],
+      "source": "IEEE ; Musée d'histoire des sciences d'Oxford"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "IEEE, « Transmission of Transatlantic Radio Signals, 1901 » (ethw.org)",
+        "Musée d'histoire des sciences d'Oxford, « Atlantic crossing » (signal de trois points, lettre S, le 12 décembre 1901)",
+        "Encyclopédie canadienne, « Guglielmo Marconi » (distance d'environ 3 500 km)"
+      ],
+      "question": "Quelle invention actuelle vous semble aussi impossible que le sans-fil en 1901 ?"
+    }
+  ],
+  "legende": {
+    "contexte": "3 points : le signal qui a traversé l'Atlantique sans fil le 12 décembre 1901.\n\nÀ Signal Hill, à Terre-Neuve, Guglielmo Marconi et son équipe entendent trois points, la lettre S en morse, envoyés depuis Poldhu, en Cornwall. Plus de 3 000 km de distance.\n\nQuelle invention actuelle vous semble aussi impossible que le sans-fil en 1901 ?\n\nSources : IEEE, Musée d'histoire des sciences d'Oxford, Encyclopédie canadienne. Photo : domaine public.",
+    "hashtags": ["histoire", "radio", "actu", "marconi"]
+  }
+}
