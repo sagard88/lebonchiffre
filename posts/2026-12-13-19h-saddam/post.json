@@ -1,0 +1,50 @@
+{
+  "accent": "violet",
+  "style": "photo",
+  "rubrique": "Histoire",
+  "publier_a": "2026-12-13T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "750 k$",
+      "phrase": "En liquide, retrouvés avec Saddam Hussein le 13 décembre 2003.",
+      "contexte": "Il se cachait dans un trou, près de Tikrit.",
+      "image": "photo.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : armée américaine, domaine public (Wikimedia Commons)",
+      "source": "Wikipédia ; History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "Une cachette sous une ferme irakienne",
+      "paragraphes": [
+        "Le **13 décembre 2003**, l'armée américaine capture Saddam Hussein, l'ancien président irakien, à Ad-Dawr, au sud de Tikrit.",
+        "Il est trouvé dans une cachette creusée dans le sol, après la fouille de deux fermes voisines restée sans résultat.",
+        "Avec lui, les soldats récupèrent un pistolet Glock, un fusil d'assaut AK-47 et **750 000 dollars** en billets américains."
+      ],
+      "source": "Wikipédia ; History.com ; army.mil"
+    },
+    {
+      "type": "chiffres",
+      "titre": "Une opération de grande ampleur",
+      "chiffres": [
+        { "valeur": "600", "texte": "soldats ont pris part à l'opération « Aube rouge » (Red Dawn), selon Wikipédia et History.com." },
+        { "valeur": "750 k$", "texte": "de billets américains, soit 750 000 dollars, saisis dans la cachette et avec Saddam Hussein." }
+      ],
+      "source": "Wikipédia ; History.com"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Capture of Saddam Hussein » (13 décembre 2003, 750 000 $, environ 600 soldats)",
+        "History.com, « Saddam Hussein capture » (750 000 $, 600 soldats)",
+        "U.S. Army, « Operation RED DAWN nets Saddam Hussein » (date et lieu)"
+      ],
+      "question": "Quel autre événement de 2003 vous a le plus marqué ?"
+    }
+  ],
+  "legende": {
+    "contexte": "750 000 $ : c'est la somme en billets américains retrouvée avec Saddam Hussein quand l'armée américaine l'a capturé, le 13 décembre 2003, près de Tikrit, en Irak.\n\nL'opération « Aube rouge » a mobilisé environ 600 soldats. Il a été trouvé dans une cachette creusée dans le sol, avec un pistolet et un fusil d'assaut.\n\nQuel autre événement de 2003 vous a le plus marqué ?\n\nSources : Wikipédia, History.com, U.S. Army. Photo : armée américaine, domaine public.",
+    "hashtags": ["histoire", "irak", "actu", "2003"]
+  }
+}
