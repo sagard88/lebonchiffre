@@ -1,0 +1,41 @@
+{
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Musique",
+  "publier_a": "2026-12-13T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "4",
+      "phrase": "Klaxons de taxi joués à Carnegie Hall le 13 décembre 1928.",
+      "contexte": "Gershwin les a rapportés de Paris.",
+      "image": "photo.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : domaine public, Wikimedia Commons",
+      "source": "CSO ; Carnegie Hall"
+    },
+    {
+      "type": "texte",
+      "titre": "Des klaxons de taxi dans un orchestre",
+      "paragraphes": [
+        "Le **13 décembre 1928**, « Un Américain à Paris » est joué pour la première fois à Carnegie Hall, à New York, par le New York Philharmonic.",
+        "Le compositeur George Gershwin veut faire entendre la rue parisienne. Il achète des **klaxons de taxi** à Paris et les rapporte aux États-Unis.",
+        "Dans la partition, **quatre klaxons** de tailles différentes sont notés A, B, C et D."
+      ],
+      "source": "Chicago Symphony Orchestra ; Carnegie Hall"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Chicago Symphony Orchestra, « Honk if you love taxi horns » (quatre klaxons, achetés à Paris)",
+        "Carnegie Hall, « Carnegie Hall Premieres: Gershwin's An American in Paris » (création le 13 décembre 1928)",
+        "Wikipédia, « An American in Paris » (quatre klaxons)"
+      ],
+      "question": "Quel bruit du quotidien mettriez-vous dans un orchestre ?"
+    }
+  ],
+  "legende": {
+    "contexte": "4 klaxons : c'est le nombre de klaxons de taxi que demande « Un Américain à Paris » de George Gershwin, créé à Carnegie Hall le 13 décembre 1928.\n\nGershwin les avait achetés à Paris pour faire entendre la circulation de la ville. Dans la partition, ils sont notés A, B, C et D.\n\nQuel bruit du quotidien mettriez-vous dans un orchestre ?\n\nSources : Chicago Symphony Orchestra, Carnegie Hall, Wikipédia. Photo : domaine public, Wikimedia Commons.",
+    "hashtags": ["musique", "gershwin", "actu", "histoire"]
+  }
+}

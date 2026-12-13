@@ -1,0 +1,51 @@
+{
+  "accent": "rouge",
+  "style": "photo",
+  "rubrique": "Exploration",
+  "publier_a": "2026-12-13T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "4 morts",
+      "phrase": "Le 13 décembre 1642, Tasman aperçoit la Nouvelle-Zélande.",
+      "contexte": "La baie où tout a basculé, vue du ciel.",
+      "image": "photo.jpg",
+      "cadrage": "35% 100%",
+      "credit": "Photo : Phillip Capper, CC BY 2.0, Wikimedia Commons",
+      "source": "Te Ara ; NZHistory"
+    },
+    {
+      "type": "texte",
+      "titre": "Le premier Européen à voir la Nouvelle-Zélande",
+      "paragraphes": [
+        "Le **13 décembre 1642**, vers midi, le navigateur néerlandais Abel Tasman aperçoit « une grande terre, très élevée ». Il vient de partir de Batavia avec deux navires.",
+        "Il s'agit probablement des Alpes du Sud. Aucune preuve solide ne montre un contact européen avant lui.",
+        "Les Polynésiens, eux, y étaient arrivés bien plus tôt, probablement au XIIIe siècle."
+      ],
+      "source": "Te Ara ; NZHistory"
+    },
+    {
+      "type": "texte",
+      "titre": "Une rencontre qui tourne mal",
+      "paragraphes": [
+        "Le **19 décembre 1642**, les deux navires sont ancrés dans une baie du nord de l'île du Sud. Un canot māori heurte une barque néerlandaise.",
+        "**Quatre hommes** de l'équipage de Tasman meurent. Selon son journal, trois sont tués et un quatrième blessé à mort.",
+        "Tasman nomme l'endroit la « baie des Meurtriers ». Aujourd'hui, c'est Golden Bay. Il repart sans débarquer dans cette baie."
+      ],
+      "source": "Te Ara ; NZHistory"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Te Ara, « European discovery of New Zealand » (13 décembre 1642, 19 décembre)",
+        "NZHistory, « Abel Tasman sights the Southern Alps » (13 décembre 1642)",
+        "Journal de Tasman, cité par Papers Past (trois tués, un blessé à mort)"
+      ],
+      "question": "Auriez-vous osé reprendre la mer après ça ?"
+    }
+  ],
+  "legende": {
+    "contexte": "4 morts : le bilan de la rencontre entre l'équipage d'Abel Tasman et des Māori, le 19 décembre 1642. Six jours plus tôt, le 13 décembre, Tasman était devenu le premier Européen à apercevoir la Nouvelle-Zélande.\n\nIl avait quitté Batavia avec deux navires. Il repart sans débarquer dans la baie qu'il baptise « baie des Meurtriers », aujourd'hui Golden Bay.\n\nAuriez-vous osé reprendre la mer après ça ?\n\nSources : Te Ara, NZHistory, journal de Tasman (Papers Past). Photo de Golden Bay : Phillip Capper, CC BY 2.0.",
+    "hashtags": ["histoire", "nouvellezelande", "actu", "exploration"]
+  }
+}
