@@ -1,0 +1,51 @@
+{
+  "accent": "bleu",
+  "rubrique": "Premier vol",
+  "publier_a": "2026-12-14T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "12 s",
+      "phrase": "Durée du premier vol à moteur de l'histoire.",
+      "contexte": "Le 17 décembre 1903, trois jours après un essai raté.",
+      "image": "photo.jpg",
+      "cadrage": "50% 50%",
+      "credit": "Photo : John T. Daniels, 17 décembre 1903, domaine public (Library of Congress, Wikimedia Commons)",
+      "source": "NPS ; History.com ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Un premier essai raté, puis l'envol",
+      "paragraphes": [
+        "Le **14 décembre 1903**, à Kitty Hawk (Caroline du Nord), les frères Wright tentent un premier vol à moteur. Cet essai échoue.",
+        "L'avion est endommagé : il faut **3 jours** de réparations.",
+        "Le **17 décembre**, Orville Wright décolle enfin : **120 pieds (environ 37 mètres) en 12 secondes**. Le plus long vol du jour durera 59 secondes."
+      ],
+      "source": "History.com ; Wikipédia"
+    },
+    {
+      "type": "liste",
+      "titre": "Les 4 vols du 17 décembre 1903",
+      "lignes": [
+        { "gauche": "1er vol", "droite": "37 m en 12 s", "fort": true },
+        { "gauche": "2e vol", "droite": "53 m en 12 s" },
+        { "gauche": "3e vol", "droite": "61 m en 15 s" },
+        { "gauche": "4e vol", "droite": "260 m en 59 s" }
+      ],
+      "source": "NPS ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "National Park Service, « Wright Brothers » (4 vols du 17 décembre 1903)",
+        "Wikipédia, « Wright Flyer » (essai du 14 décembre, distances et durées)",
+        "History.com, « First airplane flies » (14 décembre, 3 jours de réparations, 120 pieds en 12 secondes)"
+      ],
+      "question": "Auriez-vous osé monter à bord de cet avion ?"
+    }
+  ],
+  "legende": {
+    "contexte": "12 secondes : c'est la durée du tout premier vol à moteur de l'histoire, réalisé par Orville Wright le 17 décembre 1903 à Kitty Hawk.\n\nTrois jours plus tôt, le 14 décembre, un premier essai avait échoué et endommagé l'avion. Le même jour du 17 décembre, quatre vols ont eu lieu, le plus long durant 59 secondes pour 260 mètres.\n\nAuriez-vous osé monter à bord de cet avion ?\n\nSources : National Park Service, Wikipédia, History.com. Photo : John T. Daniels (domaine public).",
+    "hashtags": ["histoire", "aviation", "actu", "freresWright"]
+  }
+}
