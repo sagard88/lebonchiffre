@@ -1,0 +1,52 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Espace",
+  "publier_a": "2026-12-14T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "35 000",
+      "phrase": "Kilomètres : Mariner 2 frôle Venus le 14 décembre 1962.",
+      "contexte": "Une première pour l'humanité.",
+      "image": "photo.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Image : NASA/JPL, domaine public (Wikimedia Commons)",
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "La première sonde à réussir une rencontre avec une autre planète",
+      "paragraphes": [
+        "Lancée le **27 août 1962** depuis Cap Canaveral, la sonde américaine Mariner 2 voyage plus de trois mois vers Venus.",
+        "Le **14 décembre 1962**, elle passe à près de **35 000 kilomètres** de la planète. Selon les sources, la distance exacte varie de 34 700 à 34 850 km.",
+        "La NASA la présente comme la première mission scientifique planétaire réussie de l'histoire."
+      ],
+      "source": "NASA ; JPL ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Ce que la sonde a découvert",
+      "paragraphes": [
+        "Mariner 2 a trouvé que Venus n'a **pas de champ magnétique notable** et donc pas de ceintures de radiations comme celles de la Terre.",
+        "Elle a aussi mesuré pour la première fois le **vent solaire**, ce flux de particules venu du Soleil, dans l'espace entre les planètes.",
+        "Ses mesures ont confirmé que Venus est très chaude en surface, ce que les scientifiques soupçonnaient grâce à l'effet de serre."
+      ],
+      "source": "NASA ; Caltech ; Wikimedia Commons (NASA/JPL)"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NASA, « Mariner 2 » (survol le 14 décembre 1962, distance, lancement le 27 août 1962)",
+        "NASA, « 60 years ago: Mariner 2 first to explore Venus » (21 564 miles, absence de champ magnétique)",
+        "Wikipédia, « Mariner 2 » (34 773 km)",
+        "JPL, « Mariner 2 » (première mission réussie vers une autre planète)"
+      ],
+      "question": "Quelle planète aimeriez-vous voir explorée de plus près ?"
+    }
+  ],
+  "legende": {
+    "contexte": "35 000 km : c'est, en gros, la distance à laquelle Mariner 2 est passée de Venus le 14 décembre 1962, première mission réussie vers une autre planète.\n\nLancée le 27 août 1962, la sonde américaine a montré que Venus n'a pas de champ magnétique notable et a mesuré le vent solaire entre les planètes. Selon les sources, la distance exacte varie de 34 700 à 34 850 km.\n\nQuelle planète aimeriez-vous voir explorée de plus près ?\n\nSources : NASA, JPL, Wikipédia, Caltech. Image : NASA/JPL, domaine public.",
+    "hashtags": ["espace", "nasa", "actu", "venus"]
+  }
+}

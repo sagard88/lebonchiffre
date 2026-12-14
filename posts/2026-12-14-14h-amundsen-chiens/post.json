@@ -1,0 +1,42 @@
+{
+  "accent": "rose",
+  "style": "photo",
+  "rubrique": "Pôle Sud",
+  "publier_a": "2026-12-14T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "11/52",
+      "phrase": "Chiens revenus du pôle Sud avec Amundsen, partis à 52.",
+      "contexte": "Il atteint le pôle le 14 décembre 1911.",
+      "image": "photo.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Photo d'archive : chiens de l'expédition de Mawson, 1912, State Library of NSW, sans restriction connue (Wikimedia Commons)",
+      "source": "Wikipédia ; Columbia University"
+    },
+    {
+      "type": "texte",
+      "titre": "Une conquête qui s'est jouée avec des chiens",
+      "paragraphes": [
+        "Le **14 décembre 1911**, le Norvégien Roald Amundsen et quatre compagnons atteignent le pôle Sud, après un voyage en traîneaux.",
+        "Ils sont partis avec **52 chiens**. Seuls **11** reviennent à la base, selon Wikipédia et l'université Columbia.",
+        "Ce sont donc 41 chiens sur 52 qui ne font pas le trajet retour.",
+        "La photo est une image d'archive d'une autre expédition polaire, celle de l'Australien Douglas Mawson en 1912 : elle montre un attelage du même type."
+      ],
+      "source": "Wikipédia ; Columbia University"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Comparison of the Amundsen and Scott expeditions » (14 décembre 1911, 52 chiens au départ, 11 au retour)",
+        "Columbia University (CCNMTL), « Amundsen » (5 hommes et 11 chiens de retour à la base)",
+        "American Museum of Natural History (AMNH) : 52 chiens dans l'équipe norvégienne"
+      ],
+      "question": "Auriez-vous tenté l'aventure polaire à l'époque ?"
+    }
+  ],
+  "legende": {
+    "contexte": "11 sur 52 : c'est le nombre de chiens revenus à la base avec Roald Amundsen après le pôle Sud, atteint le 14 décembre 1911. Ils étaient partis à 52.\n\nLe Norvégien et ses quatre compagnons ont fait le voyage en traîneaux à chiens. La photo est une image d'archive d'un attelage de l'expédition australienne de Mawson, en 1912.\n\nAuriez-vous tenté l'aventure polaire à l'époque ?\n\nSources : Wikipédia, Columbia University, AMNH. Photo : State Library of NSW.",
+    "hashtags": ["histoire", "polesud", "actu", "amundsen"]
+  }
+}
