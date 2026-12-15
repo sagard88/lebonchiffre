@@ -1,0 +1,41 @@
+{
+  "accent": "orange",
+  "style": "photo",
+  "rubrique": "Tour de Pise",
+  "publier_a": "2026-12-15T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "11 ans",
+      "phrase": "de fermeture pour la tour de Pise.",
+      "contexte": "Elle a rouvert le 15 décembre 2001.",
+      "image": "pise.jpg",
+      "cadrage": "50% 30%",
+      "credit": "Photo : Arne Müseler, CC BY-SA 3.0 de (Wikimedia Commons)",
+      "source": "Wikipédia ; Finestre sull'Arte ; History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "Fermée pour qu'elle ne tombe pas",
+      "paragraphes": [
+        "Le **7 janvier 1990**, la tour de Pise ferme au public. Les visites reprennent le **15 décembre 2001**, après près de onze ans de travaux.",
+        "Les ingénieurs n'ont pas cherché à la remettre droite. Ils ont retiré de la terre sous le côté nord de la tour, et ajouté de gros contrepoids en plomb.",
+        "Résultat : la tour penche **plus de 40 cm** de moins qu'avant. Elle reste inclinée, c'est ce qui la rend célèbre."
+      ],
+      "source": "Wikipédia ; Finestre sull'Arte ; History.com"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Tour de Pise » (fermeture le 7 janvier 1990, réouverture le 15 décembre 2001)",
+        "Finestre sull'Arte, 25 ans après la réouverture (dates, plomb, sous-excavation)",
+        "History.com, « Leaning Tower of Pisa reopens » (inclinaison réduite de 16 à 17 pouces)"
+      ],
+      "question": "Auriez-vous préféré qu'on la redresse complètement ?"
+    }
+  ],
+  "legende": {
+    "contexte": "11 ans de fermeture pour la tour de Pise, rouverte au public le 15 décembre 2001.\n\nFermée le 7 janvier 1990, elle a été stabilisée : de la terre retirée sous son côté nord et des contrepoids en plomb ont réduit son inclinaison de plus de 40 cm. Elle penche toujours.\n\nAuriez-vous préféré qu'on la redresse complètement ?\n\nSources : Wikipédia, Finestre sull'Arte, History.com. Photo : Arne Müseler (CC BY-SA 3.0 de).",
+    "hashtags": ["pise", "italie", "actu", "histoire"]
+  }
+}
