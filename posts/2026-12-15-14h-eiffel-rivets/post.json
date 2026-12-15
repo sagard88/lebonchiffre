@@ -1,0 +1,41 @@
+{
+  "accent": "jaune",
+  "style": "photo",
+  "rubrique": "Tour Eiffel",
+  "publier_a": "2026-12-15T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "2,5 M",
+      "phrase": "de rivets dans la tour Eiffel.",
+      "contexte": "Gustave Eiffel est né un 15 décembre, en 1832.",
+      "image": "eiffel10.jpg",
+      "cadrage": "50% 40%",
+      "credit": "Photo : Orgio89, CC0 (Wikimedia Commons)",
+      "source": "Wikipédia ; site de la tour Eiffel"
+    },
+    {
+      "type": "texte",
+      "titre": "Moins de la moitié posée sur le chantier",
+      "paragraphes": [
+        "La tour Eiffel compte **2 500 000 rivets**. Seuls **1 050 846** ont été posés sur le chantier, soit **42 %**.",
+        "Les **1 449 154** autres ont donc été posés avant, hors du chantier.",
+        "Autrement dit, plus de la moitié des rivets de la tour étaient déjà en place quand les pièces sont arrivées sur le chantier."
+      ],
+      "source": "Wikipédia ; Structurae"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Tour Eiffel » (2,5 millions de rivets)",
+        "Structurae, « Tour Eiffel » (1 050 846 rivets posés sur le chantier)",
+        "Wikipédia, « Gustave Eiffel » (né le 15 décembre 1832 à Dijon)"
+      ],
+      "question": "Quel autre monument aimeriez-vous voir décortiquer en chiffres ?"
+    }
+  ],
+  "legende": {
+    "contexte": "2,5 millions de rivets : c'est ce que compte la tour Eiffel, conçue par la société de Gustave Eiffel, né le 15 décembre 1832 à Dijon.\n\nSeuls 1 050 846 ont été posés sur le chantier, soit 42 %. Les autres l'ont été avant, lors de l'assemblage des pièces.\n\nQuel autre monument aimeriez-vous voir décortiquer en chiffres ?\n\nSources : Wikipédia, Structurae. Photo : Orgio89 (CC0).",
+    "hashtags": ["toureiffel", "paris", "actu", "histoire"]
+  }
+}

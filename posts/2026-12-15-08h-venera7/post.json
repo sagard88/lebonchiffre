@@ -1,0 +1,50 @@
+{
+  "accent": "turquoise",
+  "style": "photo",
+  "rubrique": "Vénus",
+  "publier_a": "2026-12-15T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "20 min",
+      "phrase": "de signal reçu depuis le sol de Vénus.",
+      "contexte": "15 décembre 1970 : une première mondiale.",
+      "image": "venera7.jpg",
+      "cadrage": "50% 20%",
+      "credit": "Photo : Stanislav Kozlovskiy, CC BY-SA 4.0 (maquette de Venera 7, Wikimedia Commons)",
+      "source": "Wikipédia ; Science Museum"
+    },
+    {
+      "type": "texte",
+      "titre": "Une première sur une autre planète",
+      "paragraphes": [
+        "Le **15 décembre 1970**, la sonde soviétique **Venera 7** arrive sur Vénus. Lancée le 17 août 1970, c'est la première à se poser sur une autre planète.",
+        "Elle est aussi la première à envoyer des mesures **depuis la surface** d'une autre planète.",
+        "Son signal est faible, mais les scientifiques le captent sur Terre."
+      ],
+      "source": "Wikipédia ; Science Museum"
+    },
+    {
+      "type": "texte",
+      "titre": "Une chaleur écrasante, puis le silence",
+      "paragraphes": [
+        "Au sol, la sonde mesure plus de **460 °C** : 465 °C selon le Science Museum, 475 °C selon Wikipédia.",
+        "Elle émet depuis la surface pendant **20 à 23 minutes** selon les sources, puis ses batteries sont épuisées.",
+        "Ces quelques minutes ont suffi : on savait enfin ce qu'il se passe sur le sol de Vénus."
+      ],
+      "source": "Wikipédia ; Science Museum"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Venera 7 » (date, mesures, transmission)",
+        "Science Museum, « How to land on Venus » (premier atterrissage en douceur, 23 minutes, 465 °C)"
+      ],
+      "question": "Auriez-vous parié sur un signal venu de Vénus en 1970 ?"
+    }
+  ],
+  "legende": {
+    "contexte": "20 minutes : c'est environ le temps pendant lequel la sonde soviétique Venera 7 a envoyé des mesures depuis le sol de Vénus, après s'être posée le 15 décembre 1970. C'est la première fois qu'un engin se pose sur une autre planète.\n\nAu sol, elle a mesuré plus de 460 °C. Selon les sources, elle a émis 20 à 23 minutes depuis la surface avant l'épuisement de ses batteries.\n\nAuriez-vous parié sur un signal venu de Vénus en 1970 ?\n\nSources : Wikipédia, Science Museum. Photo : Stanislav Kozlovskiy (CC BY-SA 4.0), maquette de Venera 7.",
+    "hashtags": ["espace", "venus", "actu", "histoire"]
+  }
+}
