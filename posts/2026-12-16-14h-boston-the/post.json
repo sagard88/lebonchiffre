@@ -1,0 +1,51 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Boston Tea Party",
+  "publier_a": "2026-12-16T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "340",
+      "phrase": "caisses de thé jetées à la mer.",
+      "contexte": "Boston, 16 décembre 1773, en une soirée.",
+      "image": "the.jpg",
+      "cadrage": "78% 40%",
+      "credit": "Lithographie de Nathaniel Currier, domaine public (Wikimedia Commons)",
+      "source": "Wikipédia ; Battlefields.org ; History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "Plus de 40 tonnes de thé à l'eau",
+      "paragraphes": [
+        "Le **16 décembre 1773**, des colons américains montent à bord de **trois navires** amarrés à Boston : le Dartmouth, l'Eleanor et le Beaver.",
+        "Ils jettent dans le port **340 caisses de thé** (342 selon certaines sources), soit plus de **90 000 livres**, plus de 40 tonnes.",
+        "Ils étaient entre **30 et 130 hommes** à bord, selon les estimations."
+      ],
+      "source": "Wikipédia ; Battlefields.org ; History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "La réponse de Londres",
+      "paragraphes": [
+        "Les colons protestaient contre une loi qui donnait à la Compagnie britannique des Indes orientales un avantage pour vendre son thé en Amérique.",
+        "Le Parlement britannique répond par les lois dites **« intolérables »** : le port de Boston est fermé, entre autres mesures.",
+        "Les colonies s'y opposent, et le **premier Congrès continental** se réunit en septembre 1774."
+      ],
+      "source": "Battlefields.org ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Boston Tea Party » (16 décembre 1773, 340 ou 342 caisses, 92 616 livres, trois navires)",
+        "Battlefields.org, « The Boston Tea Party » (342 caisses, 30 à 130 hommes, lois dites intolérables)",
+        "History.com (342 caisses, plus de 90 000 livres)"
+      ],
+      "question": "Auriez-vous jeté le thé à l'eau ?"
+    }
+  ],
+  "legende": {
+    "contexte": "340 caisses de thé jetées à la mer à Boston, le 16 décembre 1773.\n\nCe soir-là, des colons montent à bord de trois navires et vident plus de 90 000 livres de thé, plus de 40 tonnes, dans le port. Le nombre de caisses est de 340 ou 342 selon les sources.\n\nAuriez-vous jeté le thé à l'eau ?\n\nSources : Wikipédia, Battlefields.org, History.com. Image : Nathaniel Currier (domaine public).",
+    "hashtags": ["histoire", "bostonteaparty", "actu", "etatsunis"]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "accent": "rouge",
+  "style": "photo",
+  "rubrique": "Mont Fuji",
+  "publier_a": "2026-12-16T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "319 ans",
+      "phrase": "sans éruption pour le mont Fuji.",
+      "contexte": "La dernière a commencé le 16 décembre 1707.",
+      "image": "fuji.jpg",
+      "cadrage": "20% 0%",
+      "credit": "Photo : Olivier Bruchez, CC BY-SA 2.0 (Wikimedia Commons)",
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "texte",
+      "titre": "Le jour où le Fuji s'est réveillé",
+      "paragraphes": [
+        "Le **16 décembre 1707**, le mont Fuji entre en éruption. C'est la dernière éruption confirmée du volcan, qui culmine au Japon.",
+        "Les cendres retombent sur Edo, l'ancien nom de Tokyo, à **près de 100 km**. Elles y forment une couche de **plusieurs centimètres**.",
+        "L'éruption est classée **5 sur 8** sur l'échelle d'explosivité des volcans."
+      ],
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "texte",
+      "titre": "Un volcan endormi, pas éteint",
+      "paragraphes": [
+        "L'éruption de 1707 se prolonge jusqu'en 1708. Elle survient **49 jours** après un séisme, le 28 octobre 1707.",
+        "Depuis, **319 ans** de silence : trois éruptions ont été signalées entre 1708 et 1854, mais aucune n'est confirmée.",
+        "Ces **319 ans** sont comptés depuis le début de l'éruption, le 16 décembre 1707."
+      ],
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Hōei eruption » (début le 16 décembre 1707, cendres sur Edo, dernière éruption confirmée)",
+        "Smithsonian Magazine, « It's been more than 300 years since Mount Fuji last erupted » (16 décembre 1707, séisme du 28 octobre, indice 5)"
+      ],
+      "question": "Auriez-vous imaginé le Fuji capable de recouvrir Tokyo de cendres ?"
+    }
+  ],
+  "legende": {
+    "contexte": "319 ans sans éruption pour le mont Fuji. La dernière a commencé le 16 décembre 1707.\n\nCe jour-là, le volcan japonais se réveille. Les cendres retombent sur Edo, l'ancien nom de Tokyo, à près de 100 km, sur plusieurs centimètres d'épaisseur. L'éruption se prolonge jusqu'en 1708.\n\nAuriez-vous imaginé le Fuji capable de recouvrir Tokyo de cendres ?\n\nSources : Wikipédia, Smithsonian Magazine. Photo : Olivier Bruchez (CC BY-SA 2.0).",
+    "hashtags": ["fuji", "japon", "actu", "volcan", "histoire"]
+  }
+}
