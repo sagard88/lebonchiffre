@@ -1,0 +1,51 @@
+{
+  "accent": "jaune",
+  "style": "photo",
+  "rubrique": "Les Simpson",
+  "publier_a": "2026-12-17T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "800",
+      "phrase": "épisodes depuis le premier, diffusé le 17 décembre 1989.",
+      "contexte": "Le tout premier était un épisode de Noël.",
+      "image": "krusty.jpg",
+      "cadrage": "35% 0%",
+      "credit": "Photo : istolethetv, CC BY 2.0 (Wikimedia Commons). Boîtes de céréales Krusty-O's, 7-Eleven, 2007",
+      "source": "Wikipédia ; Associated Press"
+    },
+    {
+      "type": "texte",
+      "titre": "Le premier épisode n'était pas prévu en premier",
+      "paragraphes": [
+        "Le **17 décembre 1989**, la chaîne américaine Fox diffuse « Simpsons Roasting on an Open Fire », le **premier épisode** de la série.",
+        "La chaîne comptait débuter plus tôt à l'automne avec un autre épisode, « Some Enchanted Evening ». De **gros problèmes d'animation** ont tout retardé.",
+        "C'est donc un **épisode de Noël** qui ouvre la série, et non celui prévu au départ."
+      ],
+      "source": "Wikipédia ; Yahoo"
+    },
+    {
+      "type": "liste",
+      "titre": "37 ans plus tard, la série continue",
+      "lignes": [
+        { "gauche": "1989", "droite": "17 décembre : premier épisode, sur la chaîne Fox" },
+        { "gauche": "2026", "droite": "15 février : 800e épisode, « Irrational Treasure »", "fort": true },
+        { "gauche": "Après", "droite": "saison 40 au moins : c'est ce que dit la production" }
+      ],
+      "source": "Associated Press ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Simpsons Roasting on an Open Fire » (diffusion le 17 décembre 1989, retard d'animation)",
+        "Associated Press, « After 800 episodes, The Simpsons creators look back and ahead » (13 février 2026)",
+        "Wikipédia, « The Simpsons » (renouvellement annoncé le 2 avril 2025)"
+      ],
+      "question": "Quel est votre épisode préféré des Simpson ?"
+    }
+  ],
+  "legende": {
+    "contexte": "800 épisodes depuis le premier, diffusé le 17 décembre 1989.\n\nCe soir-là, la chaîne Fox lance « Simpsons Roasting on an Open Fire », un épisode de Noël. De gros problèmes d'animation avaient retardé l'épisode prévu pour ouvrir la série. Le 800e épisode a été diffusé le 15 février 2026.\n\nQuel est votre épisode préféré des Simpson ?\n\nSources : Wikipédia, Associated Press. Image : istolethetv, CC BY 2.0.",
+    "hashtags": ["simpsons", "serie", "actu", "television"]
+  }
+}

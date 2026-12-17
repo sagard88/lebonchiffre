@@ -1,0 +1,50 @@
+{
+  "accent": "violet",
+  "style": "photo",
+  "rubrique": "Beethoven",
+  "publier_a": "2026-12-17T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "256 ans",
+      "phrase": "que Beethoven est baptisé, le 17 décembre 1770.",
+      "contexte": "Sa date de naissance, elle, est inconnue.",
+      "image": "beethoven.jpg",
+      "cadrage": "50% 10%",
+      "credit": "Portrait par Joseph Karl Stieler, 1820, domaine public (Wikimedia Commons)",
+      "source": "Wikipédia ; Beethoven-Haus Bonn"
+    },
+    {
+      "type": "texte",
+      "titre": "Une naissance sans acte de naissance",
+      "paragraphes": [
+        "Le seul document qui existe est l'**acte de baptême**, daté du **17 décembre 1770**, à Bonn (Allemagne).",
+        "À l'époque, on baptisait les bébés dans les 24 heures. Beethoven serait donc né le **16 ou le 17 décembre**.",
+        "Le **16 décembre** est la date retenue par la plupart des spécialistes, mais **aucun document** ne la prouve."
+      ],
+      "source": "Wikipédia ; Beethoven-Haus Bonn"
+    },
+    {
+      "type": "liste",
+      "titre": "Ce que l'on sait de sa vie",
+      "lignes": [
+        { "gauche": "16 déc.", "droite": "1770 : naissance la plus probable, sans preuve écrite" },
+        { "gauche": "17 déc.", "droite": "1770 : baptême à Bonn, la seule date écrite", "fort": true },
+        { "gauche": "26 mars", "droite": "1827 : mort à Vienne, à 56 ans" }
+      ],
+      "source": "Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Ludwig van Beethoven » (baptême le 17 décembre 1770, pas d'acte de naissance, mort à 56 ans)",
+        "Beethoven-Haus Bonn, acte de baptême signé du pasteur Peter Isbach (17 décembre 1770)"
+      ],
+      "question": "Quelle œuvre de Beethoven vous touche le plus ?"
+    }
+  ],
+  "legende": {
+    "contexte": "256 ans que Beethoven est baptisé, le 17 décembre 1770, à Bonn.\n\nC'est le seul document qui existe : on ne connaît pas sa date de naissance exacte. À l'époque, on baptisait dans les 24 heures, donc il est né le 16 ou le 17 décembre. Les spécialistes retiennent le 16, sans preuve écrite.\n\nQuelle œuvre de Beethoven vous touche le plus ?\n\nSources : Wikipédia, Beethoven-Haus Bonn. Image : Joseph Karl Stieler (domaine public).",
+    "hashtags": ["beethoven", "musique", "actu", "histoire"]
+  }
+}
