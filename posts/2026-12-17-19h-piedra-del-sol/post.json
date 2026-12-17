@@ -1,0 +1,58 @@
+{
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Pierre du Soleil",
+  "publier_a": "2026-12-17T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "24 t",
+      "phrase": "de pierre déterrées en plein Mexico, le 17 décembre 1790.",
+      "contexte": "Elle était cachée sous la place centrale.",
+      "image": "pierre.jpg",
+      "cadrage": "50% 15%",
+      "credit": "Photo : Rob Young, CC BY 2.0 (Wikimedia Commons)",
+      "source": "Wikipédia ; Milenio"
+    },
+    {
+      "type": "texte",
+      "titre": "Découverte par hasard, sous les pavés",
+      "paragraphes": [
+        "Le **17 décembre 1790**, des travaux de pavage dans la place principale de Mexico (le Zócalo) font apparaître un énorme bloc de pierre sculptée.",
+        "Le disque mesure environ **3,60 mètres** de diamètre et pèse **environ 24 tonnes**. Selon les sources, 24 ou 24,5 tonnes.",
+        "C'est la célèbre **Pierre du Soleil**, œuvre du peuple mexica (aztèque)."
+      ],
+      "source": "Wikipédia ; Milenio"
+    },
+    {
+      "type": "liste",
+      "titre": "Du sol de la place à un musée",
+      "lignes": [
+        { "gauche": "1790", "droite": "Découverte dans le Zócalo", "fort": true },
+        { "gauche": "1964", "droite": "Installée au Musée national d'anthropologie, où elle est toujours" }
+      ],
+      "source": "Wikipédia ; Milenio"
+    },
+    {
+      "type": "texte",
+      "titre": "Ce n'est peut-être pas un calendrier",
+      "paragraphes": [
+        "On l'appelle souvent « calendrier aztèque ». Or, selon l'Institut national d'anthropologie et d'histoire du Mexique (cité par Milenio), il n'aurait pas servi de calendrier.",
+        "L'archéologue Felipe Solís pense qu'elle a pu servir de **plateforme pour des cérémonies**."
+      ],
+      "source": "Milenio"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Aztec calendar stone » (découverte le 17 décembre 1790, 24 590 kg, 3,6 m, musée depuis 1964)",
+        "Milenio, « La piedra de sol, así fue su descubrimiento » (17 décembre 1790, 3,60 m, environ 24 tonnes, musée en 1964, usage discuté)"
+      ],
+      "question": "Seriez-vous allé voir cette pierre à Mexico ?"
+    }
+  ],
+  "legende": {
+    "contexte": "24 tonnes de pierre déterrées en plein Mexico, le 17 décembre 1790.\n\nCe jour-là, des travaux de pavage font apparaître la Pierre du Soleil sous le Zócalo, la place centrale. Elle mesure environ 3,60 mètres de diamètre. Souvent appelée « calendrier aztèque », elle n'aurait peut-être jamais servi de calendrier.\n\nSeriez-vous allé voir cette pierre à Mexico ?\n\nSources : Wikipédia, Milenio. Photo : Rob Young (CC BY 2.0).",
+    "hashtags": ["mexique", "histoire", "actu", "archeologie"]
+  }
+}
