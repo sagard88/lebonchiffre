@@ -1,0 +1,58 @@
+{
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Espace",
+  "publier_a": "2026-12-18T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "68 ans",
+      "phrase": "depuis le 18 décembre 1958, premier satellite de communication.",
+      "contexte": "Sa première émission : la voix d'un président.",
+      "image": "atlas.jpg",
+      "cadrage": "50% 5%",
+      "credit": "Photo : U.S. Air Force (domaine public, Wikimedia Commons)",
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "texte",
+      "titre": "Une voix humaine venue de l'espace",
+      "paragraphes": [
+        "Le **18 décembre 1958**, les États-Unis lancent SCORE depuis Cap Canaveral, avec une fusée Atlas. C'est le **premier satellite de communication** du monde.",
+        "À bord, deux magnétophones. Le président Dwight Eisenhower y a enregistré un message de Noël, qui souhaite la paix et la bonne volonté à tous les peuples.",
+        "C'est la **première voix humaine diffusée depuis l'espace**."
+      ],
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "texte",
+      "titre": "Un message écrit à la dernière minute",
+      "paragraphes": [
+        "Eisenhower devait d'abord enregistrer un simple message d'essai, sec et technique.",
+        "Au dernier moment, il l'a remplacé par un **message de Noël**. Il commence ainsi : « Grâce aux merveilles du progrès scientifique, ma voix vous parvient d'un satellite qui tourne dans l'espace. »"
+      ],
+      "source": "Smithsonian Magazine"
+    },
+    {
+      "type": "chiffres",
+      "titre": "Un tout petit satellite",
+      "chiffres": [
+        { "valeur": "68 kg", "texte": "pour la charge de communication, soit environ 150 livres." },
+        { "valeur": "35 jours", "texte": "en orbite environ : 34 ou 35 selon les sources." }
+      ],
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « SCORE (satellite) » (lancement le 18 décembre 1958, premier satellite de communication, première voix diffusée depuis l'espace, 68 kg, orbite 34 jours)",
+        "Smithsonian Magazine, « Celebrate Christmas With the First Voice Ever Broadcast in Space » (message de Noël, premières, 35 jours, un peu plus de 150 livres)"
+      ],
+      "question": "Quel message enverriez-vous depuis l'espace ?"
+    }
+  ],
+  "legende": {
+    "contexte": "68 ans depuis le 18 décembre 1958 : le premier satellite de communication.\n\nCe jour-là, les États-Unis lancent SCORE avec une fusée Atlas. À bord, un message de Noël du président Eisenhower : la première voix humaine diffusée depuis l'espace. Il avait remplacé au dernier moment un simple message d'essai.\n\nQuel message enverriez-vous depuis l'espace ?\n\nSources : Wikipédia, Smithsonian Magazine. Photo : U.S. Air Force (domaine public).",
+    "hashtags": ["espace", "histoire", "actu", "nasa"]
+  }
+}

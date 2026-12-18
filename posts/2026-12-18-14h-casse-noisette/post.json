@@ -1,0 +1,48 @@
+{
+  "accent": "rose",
+  "style": "photo",
+  "rubrique": "Casse-Noisette",
+  "publier_a": "2026-12-18T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "134 ans",
+      "phrase": "depuis la première de Casse-Noisette, le 18 décembre 1892.",
+      "contexte": "Ce soir-là, le ballet n'a pas fait l'unanimité.",
+      "image": "fee.jpg",
+      "cadrage": "50% 8%",
+      "credit": "Photo : scillystuff, CC BY 2.0 (Wikimedia Commons), Royal Ballet en 2009",
+      "source": "Wikipédia ; Petipa Society"
+    },
+    {
+      "type": "texte",
+      "titre": "Un ballet joué avec un opéra",
+      "paragraphes": [
+        "Le **18 décembre 1892** (6 décembre selon l'ancien calendrier russe), Casse-Noisette est joué pour la première fois au théâtre Mariinsky, à Saint-Pétersbourg.",
+        "Il passe **le même soir** qu'*Iolanta*, le dernier opéra de Tchaikovski. Le directeur des théâtres impériaux avait commandé les deux œuvres au compositeur après La Belle au bois dormant.",
+        "Tchaikovski n'était au départ **pas enthousiaste** pour ce sujet."
+      ],
+      "source": "Wikipédia ; Petipa Society"
+    },
+    {
+      "type": "texte",
+      "titre": "Une première loin du triomphe",
+      "paragraphes": [
+        "Les critiques jugent l'histoire déséquilibrée. La fée Dragée n'apparaît qu'au **second acte**. La musique, elle, est mieux accueillie.",
+        "Le chorégraphe Marius Petipa, tombé malade en août 1892, a dû laisser la main à son assistant **Lev Ivanov**."      ],
+      "source": "Wikipédia ; Petipa Society"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « The Nutcracker » (première le 18 décembre 1892 au Mariinsky, avec Iolanta, accueil mitigé, Petipa et Ivanov)",
+        "Petipa Society, « The Nutcracker » (commande, maladie de Petipa, accueil mitigé à négatif du ballet, musique mieux reçue)"
+      ],
+      "question": "Avez-vous déjà vu Casse-Noisette à Noël ?"
+    }
+  ],
+  "legende": {
+    "contexte": "134 ans depuis la première de Casse-Noisette, le 18 décembre 1892.\n\nCe soir-là, au théâtre Mariinsky de Saint-Pétersbourg, le ballet est joué avec l'opéra Iolanta. Le public et les critiques ne sont pas conquis : l'histoire est jugée déséquilibrée, la musique mieux accueillie.\n\nAvez-vous déjà vu Casse-Noisette à Noël ?\n\nSources : Wikipédia, Petipa Society. Photo : scillystuff (CC BY 2.0).",
+    "hashtags": ["culture", "danse", "actu", "noel"]
+  }
+}
