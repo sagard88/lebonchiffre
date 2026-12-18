@@ -1,0 +1,49 @@
+{
+  "accent": "turquoise",
+  "rubrique": "Piltdown",
+  "publier_a": "2026-12-18T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "41 ans",
+      "phrase": "de faux « chaînon manquant » : l'homme de Piltdown.",
+      "contexte": "Annoncé le 18 décembre 1912, démasqué en novembre 1953.",
+      "image": "rec.jpg",
+      "cadrage": "50% 8%",
+      "credit": "Reconstitution de J. H. McGregor, 1915 (domaine public, Wikimedia Commons)",
+      "source": "Natural History Museum ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Une découverte présentée à Londres",
+      "paragraphes": [
+        "Le **18 décembre 1912**, lors d'une réunion de la Société géologique de Londres, des fragments de crâne et de mâchoire sont présentés comme les restes d'un ancêtre de l'humanité.",
+        "Ils auraient été trouvés dans une gravière de **Piltdown**, dans le Sussex (Angleterre). Le fossile est baptisé Eoanthropus dawsoni, « l'homme de l'aube de Dawson ».",
+        "Pendant des décennies, il est accepté par une grande partie des scientifiques, malgré des doutes dès le début."
+      ],
+      "source": "Natural History Museum ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Le fossile était un montage",
+      "paragraphes": [
+        "En **1953**, le Muséum d'histoire naturelle de Londres le déclare faux. Un test au fluor, dès 1949, avait déjà montré que les os étaient bien plus récents que prévu.",
+        "Le crâne est **humain**, issu de deux ou trois squelettes, peut-être médiévaux. La mâchoire et la canine viennent d'un **orang-outan**.",
+        "Une étude de 2016 désigne Charles Dawson comme le faussaire le plus probable."
+      ],
+      "source": "Natural History Museum ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Natural History Museum, « Piltdown Man hoax » (annonce le 18 décembre 1912, faux déclaré en 1953, composition du fossile)",
+        "Wikipédia, « Piltdown Man » (présentation à la Société géologique, exposition de la supercherie en 1953, étude de 2016)"
+      ],
+      "question": "Quelle fausse découverte vous a le plus surpris ?"
+    }
+  ],
+  "legende": {
+    "contexte": "41 ans de faux « chaînon manquant » : l'homme de Piltdown.\n\nLe 18 décembre 1912, à Londres, des fragments d'os sont présentés comme les restes d'un ancêtre de l'humanité. En 1953, le Muséum d'histoire naturelle de Londres révèle le montage : un crâne humain et une mâchoire d'orang-outan.\n\nQuelle fausse découverte vous a le plus surpris ?\n\nSources : Natural History Museum, Wikipédia. Image : J. H. McGregor (domaine public).",
+    "hashtags": ["science", "histoire", "actu", "piltdown"]
+  }
+}
