@@ -1,0 +1,51 @@
+{
+  "accent": "orange",
+  "rubrique": "Apollo 17",
+  "style": "photo",
+  "publier_a": "2026-12-19T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "54 ans",
+      "phrase": "depuis le retour des derniers marcheurs lunaires.",
+      "contexte": "Apollo 17 amerrit le 19 décembre 1972.",
+      "image": "cernan.jpg",
+      "cadrage": "50% 10%",
+      "credit": "Image : NASA (Wikimedia Commons)",
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Le retour de la sixième et dernière mission sur la Lune",
+      "paragraphes": [
+        "Le **19 décembre 1972**, la capsule d'Apollo 17 amerrit dans l'océan Pacifique, près des Samoa américaines.",
+        "La mission avait décollé le **7 décembre 1972**. Elle a duré **plus de 12 jours**.",
+        "Apollo 17 est le **sixième** et dernier alunissage habité du programme Apollo."
+      ],
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Le dernier à laisser ses empreintes",
+      "paragraphes": [
+        "Le commandant **Eugene Cernan** est décrit par la NASA comme la dernière personne à avoir laissé ses empreintes sur la Lune.",
+        "Il a posé le pied sur le sol lunaire avec **Harrison Schmitt**. Depuis, plus aucun être humain n'a marché sur la Lune.",
+        "La NASA présente cet amerrissage comme la fin de la première phase de l'exploration lunaire habitée américaine."
+      ],
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NASA, « 50 years ago: Apollo 17 splashdown » (amerrissage le 19 décembre 1972, durée de la mission)",
+        "NASA, page de la mission Apollo 17 (Eugene Cernan, dernier à laisser ses empreintes)",
+        "Wikipédia, « Apollo 17 » (lancement le 7 décembre 1972, sixième et dernier alunissage habité)"
+      ],
+      "question": "Aimeriez-vous voir un humain remarcher sur la Lune ?"
+    }
+  ],
+  "legende": {
+    "contexte": "54 ans depuis le retour des derniers marcheurs lunaires.\n\nLe 19 décembre 1972, la capsule d'Apollo 17 amerrit dans le Pacifique après plus de 12 jours de mission. C'est le sixième et dernier alunissage habité du programme Apollo : depuis, plus personne n'a marché sur la Lune.\n\nAimeriez-vous voir un humain remarcher sur la Lune ?\n\nSources : NASA, Wikipédia. Image : NASA.",
+    "hashtags": ["espace", "histoire", "actu", "apollo17"]
+  }
+}

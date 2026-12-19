@@ -1,0 +1,40 @@
+{
+  "accent": "rouge",
+  "rubrique": "Dickens",
+  "style": "photo",
+  "publier_a": "2026-12-19T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "6 000",
+      "phrase": "exemplaires d'Un chant de Noël, épuisés avant le 25 décembre.",
+      "contexte": "Publié à Londres le 19 décembre 1843.",
+      "image": "marley.jpg",
+      "cadrage": "50% 10%",
+      "credit": "Illustration : John Leech, 1843 (domaine public, Wikimedia Commons)",
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "texte",
+      "titre": "Un tirage vendu en quelques jours",
+      "paragraphes": [
+        "Le **19 décembre 1843**, Charles Dickens publie à Londres « Un chant de Noël » (A Christmas Carol).",
+        "Le premier tirage compte **6 000 exemplaires**. Il est entièrement vendu au plus tard le **24 décembre 1843**, soit en 5 jours au maximum.",
+        "L'image de couverture vient de l'édition d'origine : le fantôme de Marley apparaît à Scrooge."
+      ],
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « A Christmas Carol » (publication le 19 décembre 1843, premier tirage de 6 000 exemplaires, vendu avant le 24 décembre)",
+        "Smithsonian Magazine, « A Christmas Carol » (publié le 19 décembre 1843, 6 000 exemplaires épuisés avant la veille de Noël)"
+      ],
+      "question": "Quel conte de Noël relisez-vous chaque année ?"
+    }
+  ],
+  "legende": {
+    "contexte": "6 000 exemplaires d'Un chant de Noël, épuisés avant le 25 décembre.\n\nLe 19 décembre 1843, Charles Dickens publie à Londres ce court récit. Le premier tirage de 6 000 exemplaires est vendu au plus tard le 24 décembre, il y a 183 ans.\n\nQuel conte de Noël relisez-vous chaque année ?\n\nSources : Wikipédia, Smithsonian Magazine. Illustration : John Leech (domaine public).",
+    "hashtags": ["culture", "histoire", "actu", "dickens"]
+  }
+}
