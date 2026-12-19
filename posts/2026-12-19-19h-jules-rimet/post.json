@@ -1,0 +1,50 @@
+{
+  "accent": "violet",
+  "rubrique": "Coupe du monde",
+  "style": "photo",
+  "publier_a": "2026-12-19T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "43 ans",
+      "phrase": "que la vraie coupe du monde de football a disparu.",
+      "contexte": "Volée à Rio le 19 décembre 1983, jamais retrouvée.",
+      "image": "rimet.jpg",
+      "cadrage": "50% 25%",
+      "credit": "Photo : Ben Sutherland, réplique exposée au National Football Museum (domaine public, Wikimedia Commons)",
+      "source": "Wikipédia ; A&E"
+    },
+    {
+      "type": "texte",
+      "titre": "Un vol dans le siège de la fédération brésilienne",
+      "paragraphes": [
+        "Le **19 décembre 1983**, la coupe Jules Rimet est volée à Rio de Janeiro, au siège de la Confédération brésilienne de football.",
+        "Elle était rangée dans une vitrine à vitre pare-balles. Les voleurs ont fait sauter le fond en bois, à l'arrière.",
+        "Le Brésil la conservait pour toujours depuis son **troisième titre mondial, en 1970**."
+      ],
+      "source": "Wikipédia ; A&E"
+    },
+    {
+      "type": "texte",
+      "titre": "Retrouvée en 1966, perdue pour de bon en 1983",
+      "paragraphes": [
+        "Ce n'était pas son premier vol. En **mars 1966**, la coupe est volée à Londres, quatre mois avant la Coupe du monde.",
+        "Elle est retrouvée **une semaine plus tard** par un chien nommé **Pickles**, sous un buisson, enveloppée dans du papier journal.",
+        "En 1983, aucun chien héros : la coupe n'a **jamais été retrouvée**. On croit qu'elle a été fondue, mais personne ne l'a prouvé."
+      ],
+      "source": "Wikipédia ; A&E"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Jules Rimet Trophy » (vol du 19 décembre 1983 à Rio, vol de 1966, coupe jamais retrouvée)",
+        "A&E, « Brazil Jules Rimet trophy stolen 1983 » (vol du 19 décembre 1983, chien Pickles en 1966, coupe conservée par le Brésil en 1970)"
+      ],
+      "question": "Fondue ou chez un collectionneur : que pensez-vous qu'elle est devenue ?"
+    }
+  ],
+  "legende": {
+    "contexte": "43 ans que la vraie coupe du monde de football a disparu.\n\nLe 19 décembre 1983, la coupe Jules Rimet est volée au siège de la Confédération brésilienne de football, à Rio. Le Brésil la gardait pour toujours depuis son troisième titre, en 1970. Déjà volée en 1966 puis retrouvée par le chien Pickles, elle n'a cette fois jamais reparu. On pense qu'elle a été fondue, sans preuve.\n\nFondue ou chez un collectionneur : que pensez-vous qu'elle est devenue ?\n\nSources : Wikipédia, A&E. Photo : Ben Sutherland (réplique, domaine public).",
+    "hashtags": ["football", "histoire", "actu", "coupedumonde"]
+  }
+}
