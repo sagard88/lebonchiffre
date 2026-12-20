@@ -1,6 +1,4 @@
-**Post prêt mais NON publié** : `INSTAGRAM_TOKEN` manque dans `.env` (même erreur que les posts de 8 h et 14 h). Il faut relancer `npm run jeton`, puis `npm run publier -- posts/2026-12-01-15h-dette-france`.
-
-- **Chiffre :** la dette publique de la France atteint 119 % du PIB fin juin 2026 (3 595,5 Md€, +59,6 Md€ en trois mois). Source : Insee, 29 septembre 2026.
-- **Comparaison :** Grèce 140,8 %, Italie 139,9 %, France 119,1 %, Espagne 101,4 %, zone euro 88,8 %, UE 82,9 % (Eurostat du 21 octobre 2026 via Euronews et Eunews ; Espagne confirmée par la Banco de España). Graphique en page 3.
-- **Choix :** Belgique et Allemagne absentes du graphique, faute de deuxième source pour le 2e trimestre 2026. L'Allemagne est citée en page 4 à 62,8 % fin 2025, datée clairement.
-- **Image :** ministère de l'Économie à Bercy, Arthur Weidmann, CC BY-SA 4.0. Accent rouge, 5 pages, toutes relues sauf les pages 2 et 5.
+Mode brûlant du 20/12 à 12 h 57 : rien publié.
+Sujet de la veille : la mobilisation du 19 décembre contre la vie chère. Je n'ai trouvé aucun bilan de participation officiel après la journée : seulement « 100 000 » annoncé par l'Union Étudiante (source militante unique) et 70 000 policiers mobilisés (dispositif annoncé, pas un bilan). La règle des 2 sources n'est pas remplie.
+Autre blocage : `.env` est absent du dépôt, donc INSTAGRAM_TOKEN manque et aucune publication n'est possible (`npm run jeton`).
+Pour réessayer : donne-moi un chiffre de participation officiel (ministère, CGT) avec sa source.
