@@ -1,0 +1,50 @@
+{
+  "accent": "vert",
+  "rubrique": "Nucléaire",
+  "style": "photo",
+  "publier_a": "2026-12-20T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "75 ans",
+      "phrase": "que l'atome allume ses quatre premières ampoules.",
+      "contexte": "20 décembre 1951, dans le désert de l'Idaho.",
+      "image": "reactor.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : Bkleinf2, réacteur EBR-I (CC BY-SA 3.0, Wikimedia Commons)",
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "texte",
+      "titre": "Le 20 décembre 1951, quatre ampoules s'allument",
+      "paragraphes": [
+        "Près d'Arco, dans l'Idaho (États-Unis), un petit réacteur expérimental, **EBR-I**, produit pour la première fois de l'électricité à partir d'une réaction nucléaire.",
+        "La preuve tient en **quatre ampoules**, pendues à un fil. Elles s'allument à **13 h 50**.",
+        "C'est la première fois qu'une centrale nucléaire fournit du courant."
+      ],
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "texte",
+      "titre": "Le lendemain, c'est tout le bâtiment qui s'éclaire",
+      "paragraphes": [
+        "Le **21 décembre**, le réacteur monte en puissance. Il alimente alors tout le bâtiment qui l'abrite.",
+        "Quatre ampoules, c'est peu. Mais c'est la preuve qu'on peut transformer la chaleur d'un réacteur en électricité.",
+        "Les sources donnent des puissances différentes pour ces premiers essais : nous ne les citons pas."
+      ],
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Experimental Breeder Reactor I » (20 décembre 1951, quatre ampoules, 13 h 50, près d'Arco, Idaho)",
+        "Smithsonian Magazine, « On this day in 1951, four illuminated lightbulbs in Idaho… » (même date et même heure, quatre ampoules, bâtiment alimenté le lendemain)"
+      ],
+      "question": "Quatre ampoules ou une centrale entière : quelle est la première fois qui vous impressionne le plus ?"
+    }
+  ],
+  "legende": {
+    "contexte": "75 ans que l'atome allume ses quatre premières ampoules.\n\nLe 20 décembre 1951, près d'Arco dans l'Idaho, le petit réacteur expérimental EBR-I produit pour la première fois de l'électricité à partir d'une réaction nucléaire : de quoi allumer quatre ampoules. Le lendemain, il alimente tout le bâtiment qui l'abrite.\n\nQuatre ampoules ou une centrale entière : quelle est la première fois qui vous impressionne le plus ?\n\nSources : Wikipédia, Smithsonian Magazine. Photo : Bkleinf2 (CC BY-SA 3.0).",
+    "hashtags": ["nucleaire", "histoire", "actu", "energie"]
+  }
+}
