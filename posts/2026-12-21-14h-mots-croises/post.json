@@ -1,0 +1,51 @@
+{
+  "accent": "turquoise",
+  "rubrique": "Mots croisés",
+  "style": "photo",
+  "publier_a": "2026-12-21T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "113 ans",
+      "phrase": "Le premier mot croisé paraît le 21 décembre 1913.",
+      "contexte": "Il avait la forme d'un losange.",
+      "image": "mots2.jpg",
+      "cadrage": "75% 40%",
+      "credit": "Photo : Spaghettifier, CC BY-SA 4.0, Wikimedia Commons",
+      "source": "Guinness World Records ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Un journaliste invente le mot croisé dans un supplément de jeux",
+      "paragraphes": [
+        "Le **21 décembre 1913**, le journal américain New York World publie dans son supplément du dimanche, la page « Fun », une grille inédite.",
+        "Son auteur, **Arthur Wynne**, est un journaliste britannique installé aux États-Unis.",
+        "Sa grille a la forme d'un **losange**, avec un trou au centre. Les trois lettres **F, U, N** (« amusement » en anglais) y sont déjà inscrites."
+      ],
+      "source": "Guinness World Records ; Wikipédia"
+    },
+    {
+      "type": "liste",
+      "titre": "D'une erreur d'imprimerie est né le nom actuel",
+      "lignes": [
+        { "gauche": "21 décembre 1913", "droite": "Premier jeu publié, baptisé « Word-Cross » (croix de mots)", "fort": true },
+        { "gauche": "Plus tard", "droite": "Une erreur de typographe inverse les deux mots (les sources divergent sur le délai)" },
+        { "gauche": "Aujourd'hui", "droite": "« Cross-Word » : le nom est resté" }
+      ],
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Guinness World Records, « First crossword puzzle » : New York World, supplément « Fun », 21 décembre 1913, grille en losange",
+        "Wikipédia, « Arthur Wynne » : « Word-Cross Puzzle », losange creux avec F-U-N, changement de nom par erreur de typographie",
+        "Smithsonian Magazine, « What's a 9-Letter Word for a 100-Year-Old Puzzle? » : « word-cross », première apparition datée du 21 décembre 1913"
+      ],
+      "question": "Mots croisés, sudoku, Wordle : quel jeu vous occupe le plus en ce moment ?"
+    }
+  ],
+  "legende": {
+    "contexte": "113 ans : le premier mot croisé paraît le 21 décembre 1913 dans le New York World.\n\nIl a la forme d'un losange et s'appelle d'abord « Word-Cross ». Une erreur de typographe inverse ensuite les deux mots, et le nom « Cross-Word » est resté. Les sources divergent sur le délai : quelques semaines ou une dizaine d'années.\n\nMots croisés, sudoku, Wordle : quel jeu vous occupe le plus en ce moment ?\n\nSources : Guinness World Records, Wikipédia, Smithsonian Magazine.\nPhoto : Spaghettifier, CC BY-SA 4.0.",
+    "hashtags": ["motscroises", "actu", "histoire", "jeux"]
+  }
+}

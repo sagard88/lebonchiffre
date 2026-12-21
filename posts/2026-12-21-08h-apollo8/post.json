@@ -1,0 +1,50 @@
+{
+  "accent": "rouge",
+  "rubrique": "Apollo 8",
+  "style": "photo",
+  "publier_a": "2026-12-21T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "10 tours",
+      "phrase": "de la Lune. Apollo 8 décolle le 21 décembre 1968.",
+      "contexte": "Trois hommes quittent l'orbite terrestre pour la première fois.",
+      "image": "lancement.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : NASA Goddard, CC BY 2.0",
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Il y a 58 ans, trois astronautes partaient pour la Lune",
+      "paragraphes": [
+        "Le **21 décembre 1968**, Frank Borman, Jim Lovell et Bill Anders décollent de Floride à bord d'Apollo 8.",
+        "Ils sont les premiers humains à **orbiter autour de la Lune**. Ils en font **10 fois le tour**, avant de revenir sur Terre.",
+        "Ils amerrissent dans l'océan Pacifique le **27 décembre 1968**."
+      ],
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "image",
+      "image": "earthrise.jpg",
+      "cadrage": "50% 55%",
+      "credit": "Photo : NASA / Bill Anders (domaine public)",
+      "titre": "Le soir de Noël, ils lisent la Genèse depuis la Lune",
+      "texte": "Le 24 décembre 1968, les trois hommes lisent les dix premiers versets de la Genèse. Le même jour, Bill Anders prend « Earthrise » : la Terre qui se lève au-dessus de la Lune.",
+      "source": "NASA ; Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NASA, « Apollo 8: Christmas at the Moon » (nasa.gov/history) : lancement du 21 décembre 1968, 10 orbites, lecture de la Genèse, équipage",
+        "Wikipédia, « Apollo 8 » : lancement le 21 décembre 1968, 10 orbites lunaires, photo « Earthrise » de William Anders",
+        "NASA, photo « Earthrise » du 24 décembre 1968 (Wikimedia Commons, domaine public)"
+      ],
+      "question": "Si vous pouviez voir la Terre depuis la Lune, que regarderiez-vous en premier ?"
+    }
+  ],
+  "legende": {
+    "contexte": "10 tours de la Lune : le 21 décembre 1968, Apollo 8 décolle avec trois astronautes à bord. Ce sont les premiers humains à tourner autour de la Lune.\n\nLe soir de Noël, ils lisent les dix premiers versets de la Genèse depuis l'orbite lunaire. Bill Anders y prend aussi la célèbre photo « Earthrise », la Terre qui se lève au-dessus de la Lune.\n\nSi vous pouviez voir la Terre depuis la Lune, que regarderiez-vous en premier ?\n\nSources : NASA, Wikipédia.\nPhoto : NASA / Bill Anders.",
+    "hashtags": ["apollo8", "actu", "espace", "nasa"]
+  }
+}
