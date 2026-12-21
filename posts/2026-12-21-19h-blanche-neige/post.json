@@ -1,0 +1,41 @@
+{
+  "accent": "orange",
+  "rubrique": "Cinéma",
+  "style": "photo",
+  "publier_a": "2026-12-21T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "89 ans",
+      "phrase": "Le 21 décembre 1937, Blanche-Neige entre dans l'histoire.",
+      "contexte": "Le premier long dessin animé de Disney.",
+      "image": "affiche.jpg",
+      "cadrage": "50% 55%",
+      "credit": "Affiche de 1937, domaine public, Wikimedia Commons",
+      "source": "History.com ; D23 (Disney)"
+    },
+    {
+      "type": "texte",
+      "titre": "Un dessin animé en version longue, pour la première fois",
+      "paragraphes": [
+        "Le **21 décembre 1937**, « Blanche-Neige et les Sept Nains » est projeté pour la première fois au **Carthay Circle Theatre**, à Los Angeles.",
+        "Disney et ses équipes le présentent comme le **premier long métrage d'animation** : un film entier, au lieu des petits dessins animés de quelques minutes.",
+        "Sur l'affiche d'époque, la mention « **His first full length feature production** » (sa première production de long métrage) le dit en toutes lettres."
+      ],
+      "source": "History.com ; D23 (Disney)"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com, « Disney's Snow White: first full-length animated feature » : première le 21 décembre 1937 au Carthay Circle Theatre, à Los Angeles",
+        "D23 (Disney), « Snow White and the Seven Dwarfs holds its world premiere » : 21 décembre 1937, Carthay Circle Theatre, premier long métrage d'animation",
+        "Affiche originale de 1937 (Wikimedia Commons, domaine public)"
+      ],
+      "question": "Quel est le premier dessin animé qui vous a marqué enfant ?"
+    }
+  ],
+  "legende": {
+    "contexte": "89 ans : le 21 décembre 1937, « Blanche-Neige et les Sept Nains » est projeté pour la première fois à Los Angeles.\n\nC'est le premier long métrage d'animation de Walt Disney : un film entier, quand les dessins animés d'alors ne duraient que quelques minutes. La première a lieu au Carthay Circle Theatre.\n\nQuel est le premier dessin animé qui vous a marqué enfant ?\n\nSources : History.com, D23 (Disney).\nAffiche de 1937, domaine public.",
+    "hashtags": ["cinema", "actu", "disney", "histoire"]
+  }
+}
