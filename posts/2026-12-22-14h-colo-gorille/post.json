@@ -1,0 +1,52 @@
+{
+  "accent": "vert",
+  "rubrique": "Gorilles",
+  "style": "photo",
+  "publier_a": "2026-12-22T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "70 ans",
+      "phrase": "Le 22 décembre 1956 naît Colo, une gorille.",
+      "contexte": "Aucun gorille n'était né en captivité avant elle.",
+      "image": "colo2.jpg",
+      "cadrage": "50% -230px",
+      "credit": "Colo, photo : Becker1999, CC BY 2.0",
+      "source": "Guinness World Records ; History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "Le premier bébé gorille né en captivité au monde",
+      "paragraphes": [
+        "Le **22 décembre 1956**, une femelle gorille voit le jour au zoo de Columbus, aux États-Unis. Ses deux parents venaient d'Afrique.",
+        "Sa mère la délaisse. Ce sont les **soigneurs** qui l'élèvent, au **biberon** et avec des vêtements, presque comme un bébé humain.",
+        "Un concours lui donne son nom : **Colo**, tiré de Columbus et de l'Ohio, son État."
+      ],
+      "source": "Wikipédia ; History.com ; Smithsonian Magazine"
+    },
+    {
+      "type": "chiffres",
+      "titre": "Colo a eu une très longue vie et une grande famille",
+      "chiffres": [
+        { "valeur": "60 ans", "texte": "son âge à sa mort, en janvier 2017, au zoo de Columbus où elle était née." },
+        { "valeur": "3", "texte": "petits mis au monde par Colo, entre 1968 et 1971." },
+        { "valeur": "16", "texte": "petits-enfants. Elle a même élevé elle-même deux d'entre eux, des jumeaux." }
+      ],
+      "source": "Wikipédia ; Smithsonian Magazine"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Guinness World Records, « First gorilla born in captivity » : Colo, zoo de Columbus",
+        "History.com, « First gorilla born in captivity » : 22 décembre 1956",
+        "Smithsonian Magazine, mort de Colo en janvier 2017 à 60 ans, 3 petits, 16 petits-enfants",
+        "Wikipédia, « Colo (gorilla) »"
+      ],
+      "question": "Quel animal vous fascine le plus quand vous le regardez dans les yeux ?"
+    }
+  ],
+  "legende": {
+    "contexte": "70 ans : le 22 décembre 1956, Colo naît au zoo de Columbus, aux États-Unis. C'est le premier gorille né en captivité au monde.\n\nDélaissée par sa mère, elle est élevée au biberon par les soigneurs. Elle aura 3 petits et 16 petits-enfants, et vivra jusqu'à 60 ans.\n\nQuel animal vous fascine le plus quand vous le regardez dans les yeux ?\n\nSources : Guinness World Records, History.com, Smithsonian Magazine, Wikipédia.\nPhoto : Becker1999, CC BY 2.0.",
+    "hashtags": ["gorille", "actu", "animaux", "histoire"]
+  }
+}

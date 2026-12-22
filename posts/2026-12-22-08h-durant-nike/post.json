@@ -1,0 +1,51 @@
+{
+  "accent": "jaune",
+  "rubrique": "Basket",
+  "style": "photo",
+  "publier_a": "2026-12-22T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "3 ans",
+      "phrase": "après son contrat « à vie », Nike lâche Durant.",
+      "contexte": "Annonce du lundi 21 décembre 2026.",
+      "image": "durant.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo (2024) : Clément Bardot, CC BY-SA 4.0",
+      "source": "CNBC ; Reuters"
+    },
+    {
+      "type": "texte",
+      "titre": "Nike et la star du basket Kevin Durant, c'est fini",
+      "paragraphes": [
+        "Lundi **21 décembre 2026**, la marque annonce que Durant n'est plus un de ses athlètes, « **avec effet immédiat** ».",
+        "Leur histoire avait commencé en **2007**, à ses débuts en NBA, le championnat nord-américain. En **2023**, il avait signé un contrat « à vie ».",
+        "Avant lui, seuls deux basketteurs en avaient obtenu un chez Nike : **Michael Jordan** et **LeBron James**."
+      ],
+      "source": "CNBC ; Reuters (Boursorama)"
+    },
+    {
+      "type": "texte",
+      "titre": "Une ligue pour les jeunes au cœur de la rupture, selon Durant",
+      "paragraphes": [
+        "Nike n'a **pas donné de raison**. Durant, lui, dit que la marque rompt à cause de son investissement dans la **Futures League**.",
+        "Ce futur championnat réservé aux moins de 18 ans doit démarrer en 2027. Il **concurrence** le circuit de jeunes de Nike.",
+        "Le joueur se dit « choqué et attristé ». Il aura eu **19 modèles** de chaussures à son nom chez Nike."
+      ],
+      "source": "CNBC ; Yahoo Sports"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "CNBC, « Nike ends lifetime deal with Kevin Durant », 21 décembre 2026",
+        "Reuters (Boursorama), « Nike met fin à son contrat à vie avec la star de la NBA Kevin Durant », 22 décembre 2026",
+        "Yahoo Sports, « Nike Abruptly Terminates Kevin Durant's Lifetime Deal », décembre 2026"
+      ],
+      "question": "Un contrat « à vie » qu'on peut rompre, ça vous étonne ?"
+    }
+  ],
+  "legende": {
+    "contexte": "3 ans : c'est ce qu'aura tenu le contrat « à vie » entre Nike et Kevin Durant, signé en 2023 et rompu le 21 décembre 2026.\n\nNike n'a pas donné de raison. Durant affirme que la marque lui reproche d'avoir investi dans la Futures League, un championnat de jeunes qui concurrence son propre circuit.\n\nUn contrat « à vie » qu'on peut rompre, ça vous étonne ?\n\nSources : CNBC, Reuters, Yahoo Sports.\nPhoto : Clément Bardot, CC BY-SA 4.0.",
+    "hashtags": ["basket", "actu", "nba", "nike", "durant"]
+  }
+}
