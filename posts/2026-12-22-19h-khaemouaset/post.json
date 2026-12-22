@@ -1,0 +1,50 @@
+{
+  "accent": "bleu",
+  "rubrique": "Égypte antique",
+  "style": "photo",
+  "publier_a": "2026-12-22T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "3 200",
+      "phrase": "ans : une tombe princière dévoilée le 21 décembre",
+      "contexte": "Ce prince restaurait déjà des monuments vieux de plus de 1 000 ans.",
+      "image": "statue.jpg",
+      "credit": "Statue de Khâemouaset : Udimu, CC BY-SA 4.0",
+      "source": "Egypt Museum, GreekReporter"
+    },
+    {
+      "type": "texte",
+      "titre": "Un fils de Ramsès II sort de l'ombre",
+      "paragraphes": [
+        "Lundi 21 décembre, l'Égypte a annoncé la découverte à Saqqarah, au sud du Caire, d'une tombe liée à la famille du pharaon **Ramsès II**.",
+        "Trois sarcophages y ont été présentés : **deux au nom du prince Khâemouaset**, le quatrième fils du roi, et un au nom de sa mère, la reine Isis-Néféret.",
+        "Pourquoi deux pour le prince ? La question **n'est pas encore tranchée**. Les fouilles, commencées il y a plus d'un mois, continuent."
+      ],
+      "source": "franceinfo/AFP, Egypt Museum, Archaeology Wiki"
+    },
+    {
+      "type": "image",
+      "etiquette": "Le détail étonnant",
+      "image": "unas.jpg",
+      "credit": "Pyramide d'Ounas : DominicPerryEgyptPodcast, CC0",
+      "titre": "Le « premier égyptologue » de l'histoire",
+      "texte": "Khâemouaset restaurait d'anciens monuments et y faisait graver des textes. On en trouve sur la pyramide du roi Ounas, ici, bâtie plus de 1 000 ans avant lui.",
+      "source": "Wikipédia, Explorersweb"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "franceinfo avec AFP, 22 décembre 2026",
+        "Egypt Museum et Archaeology Wiki, décembre 2026",
+        "GreekReporter, 21 décembre 2026",
+        "Wikipédia (en), « Khaemweset » ; Explorersweb"
+      ],
+      "question": "Quel monument aimeriez-vous voir traverser les millénaires ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 21 décembre 2026, l'Égypte a dévoilé à Saqqarah une tombe liée à la famille de Ramsès II, avec deux sarcophages au nom de son fils, le prince Khâemouaset, et un au nom de sa mère. L'ensemble est daté d'environ 3 200 ans.\n\nCe prince est souvent surnommé le « premier égyptologue » : il restaurait des monuments déjà très anciens à son époque.",
+    "hashtags": ["egypte", "actu", "archeologie", "ramses", "histoire"]
+  }
+}
