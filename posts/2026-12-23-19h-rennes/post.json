@@ -1,0 +1,53 @@
+{
+  "accent": "rouge",
+  "rubrique": "Père Noël",
+  "style": "photo",
+  "publier_a": "2026-12-23T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "8 rennes",
+      "phrase": "Le 23 décembre 1823, un poème les nomme.",
+      "contexte": "Et Rodolphe au nez rouge n'y est pas.",
+      "image": "faon.jpg",
+      "cadrage": "50% 10%",
+      "credit": "Photo : kallerna, CC BY-SA 3.0",
+      "source": "History.com, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Un poème a donné au Père Noël son attelage",
+      "paragraphes": [
+        "Il y a **203 ans**, un journal de l'État de New York, le Troy Sentinel, publie un poème sans nom d'auteur : « A Visit from St. Nicholas ».",
+        "On y voit saint Nicolas arriver la veille de Noël dans un traîneau tiré par **huit rennes**, puis descendre par la cheminée.",
+        "Leurs noms d'origine : **Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Dunder et Blixem**. Les deux derniers évoquent « tonnerre et éclair » en néerlandais."
+      ],
+      "source": "Wikipédia, History.com, merrycoz.org"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le détail étonnant",
+      "titre": "Rodolphe, le 9e renne, est né pour un magasin",
+      "paragraphes": [
+        "Le renne au nez rouge n'apparaît qu'en **1939**, soit **116 ans** après le poème.",
+        "Il est inventé par Robert L. May pour **Montgomery Ward**, un grand magasin américain, qui voulait offrir un livre de Noël à ses clients.",
+        "Quant au poème, il est attribué à **Clement Clarke Moore**, qui l'a revendiqué en 1844. Certains chercheurs contestent encore qu'il en soit l'auteur."
+      ],
+      "source": "Smithsonian, Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com, 23 décembre 1823",
+        "Wikipédia (en), le poème et Rudolph",
+        "merrycoz.org, Troy Sentinel de 1823",
+        "Smithsonian, livret Rudolph de 1939"
+      ],
+      "question": "Combien de rennes pouviez-vous citer sans regarder ?"
+    }
+  ],
+  "legende": {
+    "contexte": "8 rennes : le 23 décembre 1823, il y a 203 ans, un journal américain publie le poème qui les nomme pour le traîneau de saint Nicolas.\n\nRodolphe au nez rouge, lui, n'arrive qu'en 1939, imaginé pour un grand magasin.",
+    "hashtags": ["noel", "actu", "perenoel", "rennes", "histoire"]
+  }
+}
