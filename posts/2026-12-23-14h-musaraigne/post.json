@@ -1,0 +1,52 @@
+{
+  "accent": "violet",
+  "rubrique": "Nouvelle espèce",
+  "style": "photo",
+  "publier_a": "2026-12-23T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "88 ans",
+      "phrase": "Un nouveau mammifère, du jamais-vu aux USA depuis 1938.",
+      "contexte": "Une musaraigne de moins de 5 g, révélée le 14 décembre.",
+      "image": "couverture.svg",
+      "credit": "Musaraigne cousine (S. araneus) : Manuel R., CC BY 3.0",
+      "source": "CU Boulder, Scientific American"
+    },
+    {
+      "type": "texte",
+      "titre": "Une nouvelle musaraigne découverte dans le Colorado",
+      "paragraphes": [
+        "Le **14 décembre 2026**, des chercheurs de l'université du Colorado ont décrit une espèce inconnue : **Sorex miipuvuchi**. Son nom vient d'un mot de la langue ute qui veut dire « minuscule ».",
+        "Elle mesure environ **7,5 cm** et pèse moins qu'une pièce de 5 cents américaine, soit moins de 5 g.",
+        "C'est la première nouvelle espèce de mammifère terrestre décrite aux États-Unis à partir d'animaux **fraîchement collectés** depuis une souris découverte au Texas en 1938."
+      ],
+      "source": "CU Boulder Today, 15 décembre 2026"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le détail étonnant",
+      "titre": "Elle attendait dans une collection depuis 2012",
+      "paragraphes": [
+        "La biologiste Christy McCain l'avait capturée dès **2012**. Plus tard, son crâne et ses dents l'ont intriguée.",
+        "Des images en 3D du crâne et l'analyse de son **ADN** ont confirmé qu'il s'agissait d'une espèce à part.",
+        "À ce jour, les chercheurs n'en ont trouvé que **9**, dans les montagnes San Juan, entre 2 300 et 2 600 m d'altitude. Elle pourrait être rare."
+      ],
+      "source": "CU Boulder Today, Phys.org"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "University of Colorado Boulder, CU Boulder Today, 15 décembre 2026",
+        "Journal of Mammalogy, étude publiée le 14 décembre 2026",
+        "Scientific American, décembre 2026",
+        "Phys.org, décembre 2026"
+      ],
+      "question": "Quel animal aimeriez-vous être le premier à découvrir ?"
+    }
+  ],
+  "legende": {
+    "contexte": "88 ans : les États-Unis n'avaient pas vu cela depuis 1938. Des chercheurs du Colorado ont décrit le 14 décembre une nouvelle musaraigne, à partir d'animaux récemment collectés.\n\nElle pèse moins de 5 g et seuls 9 individus ont été trouvés. La photo montre une espèce cousine, la musaraigne carrelet.",
+    "hashtags": ["animaux", "actu", "science", "musaraigne", "nature"]
+  }
+}

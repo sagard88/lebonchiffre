@@ -1,0 +1,51 @@
+{
+  "accent": "orange",
+  "rubrique": "Aviation",
+  "style": "photo",
+  "publier_a": "2026-12-23T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "9 jours",
+      "phrase": "Le 23 décembre 1986, un avion boucle la Terre.",
+      "contexte": "Sans une seule escale, sans un seul plein.",
+      "image": "couverture.svg",
+      "credit": "Voyager, photo : NASA / Thomas Harrop",
+      "source": "Smithsonian, History.com"
+    },
+    {
+      "type": "texte",
+      "titre": "Un tour du monde sans jamais se ravitailler",
+      "paragraphes": [
+        "Le 14 décembre 1986, l'avion **Voyager** décolle de Californie avec deux pilotes à bord : Dick Rutan et Jeana Yeager.",
+        "Il est si chargé en carburant que le **bout de ses ailes frotte la piste** au décollage et s'abîme. Ils continuent quand même.",
+        "Neuf jours plus tard, le 23 décembre, ils se posent à leur point de départ. Personne n'avait encore fait le tour du monde en avion **sans escale ni ravitaillement**."
+      ],
+      "source": "Smithsonian, History.com, Wikipédia"
+    },
+    {
+      "type": "chiffres",
+      "titre": "Un exploit réussi avec presque plus rien dans le réservoir",
+      "chiffres": [
+        { "valeur": "3 180 kg", "texte": "de carburant au décollage : l'essentiel du poids de l'avion." },
+        { "valeur": "40 000 km", "texte": "et même un peu plus : la distance parcourue autour du globe." },
+        { "valeur": "48 kg", "texte": "de carburant restant à l'atterrissage, soit environ 1,5 % du départ." }
+      ],
+      "source": "Smithsonian, EBSCO, Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Smithsonian National Air and Space Museum, « Rutan Voyager »",
+        "History.com, « Voyager completes global flight »",
+        "EBSCO Research Starters, « Voyager Circumnavigates the Globe Without Refueling »",
+        "Wikipédia (en), « Rutan Voyager »"
+      ],
+      "question": "Auriez-vous tenu neuf jours à bord sans vous poser ?"
+    }
+  ],
+  "legende": {
+    "contexte": "9 jours : le 23 décembre 1986, l'avion Voyager termine le premier tour du monde sans escale ni ravitaillement, il y a tout juste 40 ans.\n\nÀ bord, Dick Rutan et Jeana Yeager. À l'atterrissage, il ne restait qu'environ 48 kg de carburant.",
+    "hashtags": ["aviation", "actu", "voyager", "record", "histoire"]
+  }
+}
