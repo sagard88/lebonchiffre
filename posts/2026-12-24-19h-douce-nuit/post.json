@@ -1,0 +1,53 @@
+{
+  "accent": "rouge",
+  "rubrique": "Douce nuit",
+  "style": "photo",
+  "publier_a": "2026-12-24T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "1",
+      "phrase": "guitare pour la toute première « Douce nuit ».",
+      "contexte": "En Autriche, le soir du 24 décembre 1818.",
+      "image": "chapelle.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : M. Burgholzer, CC BY-SA 4.0",
+      "source": "SalzburgerLand, Smithsonian"
+    },
+    {
+      "type": "texte",
+      "titre": "Le chant de Noël né en petit comité",
+      "paragraphes": [
+        "Le **24 décembre 1818**, à Oberndorf, près de Salzbourg, le prêtre Joseph Mohr apporte un poème à Franz Xaver Gruber, instituteur et organiste.",
+        "Gruber le met en musique. Le soir même, ils le chantent à **deux voix**, et Mohr joue de la **guitare**.",
+        "Ce chant, « Stille Nacht » en allemand, est connu en français sous le nom de **« Douce nuit »**."
+      ],
+      "source": "SalzburgerLand, Smithsonian, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Et ensuite ?",
+      "titre": "De la petite église au monde entier",
+      "paragraphes": [
+        "Un réparateur d'orgues, Karl Mauracher, emporte la partition au **Tyrol**, où des chorales se mettent à la chanter. Le chant gagne ensuite l'Europe.",
+        "L'église où il fut chanté n'existe plus, victime des inondations. La **chapelle en photo de couverture** a été construite à sa place.",
+        "Depuis **2011**, « Douce nuit » figure à l'inventaire autrichien du patrimoine culturel immatériel, tenu par la commission nationale de l'UNESCO."
+      ],
+      "source": "Smithsonian, Wikipédia, UNESCO Autriche"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "SalzburgerLand, la première à Oberndorf",
+        "Smithsonian Magazine, 200 ans de « Silent Night »",
+        "Wikipédia, « Silent Night »",
+        "Commission autrichienne de l'UNESCO, inventaire national"
+      ],
+      "question": "Et chez vous, quel chant ouvre le réveillon ?"
+    }
+  ],
+  "legende": {
+    "contexte": "1 guitare : c'est tout ce qui accompagnait la toute première « Douce nuit », le 24 décembre 1818 à Oberndorf, en Autriche.\n\nLe prêtre Joseph Mohr avait écrit les paroles, l'instituteur Franz Xaver Gruber venait d'en composer la musique. Ils l'ont chantée à deux voix.",
+    "hashtags": ["noel", "actu", "doucenuit", "musique", "histoire"]
+  }
+}
