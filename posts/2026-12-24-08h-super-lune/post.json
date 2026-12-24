@@ -1,0 +1,51 @@
+{
+  "accent": "bleu",
+  "rubrique": "Pleine Lune",
+  "style": "photo",
+  "publier_a": "2026-12-24T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "356 700",
+      "phrase": "km : la Lune de Noël est tout près.",
+      "contexte": "Nuit du 23 au 24 décembre 2026.",
+      "image": "lune.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : G. H. Revera, CC BY-SA 3.0",
+      "source": "Cité de l'espace, La Libre"
+    },
+    {
+      "type": "texte",
+      "titre": "La plus grosse pleine Lune de 2026",
+      "paragraphes": [
+        "La Lune ne tourne pas autour de la Terre en cercle parfait : sa distance change. En moyenne, elle est à **384 400 km** de nous.",
+        "La pleine Lune a eu lieu ce **24 décembre à 2 h 28** (heure de Paris), à environ 356 700 km : près de **28 000 km de moins** que la moyenne.",
+        "C'est ce qu'on appelle une **super Lune** : la plus grande et la plus proche des pleines Lunes de l'année."
+      ],
+      "source": "NASA, Cité de l'espace, La Libre"
+    },
+    {
+      "type": "image",
+      "etiquette": "Ce soir",
+      "image": "chasseral.jpg",
+      "cadrage": "50% 50%",
+      "credit": "Photo d'illustration (Suisse) : Giles Laurent, CC BY-SA 4.0",
+      "titre": "Levez les yeux ce soir",
+      "texte": "La Lune paraîtra encore presque pleine. Mais à l'œil nu, difficile de voir qu'elle est plus grosse : entre la plus proche et la plus lointaine, l'écart de taille n'est que d'environ 14 %.",
+      "source": "Cité de l'espace"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Cité de l'espace, super Lune du 24/12/2026",
+        "La Libre, 16 décembre 2026",
+        "NASA, Moon Facts (distance moyenne)"
+      ],
+      "question": "Vous l'avez vue cette nuit ? Montrez-nous votre photo."
+    }
+  ],
+  "legende": {
+    "contexte": "356 700 km : c'est la distance de la pleine Lune de la nuit du 23 au 24 décembre 2026, la plus grande et la plus proche de l'année.\n\nC'est près de 28 000 km de moins que la distance moyenne. Ce soir, elle paraîtra encore presque pleine.",
+    "hashtags": ["lune", "actu", "superlune", "noel", "astronomie"]
+  }
+}

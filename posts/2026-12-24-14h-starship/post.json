@@ -1,0 +1,52 @@
+{
+  "accent": "jaune",
+  "rubrique": "SpaceX",
+  "style": "photo",
+  "publier_a": "2026-12-24T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "2 sur 2",
+      "phrase": "étages de la fusée Starship rattrapés : une première.",
+      "contexte": "Les 21 et 22 décembre 2026, au Texas.",
+      "image": "approche.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo d'archive (2024) : S. Jurvetson, CC BY 2.0",
+      "source": "SpacePolicyOnline, ABC News"
+    },
+    {
+      "type": "texte",
+      "titre": "La fusée géante de SpaceX est revenue en entier",
+      "paragraphes": [
+        "Starship a deux étages : un propulseur qui la fait décoller, et un vaisseau qui va dans l'espace.",
+        "Le 21 décembre, environ **6 minutes et demie** après le décollage, le propulseur revient et les bras d'une tour l'attrapent en plein vol.",
+        "Le vaisseau libère **24 satellites** Starlink, puis revient à son tour le 22, après environ **22 h 30** de vol, lui aussi saisi par des bras géants."
+      ],
+      "source": "SpacePolicyOnline, Space.com"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Pourquoi c'est important",
+      "titre": "Récupérer toute la fusée, une première",
+      "paragraphes": [
+        "SpaceX avait déjà rattrapé le propulseur de Starship **3 fois**. Le vaisseau, lui, jamais.",
+        "Selon l'entreprise, c'est la **première récupération complète** d'un lanceur capable d'atteindre l'orbite.",
+        "Il reste à prouver qu'on peut le faire souvent, et réutiliser vite le bouclier qui protège le vaisseau de la chaleur au retour."
+      ],
+      "source": "SpacePolicyOnline, Space.com, ABC News"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "SpacePolicyOnline, 22 décembre 2026",
+        "ABC News, 22 décembre 2026",
+        "Space.com, vol 16 de Starship"
+      ],
+      "question": "Des fusées qu'on réutilise comme des avions : vous y croyez ?"
+    }
+  ],
+  "legende": {
+    "contexte": "2 sur 2 : les 21 et 22 décembre 2026, les deux étages de la fusée Starship de SpaceX ont été rattrapés par les bras d'une tour, au Texas.\n\nD'après l'entreprise, c'est la première fois qu'un lanceur capable d'atteindre l'orbite est entièrement récupéré. La photo date d'un vol de 2024.",
+    "hashtags": ["spacex", "actu", "starship", "espace", "fusee"]
+  }
+}
