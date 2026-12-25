@@ -1,0 +1,53 @@
+{
+  "accent": "violet",
+  "rubrique": "Télescope Webb",
+  "style": "photo",
+  "publier_a": "2026-12-25T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "20 ans",
+      "phrase": "de carburant pour le télescope Webb, pas 10.",
+      "contexte": "Il a décollé le 25 décembre 2021, il y a 5 ans.",
+      "image": "miroir2.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : NASA",
+      "source": "ESA, STScI"
+    },
+    {
+      "type": "texte",
+      "titre": "Un cadeau parti le jour de Noël",
+      "paragraphes": [
+        "Le **25 décembre 2021**, le télescope spatial James Webb décolle de **Guyane française** à bord d'une fusée européenne **Ariane 5**.",
+        "Le tir est si précis que Webb dépense **bien moins de carburant que prévu** pour corriger sa route.",
+        "Ce carburant économisé sert ensuite à le **maintenir sur son orbite**, donc à prolonger la mission."
+      ],
+      "source": "NASA, Universe Today"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Et maintenant ?",
+      "titre": "Une retraite repoussée",
+      "paragraphes": [
+        "Webb devait emporter assez de carburant pour **10 ans et demi**. Après le lancement, l'Agence spatiale européenne a parlé d'environ **20 ans**.",
+        "Aujourd'hui, la documentation officielle du télescope est même plus optimiste : **plus de 20 années supplémentaires**.",
+        "Le carburant n'est pas tout : l'usure du matériel peut aussi écourter la vie d'un télescope."
+      ],
+      "source": "STScI, ESA, Universe Today"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Space Telescope Science Institute, documentation du télescope Webb",
+        "Agence spatiale européenne, un an après le lancement",
+        "NASA, blog Webb du 29 décembre 2021",
+        "Universe Today, les économies de carburant de Webb"
+      ],
+      "question": "Qu'aimeriez-vous que Webb observe d'ici là ?"
+    }
+  ],
+  "legende": {
+    "contexte": "20 ans : c'est au moins la réserve de carburant du télescope James Webb, qui devait en avoir pour 10 ans et demi.\n\nIl a décollé de Guyane le 25 décembre 2021 sur une Ariane 5, avec une précision qui lui a fait économiser beaucoup de carburant.",
+    "hashtags": ["espace", "actu", "jameswebb", "ariane5", "noel"]
+  }
+}

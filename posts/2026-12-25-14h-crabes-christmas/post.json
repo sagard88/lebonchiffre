@@ -1,0 +1,52 @@
+{
+  "accent": "vert",
+  "rubrique": "Île Christmas",
+  "style": "photo",
+  "publier_a": "2026-12-25T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "100 M",
+      "phrase": "de crabes rouges sur une île nommée Christmas.",
+      "contexte": "Mi-novembre 2026, leur marche vers la mer a repris.",
+      "image": "couverture.svg",
+      "credit": "Photo : Chris Bray, CC BY-SA 4.0",
+      "source": "AFP, parc national"
+    },
+    {
+      "type": "texte",
+      "titre": "Une marée rouge sur les routes",
+      "paragraphes": [
+        "L'île Christmas, un territoire australien au sud de l'Indonésie, mesure **135 km²** : un peu plus que Paris.",
+        "On y estime à environ **100 millions** le nombre de crabes rouges. Avec les pluies, ils quittent la forêt pour aller se reproduire sur la côte.",
+        "Cette année, la marche a repris les **14 et 15 novembre**. Barrières et ponts à crabes les protègent des voitures."
+      ],
+      "source": "AFP / SBS, Euronews"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le détail",
+      "titre": "Des crabes réglés sur la Lune",
+      "paragraphes": [
+        "Les femelles libèrent leurs œufs dans la mer **avant l'aube**, à marée descendante, pendant le **dernier quartier** de la Lune.",
+        "Chacune peut en porter jusqu'à **100 000**. Les larves passent environ un mois en mer, où la plupart sont mangées.",
+        "La population a pourtant **environ doublé**, grâce à la lutte contre une fourmi envahissante qui les décimait."
+      ],
+      "source": "Parc national, National Geographic, AFP"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Parc national de l'île Christmas, la migration des crabes rouges",
+        "AFP via SBS News, 19 novembre 2026",
+        "Euronews, 16 novembre 2026",
+        "National Geographic Education, les crabes rouges"
+      ],
+      "question": "Vous iriez voir ça, ou jamais de la vie ?"
+    }
+  ],
+  "legende": {
+    "contexte": "100 millions : c'est environ le nombre de crabes rouges sur l'île Christmas, un territoire australien un peu plus grand que Paris.\n\nMi-novembre, avec les pluies, ils ont repris leur grande marche de la forêt vers la mer pour se reproduire.",
+    "hashtags": ["noel", "actu", "crabes", "iledechristmas", "nature"]
+  }
+}
