@@ -1,0 +1,54 @@
+{
+  "accent": "bleu",
+  "rubrique": "Noël 1776",
+  "style": "photo",
+  "publier_a": "2026-12-25T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "2 400",
+      "phrase": "hommes ont traversé un fleuve glacé la nuit de Noël.",
+      "contexte": "25 décembre 1776 : il y a 250 ans ce soir.",
+      "image": "tableau.jpg",
+      "cadrage": "43% 30%",
+      "credit": "Tableau : E. Leutze, 1851, domaine public",
+      "source": "History.com, Univ. de Virginie"
+    },
+    {
+      "type": "texte",
+      "titre": "Une attaque surprise à Noël",
+      "paragraphes": [
+        "L'Amérique est alors en guerre contre les Britanniques pour son indépendance. La nuit du 25 au 26 décembre 1776, le général **George Washington** franchit le fleuve Delaware, pris dans les glaces.",
+        "Au matin, ses troupes surprennent à Trenton des soldats allemands payés par les Britanniques. Elles font **près de 1 000 prisonniers**.",
+        "Washington comptait aussi sur d'autres colonnes. Gênées par la glace, elles n'ont **pas réussi** à le rejoindre."
+      ],
+      "source": "History.com, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le détail",
+      "titre": "Le célèbre tableau se trompe",
+      "paragraphes": [
+        "Cette image de la traversée a été peinte **75 ans plus tard**, par Emanuel Leutze, un artiste germano-américain.",
+        "Il travaillait à Düsseldorf, en Allemagne : pour peindre le Delaware, il s'est inspiré du **Rhin**.",
+        "Et le drapeau étoilé qu'on y voit **n'existait pas encore** : il n'a été adopté qu'en juin 1777."
+      ],
+      "source": "Met Museum, NEH, Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com, « Washington crosses the Delaware »",
+        "Université de Virginie, la traversée du Delaware",
+        "Wikipédia, la traversée et le tableau de 1851",
+        "Metropolitan Museum of Art, le tableau de Leutze",
+        "National Endowment for the Humanities (EDSITEment)"
+      ],
+      "question": "Vous connaissiez ce tableau ?"
+    }
+  ],
+  "legende": {
+    "contexte": "2 400 : c'est le nombre d'hommes qui ont franchi le fleuve Delaware avec George Washington, la nuit de Noël 1776, il y a 250 ans ce soir. Au matin, leur attaque surprise sur Trenton a fait près de 1 000 prisonniers.\n\nLe tableau le plus célèbre de la scène, peint 75 ans plus tard en Allemagne, montre un drapeau qui n'existait pas encore.",
+    "hashtags": ["histoire", "actu", "noel", "washington", "etatsunis"]
+  }
+}
