@@ -1,0 +1,54 @@
+{
+  "accent": "jaune",
+  "rubrique": "Boxing Day",
+  "style": "photo",
+  "publier_a": "2026-12-26T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "16",
+      "phrase": "joueurs par équipe au premier match entre clubs.",
+      "contexte": "C'était un 26 décembre, en 1860, en Angleterre.",
+      "image": "sandygate1.jpg",
+      "cadrage": "68% 50%",
+      "credit": "Photo : Neil Theasby, CC BY-SA 2.0",
+      "source": "Wikipédia, 90min"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le match",
+      "titre": "Le premier match de football entre deux clubs",
+      "paragraphes": [
+        "Le **26 décembre 1860**, deux clubs de la ville anglaise de Sheffield s'affrontent : le Sheffield FC et Hallam.",
+        "Chaque équipe aligne **16 joueurs**, soit cinq de plus qu'aujourd'hui.",
+        "Le Sheffield FC l'emporte **2 à 0**, sur le terrain de son adversaire."
+      ],
+      "source": "Wikipédia, 90min"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le détail",
+      "titre": "Le terrain sert toujours",
+      "paragraphes": [
+        "Ce match s'est joué à **Sandygate**, le stade de Hallam, celui de la photo en première page.",
+        "Plus de 160 ans après, le club y est toujours. Le Guinness des records l'a reconnu comme **le plus vieux terrain de football du monde**.",
+        "Et le 26 décembre, appelé **Boxing Day**, reste une grande journée de football en Angleterre."
+      ],
+      "source": "Wikipédia, Hallam FC"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Wikipédia, « Rules derby » et « Hallam F.C. »",
+        "Wikipédia, « Sandygate (stadium) »",
+        "90min, l'histoire du premier match officiel",
+        "Hallam FC, l'histoire du club"
+      ],
+      "question": "Vous joueriez à 16 contre 16 ?"
+    }
+  ],
+  "legende": {
+    "contexte": "16 : c'est le nombre de joueurs dans chaque équipe lors du premier match de football entre deux clubs, le 26 décembre 1860 à Sheffield. Le Sheffield FC avait battu Hallam 2 à 0.\n\nLe terrain de ce match, Sandygate, sert toujours : le Guinness des records l'a reconnu comme le plus vieux terrain de football du monde.",
+    "hashtags": ["football", "actu", "boxingday", "histoire", "sheffield"]
+  }
+}
