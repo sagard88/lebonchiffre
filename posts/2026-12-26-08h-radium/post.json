@@ -1,0 +1,52 @@
+{
+  "accent": "rouge",
+  "rubrique": "Marie Curie",
+  "style": "photo",
+  "publier_a": "2026-12-26T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "0,1 g",
+      "phrase": "de chlorure de radium, tiré de tonnes de minerai.",
+      "contexte": "26 décembre 1898 : les Curie annonçaient le radium.",
+      "image": "couverture.jpg",
+      "cadrage": "50% 80%",
+      "credit": "Photo : Wellcome Collection, CC BY 4.0",
+      "source": "History.com, Live Science"
+    },
+    {
+      "type": "texte",
+      "titre": "Il fallait encore le prouver",
+      "paragraphes": [
+        "Le **26 décembre 1898**, Pierre et Marie Curie annoncent à Paris un nouvel élément très radioactif : le radium.",
+        "Mais il est caché en quantité infime dans un minerai, la **pechblende**. Pour convaincre, il faut l'en extraire.",
+        "En **1902**, après avoir traité plusieurs tonnes de ce minerai, Marie Curie obtient enfin **un dixième de gramme** de chlorure de radium pur."
+      ],
+      "source": "History.com, Live Science"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le détail",
+      "titre": "Ses carnets sont encore contaminés",
+      "paragraphes": [
+        "Les Curie manipulaient ces produits **sans protection**. La radioactivité, invisible et sans odeur, s'est déposée sur leurs carnets.",
+        "Plus d'un siècle après, ces carnets, conservés à la Bibliothèque nationale de France, sont **toujours contaminés**.",
+        "Leur consultation est limitée, et les feuillets les plus touchés ont été mis sous protection."
+      ],
+      "source": "BnF"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "History.com, « Curies isolate radium »",
+        "Live Science, « Science history », 26 décembre 1898",
+        "BnF, « Un héritage qui rayonne. Les carnets de Marie Curie »"
+      ],
+      "question": "Quelle découverte vous impressionne le plus ?"
+    }
+  ],
+  "legende": {
+    "contexte": "0,1 g : c'est la quantité de chlorure de radium pur que Marie Curie a réussi à isoler en 1902, après avoir traité des tonnes de minerai. Pierre et Marie Curie avaient annoncé la découverte du radium le 26 décembre 1898, il y a 128 ans aujourd'hui.\n\nPlus d'un siècle plus tard, leurs carnets, conservés à la Bibliothèque nationale de France, sont toujours contaminés.",
+    "hashtags": ["sciences", "actu", "mariecurie", "radium", "histoire"]
+  }
+}

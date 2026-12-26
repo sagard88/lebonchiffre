@@ -1,0 +1,53 @@
+{
+  "accent": "turquoise",
+  "rubrique": "Sydney-Hobart",
+  "style": "photo",
+  "publier_a": "2026-12-26T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "44",
+      "phrase": "voiliers sur 115 avaient fini la course en 1998.",
+      "contexte": "La Sydney-Hobart est repartie ce samedi 26 décembre.",
+      "image": "b.jpg",
+      "cadrage": "60% 50%",
+      "credit": "Photo : Paul Balfe, CC BY 2.0",
+      "source": "Organisation de la course, AIDR"
+    },
+    {
+      "type": "texte",
+      "titre": "Une course partie de Sydney",
+      "paragraphes": [
+        "Chaque 26 décembre, des voiliers quittent Sydney, en Australie, pour rejoindre Hobart, sur l'île de Tasmanie : **628 milles marins**, soit environ 1 163 km.",
+        "Cette année, **91 bateaux** ont pris le départ.",
+        "Entre les deux, il faut traverser le **détroit de Bass**, qui sépare l'Australie de la Tasmanie."
+      ],
+      "source": "ABC News"
+    },
+    {
+      "type": "texte",
+      "etiquette": "1998",
+      "titre": "La tempête la plus meurtrière de la course",
+      "paragraphes": [
+        "En décembre 1998, une violente tempête frappe la flotte dans le détroit de Bass, avec des vagues d'environ **15 mètres**.",
+        "**Six marins** meurent. Plus de 50 autres sont secourus, et sept bateaux sont abandonnés.",
+        "Sur 115 voiliers partis, **71 ont abandonné** avant Hobart."
+      ],
+      "source": "Organisation de la course, AIDR, Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Rolex Sydney Hobart, bilan officiel de l'édition 1998",
+        "Australian Institute for Disaster Resilience (AIDR), 1998",
+        "ABC News, direct du départ, 26 décembre 2026",
+        "Wikipédia, « 1998 Sydney to Hobart Yacht Race »"
+      ],
+      "question": "Vous embarqueriez pour cette course ?"
+    }
+  ],
+  "legende": {
+    "contexte": "44 : c'est le nombre de voiliers, sur 115, qui avaient réussi à finir la course Sydney-Hobart en 1998. Une violente tempête avait coûté la vie à six marins.\n\nLa course est repartie ce samedi 26 décembre de Sydney, avec 91 bateaux, pour environ 1 163 km jusqu'à la Tasmanie.",
+    "hashtags": ["voile", "actu", "sydneyhobart", "australie", "sport"]
+  }
+}
