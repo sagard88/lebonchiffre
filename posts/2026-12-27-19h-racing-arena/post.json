@@ -1,0 +1,53 @@
+{
+  "accent": "bleu",
+  "rubrique": "Rugby",
+  "style": "photo",
+  "publier_a": "2026-12-27T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "11 000",
+      "phrase": "spectateurs en moyenne, pour près de 30 000 places",
+      "contexte": "Ce dimanche 27 décembre, le Racing 92 quitte cette salle.",
+      "image": "sevens.jpg",
+      "cadrage": "27% 50%",
+      "credit": "Photo (autre match) : Wayne77, CC BY-SA 4.0",
+      "source": "RugbyPass, Sud Radio"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Les adieux",
+      "titre": "Le Racing 92 quitte sa salle géante",
+      "paragraphes": [
+        "Ce club de rugby des Hauts-de-Seine joue ce **dimanche 27 décembre 2026** son dernier match à l'Arena de Nanterre, près de Paris, contre le Stade Français.",
+        "La salle peut accueillir **près de 30 000 personnes** pour le rugby. Ces dernières saisons, le club en attirait environ 11 000 en moyenne : près de **deux places sur trois** restaient vides.",
+        "Il y avait joué son premier match en décembre 2017, une victoire 23-19 contre Toulouse."
+      ],
+      "source": "RugbyPass, Sud Radio, Le Républicain sportif"
+    },
+    {
+      "type": "image",
+      "etiquette": "La suite",
+      "titre": "Place aux concerts",
+      "image": "arena.jpg",
+      "cadrage": "60% 50%",
+      "texte": "La salle a été vendue à Live Nation, géant mondial des concerts. Sa pelouse synthétique sera retirée en février, et le Racing retournera dans son stade de Colombes.",
+      "credit": "Photo : Solts, CC BY-SA 4.0",
+      "source": "RugbyPass, Sud Radio, Sortiraparis"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "RugbyPass, « Le Racing 92 et l'Arena », 25 décembre 2026",
+        "Sud Radio, derby d'adieu à l'Arena, 25 décembre 2026",
+        "Le Républicain sportif, 26 décembre 2026",
+        "Sortiraparis, départ du Racing 92 pour Colombes"
+      ],
+      "question": "Un match de rugby dans une salle fermée, ça vous tente ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le Racing 92 fait ses adieux à l'Arena de Nanterre ce dimanche 27 décembre 2026, avec un derby contre le Stade Français.\n\nDans cette salle de près de 30 000 places, le club attirait environ 11 000 spectateurs en moyenne ces dernières saisons. L'enceinte a été vendue à Live Nation, géant des concerts, et le Racing retourne à Colombes.",
+    "hashtags": ["rugby", "actu", "racing92", "top14"]
+  }
+}
