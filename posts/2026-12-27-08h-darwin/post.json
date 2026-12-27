@@ -1,0 +1,51 @@
+{
+  "accent": "violet",
+  "rubrique": "Darwin",
+  "style": "photo",
+  "publier_a": "2026-12-27T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "5 ans",
+      "phrase": "autour du monde pour Darwin, au lieu de 2.",
+      "contexte": "Il est parti un 27 décembre, en 1831.",
+      "image": "darwin.png",
+      "cadrage": "50% 15%",
+      "credit": "Portrait : George Richmond, domaine public",
+      "source": "Darwin Project, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le départ",
+      "titre": "Un voyage qui devait être bien plus court",
+      "paragraphes": [
+        "Le **27 décembre 1831**, le navire britannique HMS Beagle quitte Plymouth, en Angleterre. À son bord : Charles Darwin, **22 ans**.",
+        "On lui avait annoncé un voyage de **2 ans**. Le Beagle n'est rentré que le **2 octobre 1836**, près de cinq ans après."
+      ],
+      "source": "Darwin Project, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le détail",
+      "titre": "Il a failli ne jamais partir",
+      "paragraphes": [
+        "Son père était **opposé au voyage**, et Darwin a d'abord dû refuser. Son oncle a aidé à faire changer le père d'avis.",
+        "En mer, le jeune homme a souffert du **mal de mer**. Mais il a passé environ **les deux tiers du voyage à terre**, à explorer."
+      ],
+      "source": "Darwin Project, Wikipédia, AMNH"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Darwin Project (Cambridge), le voyage du Beagle",
+        "Wikipédia, « Second voyage of HMS Beagle »",
+        "American Museum of Natural History"
+      ],
+      "question": "Partiriez-vous cinq ans ?"
+    }
+  ],
+  "legende": {
+    "contexte": "5 ans : c'est à peu près la durée du voyage de Charles Darwin à bord du Beagle, parti d'Angleterre le 27 décembre 1831. On lui en avait annoncé 2.\n\nIl avait failli ne pas partir, son père s'y opposant. Il a passé environ les deux tiers de l'expédition à terre, à explorer.",
+    "hashtags": ["darwin", "actu", "science", "histoire", "exploration"]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "accent": "orange",
+  "rubrique": "Pasteur",
+  "style": "photo",
+  "publier_a": "2026-12-27T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "13",
+      "phrase": "piqûres contre la rage pour un garçon de 9 ans.",
+      "contexte": "Louis Pasteur est né un 27 décembre, en 1822.",
+      "image": "pasteur.jpg",
+      "cadrage": "50% 25%",
+      "credit": "Tableau : Albert Edelfelt, domaine public",
+      "source": "Institut Pasteur, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "etiquette": "1885",
+      "titre": "Joseph Meister, mordu par un chien enragé",
+      "paragraphes": [
+        "Le **6 juillet 1885**, ce garçon de 9 ans arrive d'Alsace au laboratoire de Louis Pasteur, à Paris.",
+        "La rage, une fois déclarée, est mortelle. En une dizaine de jours, l'enfant reçoit **13 injections** d'un vaccin encore jamais utilisé ainsi sur un être humain.",
+        "Il ne développera **jamais la maladie**."
+      ],
+      "source": "Institut Pasteur, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le détail",
+      "titre": "Pasteur n'avait pas le droit de le piquer",
+      "paragraphes": [
+        "Le célèbre savant **n'était pas médecin**.",
+        "C'est donc un médecin, le **docteur Grancher**, qui a fait les injections au jeune Joseph.",
+        "Trois ans plus tard, en 1888, **l'Institut Pasteur** était inauguré à Paris."
+      ],
+      "source": "Institut Pasteur, Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Institut Pasteur, « Troisième époque : 1877-1887 »",
+        "Institut Pasteur, la première vaccination contre la rage",
+        "Wikipédia, « Louis Pasteur » et « Joseph Meister »"
+      ],
+      "question": "Quelle découverte médicale vous impressionne le plus ?"
+    }
+  ],
+  "legende": {
+    "contexte": "13 : c'est le nombre d'injections reçues en 1885 par Joseph Meister, 9 ans, mordu par un chien enragé. Il n'a jamais développé la rage.\n\nLouis Pasteur, né le 27 décembre 1822, n'était pas médecin : c'est le docteur Grancher qui a fait les piqûres.",
+    "hashtags": ["pasteur", "actu", "science", "sante", "histoire"]
+  }
+}
