@@ -1,0 +1,54 @@
+{
+  "accent": "turquoise",
+  "rubrique": "Chewing-gum",
+  "style": "photo",
+  "publier_a": "2026-12-28T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "157 ans",
+      "phrase": "depuis le brevet d'un chewing-gum à la craie",
+      "contexte": "Le 28 décembre 1869, son auteur pense aussi aux dents.",
+      "image": "d.jpg",
+      "cadrage": "50% 20%",
+      "credit": "Photo : Ben Collins-Sussman, CC BY 2.0",
+      "source": "Brevet US 98 304"
+    },
+    {
+      "type": "texte",
+      "etiquette": "La recette",
+      "titre": "Un chewing-gum pour se nettoyer les dents",
+      "paragraphes": [
+        "Le 28 décembre 1869, **William Semple**, un dentiste de l'Ohio, aux États-Unis, obtient un brevet pour un chewing-gum.",
+        "Sa base : du **caoutchouc**. Pour pouvoir le mâcher, il propose d'y ajouter par exemple de la **craie** et de la réglisse en poudre.",
+        "Le brevet le dit : cette gomme doit aussi **frotter les dents**, comme un dentifrice."
+      ],
+      "source": "Brevet US 98 304, Association dentaire canadienne"
+    },
+    {
+      "type": "texte",
+      "etiquette": "La suite",
+      "titre": "Son invention n'a jamais été vendue",
+      "paragraphes": [
+        "Semple n'a **jamais fabriqué ni commercialisé** son chewing-gum.",
+        "Le succès vient d'un autre Américain, **Thomas Adams**. L'ancien dirigeant mexicain Santa Anna lui fournit du **chiclé**, la sève d'un arbre, pour en faire un substitut du caoutchouc.",
+        "L'essai échoue. Adams en fait alors… **du chewing-gum**."
+      ],
+      "source": "Encyclopedia.com, History.com, Smithsonian"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Brevet américain n° 98 304, 28 décembre 1869 (Google Patents)",
+        "Association dentaire canadienne, 2024",
+        "Encyclopedia.com, « Chewing Gum »",
+        "History.com et Smithsonian, histoire du chewing-gum"
+      ],
+      "question": "Chewing-gum à la menthe ou aux fruits ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 28 décembre 1869, un dentiste américain, William Semple, fait breveter un chewing-gum à base de caoutchouc, avec par exemple de la craie et de la réglisse, censé aussi nettoyer les dents.\n\nIl ne l'a jamais vendu. Le succès est venu avec Thomas Adams et le chiclé, la sève d'un arbre.",
+    "hashtags": ["chewinggum", "actu", "histoire", "invention"]
+  }
+}
