@@ -1,0 +1,53 @@
+{
+  "accent": "rose",
+  "rubrique": "Neptune",
+  "style": "photo",
+  "publier_a": "2026-12-28T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "234 ans",
+      "phrase": "avant sa découverte, Galilée avait déjà vu Neptune",
+      "contexte": "Le 28 décembre 1612, il la prend pour une étoile.",
+      "image": "neptune.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : NASA/JPL, Voyager 2",
+      "source": "Scientific American, Wikipédia"
+    },
+    {
+      "type": "image",
+      "etiquette": "La méprise",
+      "titre": "Une « étoile » près de Jupiter",
+      "image": "galilee.jpg",
+      "cadrage": "50% 18%",
+      "texte": "En observant Jupiter avec sa lunette, Galilée dessine dans son carnet un point lumineux tout proche. Il le croit fixe. C'était une planète encore inconnue.",
+      "credit": "Galilée par Justus Sustermans, domaine public",
+      "source": "Wikipédia, Space.com"
+    },
+    {
+      "type": "texte",
+      "etiquette": "1846",
+      "titre": "Trouvée d'abord par le calcul",
+      "paragraphes": [
+        "Neptune n'est officiellement découverte qu'en **septembre 1846**. Le Français Urbain Le Verrier calcule où doit se cacher une planète qui perturbe la course d'Uranus.",
+        "À Berlin, l'astronome Johann Galle pointe son télescope et la trouve, à **moins de 1 degré** de l'endroit prévu.",
+        "Neptune est si loin qu'elle met environ **165 ans** à faire le tour du Soleil : elle n'a bouclé son premier tour depuis sa découverte qu'en 2011."
+      ],
+      "source": "Wikipédia, Space.com, NASA"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Scientific American, l'observation de Neptune par Galilée",
+        "Wikipédia, « Discovery of Neptune »",
+        "Space.com, la découverte de Neptune",
+        "NASA, « Neptune Facts »"
+      ],
+      "question": "Quelle planète aimeriez-vous voir de près ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 28 décembre 1612, Galilée repère près de Jupiter un point lumineux qu'il prend pour une étoile. C'était Neptune, découverte officiellement en 1846 seulement.\n\nElle a d'abord été trouvée par le calcul : Urbain Le Verrier avait prédit sa position avant que Johann Galle ne la voie.",
+    "hashtags": ["espace", "actu", "neptune", "galilee"]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "accent": "jaune",
+  "rubrique": "Cinéma",
+  "style": "photo",
+  "publier_a": "2026-12-28T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "1 franc",
+      "phrase": "le billet de la première séance de cinéma payante",
+      "contexte": "Paris, 28 décembre 1895 : tout commence dans un sous-sol.",
+      "image": "auzolle.jpg",
+      "cadrage": "70% 0%",
+      "credit": "Affiche de M. Auzolle, domaine public",
+      "source": "Guinness World Records, AFP"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Ce soir-là",
+      "titre": "La première séance payante des frères Lumière",
+      "paragraphes": [
+        "Le **28 décembre 1895**, Auguste et Louis Lumière projettent leurs films au Salon indien, une salle en sous-sol du Grand Café, boulevard des Capucines, à Paris.",
+        "Seule **une trentaine de personnes** se déplacent. Au programme : de très courts films, dont des ouvriers qui sortent de l'usine Lumière, à Lyon.",
+        "Mais le bouche-à-oreille fait son effet : bientôt, **des centaines de curieux** se pressent devant le Grand Café."
+      ],
+      "source": "Guinness, Hérodote, Paris ZigZag, Wikipédia"
+    },
+    {
+      "type": "image",
+      "etiquette": "Le détail",
+      "titre": "Une machine qu'ils ne voulaient pas vendre",
+      "image": "brispot.jpg",
+      "cadrage": "50% 88%",
+      "texte": "Pour acheter leur appareil, le Cinématographe, les Folies Bergère ont offert 50 000 francs, soit le prix de 50 000 billets. Les Lumière ont refusé.",
+      "credit": "Affiche de H. Brispot, domaine public",
+      "source": "Paris ZigZag, Wikipédia (Georges Méliès)"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Guinness World Records, premier cinéma en activité",
+        "AFP (Malay Mail), 125 ans de la première séance",
+        "Hérodote, « 28 décembre 1895 »",
+        "Paris ZigZag, la première séance de cinéma",
+        "Wikipédia, « Salon indien » et « Georges Méliès »"
+      ],
+      "question": "Quel est le premier film que vous avez vu en salle ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 28 décembre 1895, à Paris, les frères Lumière organisent leur première projection publique et payante, dans le sous-sol du Grand Café. Une trentaine de personnes seulement paient 1 franc pour y assister.\n\nLe succès vient ensuite très vite, grâce au bouche-à-oreille. Et les inventeurs refusent de vendre leur machine, même pour 50 000 francs.",
+    "hashtags": ["cinema", "actu", "freresLumiere", "histoire"]
+  }
+}
