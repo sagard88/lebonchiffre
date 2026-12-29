@@ -1,0 +1,63 @@
+{
+  "accent": "vert",
+  "rubrique": "Serbie",
+  "style": "photo",
+  "publier_a": "2026-12-29T08:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "8 sur 10",
+      "phrase": "voix pour un prof de chimie, président de Serbie",
+      "contexte": "Dimanche 27 décembre, ce novice en politique a écrasé le scrutin.",
+      "image": "s.jpg",
+      "cadrage": "50% 15%",
+      "credit": "Photo : Sholjash, CC0",
+      "source": "AFP, AP"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Qui est-ce ?",
+      "titre": "Radomir Saičić, 65 ans, chimiste",
+      "paragraphes": [
+        "Ce professeur de l'université de Belgrade, membre de l'**Académie serbe des sciences**, est un novice en politique.",
+        "Il était le candidat du **mouvement étudiant**, né des manifestations contre la corruption.",
+        "Leur point de départ : en 2024, l'auvent d'une gare s'effondre et **tue 16 personnes**."
+      ],
+      "source": "AFP, AP, France 24"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le contexte",
+      "titre": "Le camp de l'ancien président a boycotté",
+      "paragraphes": [
+        "Aleksandar Vučić, dont le parti dominait le pays depuis 14 ans, a **perdu les législatives** d'octobre face aux étudiants.",
+        "Son parti n'a présenté **aucun candidat** à la présidentielle et a appelé au boycott.",
+        "Résultat : seul **un électeur sur trois** environ est allé voter."
+      ],
+      "source": "France 24, Euronews, CNBC"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Et maintenant ?",
+      "titre": "Quel pouvoir aura le nouveau président ?",
+      "paragraphes": [
+        "En Serbie, le président **commande l'armée** et a son mot à dire en politique étrangère.",
+        "Mais c'est le **Premier ministre** qui dirige le gouvernement. Le poids du président vient surtout de son élection directe par les citoyens."
+      ],
+      "source": "France 24 (AP)"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "AFP (DH Les Sports+), 27 décembre 2026",
+        "AP (France 24 et PBS), 27 décembre 2026",
+        "Euronews et CNBC, 25 octobre 2026"
+      ],
+      "question": "Un scientifique à la tête d'un pays : bonne idée ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Dimanche 27 décembre 2026, Radomir Saičić, 65 ans, professeur de chimie et novice en politique, a été élu président de la Serbie avec plus de 8 voix sur 10, selon les résultats préliminaires.\n\nCandidat du mouvement étudiant, il a gagné un scrutin boycotté par le parti de l'ancien président Aleksandar Vučić : environ un électeur sur trois a voté.",
+    "hashtags": ["serbie", "actu", "election", "monde"]
+  }
+}

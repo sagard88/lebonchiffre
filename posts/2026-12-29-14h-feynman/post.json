@@ -1,0 +1,62 @@
+{
+  "accent": "orange",
+  "rubrique": "Nanotechnologies",
+  "style": "photo",
+  "publier_a": "2026-12-29T14:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "25 000",
+      "phrase": "fois plus petit : le défi d'un physicien",
+      "contexte": "Le 29 décembre 1959, Richard Feynman promet 1 000 dollars.",
+      "image": "f.png",
+      "cadrage": "55% 20%",
+      "credit": "Photo : domaine public",
+      "source": "Physics Today"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le défi",
+      "titre": "Toute une encyclopédie sur une tête d'épingle",
+      "paragraphes": [
+        "Il y a 67 ans, devant des physiciens réunis en Californie, Feynman pose une question : pourquoi ne pas écrire les **24 volumes** de l'Encyclopædia Britannica sur une tête d'épingle ?",
+        "Il offre **1 000 dollars** à qui réduira une page de livre 25 000 fois, en largeur comme en hauteur."
+      ],
+      "source": "Physics Today, Laser Focus World"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Le gagnant",
+      "titre": "La réponse arrive 26 ans plus tard",
+      "paragraphes": [
+        "En 1985, **Tom Newman**, étudiant à l'université Stanford, réussit.",
+        "Avec un **faisceau d'électrons**, il grave la première page d'un roman de Charles Dickens, « Un conte de deux villes ».",
+        "Ses lettres sont si fines qu'il faut un **microscope électronique** pour les lire."
+      ],
+      "source": "Physics Today, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "etiquette": "L'autre défi",
+      "titre": "Un moteur plus petit qu'un demi-millimètre",
+      "paragraphes": [
+        "Ce jour-là, Feynman promet aussi 1 000 dollars pour un **moteur électrique** tenant dans un cube d'environ 0,4 mm de côté.",
+        "Cette fois, il n'attend pas longtemps : l'ingénieur **William McLellan** le fabrique en moins d'un an."
+      ],
+      "source": "Physics Today, Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Physics Today, les prix de Feynman",
+        "Laser Focus World, conférence de 1959",
+        "Wikipédia, « Tom Newman »"
+      ],
+      "question": "Quel livre graveriez-vous sur une tête d'épingle ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 29 décembre 1959, le physicien Richard Feynman promet 1 000 dollars à qui réduira une page de livre 25 000 fois. Il imagine déjà toute une encyclopédie sur une tête d'épingle.\n\nLe défi est relevé en 1985 par Tom Newman, un étudiant de Stanford, avec la première page d'un roman de Dickens.",
+    "hashtags": ["science", "actu", "nanotechnologie", "feynman"]
+  }
+}
