@@ -1,0 +1,61 @@
+{
+  "accent": "jaune",
+  "rubrique": "Stationnement",
+  "style": "photo",
+  "publier_a": "2026-12-29T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "5 m",
+      "phrase": "sans stationnement avant chaque passage piéton",
+      "contexte": "Échéance pour les communes : ce jeudi 31 décembre.",
+      "image": "g.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : KiwiNeko14, CC BY-SA 4.0",
+      "source": "Banque des Territoires, franceinfo"
+    },
+    {
+      "type": "texte",
+      "etiquette": "La règle",
+      "titre": "Des places de parking doivent disparaître",
+      "paragraphes": [
+        "Une loi du 24 décembre 2019 interdit les places de stationnement sur la chaussée dans les **5 mètres** qui précèdent un passage piéton, du côté d'où arrivent les voitures.",
+        "Les communes ont jusqu'au **31 décembre 2026** pour s'y conformer. Toutes ne seront pas prêtes."
+      ],
+      "source": "Banque des Territoires, Maire-info, Ouest-France"
+    },
+    {
+      "type": "texte",
+      "etiquette": "Pourquoi",
+      "titre": "Une voiture garée peut cacher un piéton",
+      "paragraphes": [
+        "Le but est que le conducteur et la personne qui traverse **se voient à temps**.",
+        "Une exception : ces 5 mètres peuvent accueillir du stationnement pour les **vélos** et les petits engins comme les trottinettes."
+      ],
+      "source": "Banque des Territoires, Maire-info"
+    },
+    {
+      "type": "texte",
+      "etiquette": "L'amende",
+      "titre": "135 € si vous vous garez là",
+      "paragraphes": [
+        "Stationner dans les 5 mètres avant un passage piéton est déjà classé **« très gênant »** : **135 €** d'amende, avec un risque de fourrière.",
+        "Attention au piège : là où la commune n'a pas encore supprimé une **place tracée**, celle-ci reste utilisable. La nouveauté, c'est qu'elle doit maintenant disparaître."
+      ],
+      "source": "Service-public.fr, franceinfo, Ouest-France"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Banque des Territoires, réglementation des passages piétons (2026)",
+        "Service-public.fr, amendes de stationnement",
+        "Franceinfo et Ouest-France, décembre 2026"
+      ],
+      "question": "Dans votre rue, les places ont-elles disparu ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Les communes ont jusqu'au jeudi 31 décembre 2026 pour supprimer les places de stationnement situées dans les 5 mètres avant un passage piéton, pour que conducteurs et piétons se voient mieux.\n\nSe garer à cet endroit, hors place tracée, coûte déjà 135 € d'amende.",
+    "hashtags": ["stationnement", "actu", "piétons", "sécuritéroutière"]
+  }
+}
