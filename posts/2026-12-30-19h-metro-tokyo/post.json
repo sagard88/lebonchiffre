@@ -1,0 +1,61 @@
+{
+  "publier_a": "2026-12-30T19:00",
+  "accent": "jaune",
+  "style": "photo",
+  "rubrique": "Métro de Tokyo",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "2 h",
+      "phrase": "d'attente pour 5 minutes dans le premier métro d'Asie",
+      "contexte": "Tokyo, 30 décembre 1927 : la ville découvre son métro.",
+      "image": "affiche.jpg",
+      "cadrage": "20% 50%",
+      "credit": "Affiche : Hisui Sugiura, 1927 (domaine public)",
+      "source": "Japan Experience, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "La queue pour un trajet éclair",
+      "paragraphes": [
+        "Le **30 décembre 1927**, Tokyo ouvre son premier métro, entre les quartiers d'Ueno et d'Asakusa. C'est aussi le premier d'Asie.",
+        "Le succès est tel que les voyageurs doivent souvent patienter **plus de 2 heures** pour un trajet d'environ **5 minutes**.",
+        "À l'entrée, une nouveauté attend les curieux : des **tourniquets automatiques**."
+      ],
+      "source": "Nippon.com, Wikipédia, OldTokyo, ville de Tokyo"
+    },
+    {
+      "type": "image",
+      "image": "rame.jpg",
+      "titre": "L'idée d'un homme revenu de Londres",
+      "texte": "Après avoir vu le métro de Londres, Noritsugu Hayakawa cofonde en 1920 la compagnie qui creusera celui de Tokyo. Ici, la ligne à ses débuts.",
+      "credit": "Photo : auteur inconnu, domaine public",
+      "source": "Wikipédia, Tokyo Metro"
+    },
+    {
+      "type": "chiffres",
+      "titre": "Et aujourd'hui ?",
+      "etiquette": "Depuis 1927",
+      "chiffres": [
+        { "valeur": "2,2 km", "texte": "La longueur du tout premier tronçon, en 1927." },
+        { "valeur": "14 km", "texte": "La longueur actuelle de cette même ligne, devenue la ligne Ginza." },
+        { "valeur": "100 ans", "texte": "L'anniversaire que le métro de Tokyo fêtera le 30 décembre 2027, dans un an jour pour jour." }
+      ],
+      "source": "Tokyo Metro, Wikipédia"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Tokyo Metro, histoire de la compagnie",
+        "Nippon.com et Japan Experience, ligne Ginza",
+        "Wikipedia (en), Ginza Line",
+        "OldTokyo et ville de Tokyo, ouverture de 1927"
+      ],
+      "question": "Et vous, quelle est la plus longue file que vous ayez faite par curiosité ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le 30 décembre 1927, Tokyo ouvrait le premier métro d'Asie : 2,2 km entre Ueno et Asakusa. Il fallait souvent attendre plus de 2 heures pour un trajet d'environ 5 minutes.\n\nCette ligne existe toujours : c'est la ligne Ginza, longue aujourd'hui d'environ 14 km.",
+    "hashtags": ["histoire", "actu", "tokyo", "japon", "metro"]
+  }
+}
