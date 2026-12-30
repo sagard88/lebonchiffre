@@ -1,0 +1,62 @@
+{
+  "publier_a": "2026-12-30T08:00",
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Timbre",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "× 2",
+      "phrase": "Le prix du timbre vert depuis 2018, dès vendredi",
+      "contexte": "Et la lettre met désormais un jour de plus.",
+      "image": "boite.jpg",
+      "cadrage": "72% 40%",
+      "credit": "Photo : Emilius123, CC BY-SA 4.0",
+      "source": "La Poste, Economie Matin"
+    },
+    {
+      "type": "liste",
+      "titre": "Le prix d'un timbre vert, pour une lettre de 20 g",
+      "lignes": [
+        { "gauche": "2017", "droite": "0,73 €" },
+        { "gauche": "2018", "droite": "0,80 €" },
+        { "gauche": "2026", "droite": "1,52 €" },
+        { "gauche": "Vendredi 1er janvier 2027", "droite": "1,67 €", "fort": true }
+      ],
+      "source": "Economie Matin, La Poste"
+    },
+    {
+      "type": "texte",
+      "titre": "Plus cher, et moins rapide",
+      "paragraphes": [
+        "Depuis 2023, la lettre verte arrive en **3 jours** ouvrables, contre 2 auparavant.",
+        "Pour expliquer la nouvelle hausse de vendredi, La Poste met en avant la **baisse continue du courrier** envoyé.",
+        "Le recommandé de 20 g augmente aussi : de 6,11 € à **6,47 €**."
+      ],
+      "source": "La Poste, ICI, Tout sur mes finances"
+    },
+    {
+      "type": "texte",
+      "titre": "Vos anciens carnets restent bons",
+      "paragraphes": [
+        "Un timbre vert **sans prix imprimé**, acheté en carnet avant vendredi, permet toujours d'envoyer une lettre verte après la hausse.",
+        "Acheter son carnet **avant le 1er janvier**, c'est donc payer l'ancien tarif."
+      ],
+      "source": "La Poste, Le Conseil Patrimoine"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "La Poste : tarifs au 1er janvier 2027 et délai de la lettre verte",
+        "ICI et Tout sur mes finances : hausse de 2027",
+        "Economie Matin et Sénat : tarifs de 2017 et 2018",
+        "Le Conseil Patrimoine : validité des carnets"
+      ],
+      "question": "Vous envoyez encore des cartes de vœux par la poste ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Vendredi 1er janvier 2027, le timbre vert passe de 1,52 € à 1,67 €. En 2018, il coûtait 0,80 €.\n\nEntre-temps, en 2023, le délai de la lettre verte est passé de 2 à 3 jours ouvrables. Un carnet sans prix imprimé, acheté avant la hausse, reste valable.",
+    "hashtags": ["timbre", "laposte", "prix", "actu"]
+  }
+}

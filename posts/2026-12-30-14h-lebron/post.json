@@ -1,0 +1,62 @@
+{
+  "publier_a": "2026-12-30T14:00",
+  "accent": "violet",
+  "style": "photo",
+  "rubrique": "LeBron James",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "24",
+      "phrase": "saisons en NBA pour LeBron James, un record",
+      "contexte": "Il a 42 ans ce mercredi 30 décembre.",
+      "image": "lebron.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo (2022) : Erik Drost, CC BY 2.0",
+      "source": "NBA.com, AP"
+    },
+    {
+      "type": "texte",
+      "titre": "Plus de la moitié de sa vie en NBA",
+      "paragraphes": [
+        "LeBron James, basketteur américain, a débuté dans le championnat nord-américain, la NBA, en **2003**, à 18 ans.",
+        "Né le 30 décembre 1984, il y joue sa **24e saison**. Personne n'en avait disputé autant avant lui.",
+        "Il est aussi le **meilleur marqueur** de l'histoire de la NBA."
+      ],
+      "source": "NBA.com, AP, Wikipédia"
+    },
+    {
+      "type": "liste",
+      "titre": "Quatre clubs, et quatre titres de champion",
+      "lignes": [
+        { "gauche": "Cleveland", "droite": "champion en 2016" },
+        { "gauche": "Miami", "droite": "champion en 2012 et 2013" },
+        { "gauche": "Los Angeles Lakers", "droite": "champion en 2020" },
+        { "gauche": "Philadelphie", "droite": "depuis 2026 : vise un 5e", "fort": true }
+      ],
+      "source": "AP, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "À 42 ans, il tient encore son rang",
+      "paragraphes": [
+        "Avec les 76ers de Philadelphie, il tourne cette saison à **18,1 points** et **6,5 passes décisives** par match, sur 24 matchs.",
+        "C'est pourtant moins que lors de sa toute première saison, où il marquait **20,9 points** par match."
+      ],
+      "source": "AP (29 décembre 2026), ESPN"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "NBA.com : record de 24 saisons",
+        "Associated Press, 29 décembre 2026",
+        "ESPN : statistiques de la saison 2026-2027",
+        "Wikipédia : LeBron James"
+      ],
+      "question": "Le voyez-vous jouer encore une 25e saison ?"
+    }
+  ],
+  "legende": {
+    "contexte": "LeBron James fête ses 42 ans ce mercredi 30 décembre, en pleine 24e saison de NBA : un record.\n\nIl a débuté en 2003, à 18 ans, a remporté 4 titres et joue désormais à Philadelphie.",
+    "hashtags": ["lebronjames", "nba", "basket", "record", "actu"]
+  }
+}
