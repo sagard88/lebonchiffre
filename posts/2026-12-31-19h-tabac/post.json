@@ -1,0 +1,76 @@
+{
+  "publier_a": "2026-12-31T19:00",
+  "accent": "vert",
+  "style": "photo",
+  "rubrique": "Tabac",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "5 110 €",
+      "phrase": "Fumer un paquet de Marlboro par jour en 2027",
+      "contexte": "Vendredi 1er janvier, le paquet passe à 14 €.",
+      "image": "cigarettes.jpg",
+      "cadrage": "50% 50%; transform: translateY(-150px) scale(1.12)",
+      "credit": "Photo : Commission européenne, CC BY 4.0",
+      "source": "France 24, arrêté du 25/11/2026"
+    },
+    {
+      "type": "chiffres",
+      "titre": "Ce que ça pèse sur une année",
+      "etiquette": "Le calcul",
+      "chiffres": [
+        {
+          "valeur": "+182,50 €",
+          "texte": "De plus sur l’année qu’à l’ancien prix : le paquet de Marlboro Red passe de 13,50 à 14 €."
+        },
+        {
+          "valeur": "3,4 mois",
+          "texte": "Les 5 110 € représentent plus de trois mois de Smic net (1 501,94 € par mois)."
+        }
+      ],
+      "source": "France 24, Service-Public ; calcul sur 365 jours"
+    },
+    {
+      "type": "texte",
+      "titre": "La plus forte hausse n'est pas pour Marlboro",
+      "etiquette": "En détail",
+      "paragraphes": [
+        "Au 1er janvier 2027, de nombreux paquets de cigarettes augmentent en France.",
+        "Le record : les Sterling SuperKing prennent **1,40 € d'un coup**, de 12,70 à 14,10 €.",
+        "Elles coûtent désormais **plus cher que le Marlboro** à 14 €."
+      ],
+      "source": "France 24, arrêté du 25/11/2026"
+    },
+    {
+      "type": "texte",
+      "titre": "Une résolution pour le 1er janvier ?",
+      "etiquette": "Santé",
+      "paragraphes": [
+        "Le prix n'est pas le seul coût. En France, le tabac a causé environ **68 000 morts en 2023**.",
+        "C'est la première cause de décès que l'on peut éviter.",
+        "Pour arrêter, **Tabac info service**, au **39 89**, permet de parler à un spécialiste et d'être accompagné gratuitement."
+      ],
+      "source": "Santé publique France, France 24"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "France 24 (AFP), 29 décembre 2026",
+        "Arrêté du 25 novembre 2026",
+        "Service-Public : le Smic",
+        "Santé publique France : tabac"
+      ],
+      "question": "Arrêter de fumer : une de vos résolutions pour 2027 ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Dès ce vendredi 1er janvier, le paquet de Marlboro Red passe de 13,50 à 14 €. À un paquet par jour, cela fait 5 110 € sur l'année, au tarif du 1er janvier.\n\nC'est plus de trois mois de Smic net. Pour arrêter, Tabac info service répond au 39 89.",
+    "hashtags": [
+      "tabac",
+      "cigarettes",
+      "pouvoirdachat",
+      "2027",
+      "actu"
+    ]
+  }
+}
