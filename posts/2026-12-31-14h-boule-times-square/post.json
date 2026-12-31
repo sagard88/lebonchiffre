@@ -1,0 +1,62 @@
+{
+  "publier_a": "2026-12-31T14:00",
+  "accent": "rouge",
+  "style": "photo",
+  "rubrique": "Times Square",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "5,6 t",
+      "phrase": "La boule qui descendra ce soir à Times Square",
+      "contexte": "Jeudi 31 décembre : New York compte jusqu'à 2027.",
+      "image": "boule.jpg",
+      "cadrage": "55% 50%; transform: translateY(-200px) scale(1.3)",
+      "credit": "Photo (avril 2026) : User697755, CC0",
+      "source": "Times Square Alliance, CBS"
+    },
+    {
+      "type": "chiffres",
+      "titre": "Une boule de cristal géante",
+      "etiquette": "La boule",
+      "chiffres": [
+        { "valeur": "3,8 m", "texte": "Son diamètre : c'est plus qu'un panier de basket, placé à 3,05 m du sol." },
+        { "valeur": "5 280", "texte": "Le nombre de cristaux et de modules lumineux qui la couvrent." }
+      ],
+      "source": "Times Square Alliance, CBS"
+    },
+    {
+      "type": "texte",
+      "titre": "En 1907, près de 18 fois plus légère",
+      "paragraphes": [
+        "Times Square est une célèbre place de New York. Chaque 31 décembre, une boule lumineuse y descend le long d'un mât pour marquer la nouvelle année.",
+        "La première, en **1907**, était en **fer et en bois**. Elle pesait environ **320 kg** et portait 100 ampoules.",
+        "Elle remplaçait les feux d'artifice, interdits par la ville."
+      ],
+      "source": "Times Square Alliance, CBS, amNewYork"
+    },
+    {
+      "type": "texte",
+      "titre": "À quelle heure la voir depuis la France ?",
+      "paragraphes": [
+        "La descente dure **60 secondes** et s'achève à minuit, heure de New York.",
+        "En France, il sera alors **6 h du matin**, ce vendredi 1er janvier 2027.",
+        "Deux années seulement ont manqué le rendez-vous de la boule : **1942 et 1943**, quand les lumières de la ville étaient atténuées à cause de la guerre."
+      ],
+      "source": "Times Square Alliance, CBS, NBC New York"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Times Square Alliance : histoire de la boule",
+        "CBS News New York : la boule du Nouvel An",
+        "amNewYork : la boule de 1907",
+        "NBC New York : le direct du 31 décembre"
+      ],
+      "question": "Serez-vous encore debout à 6 h pour la voir descendre ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Ce jeudi soir, la boule de Times Square descend pour marquer l'arrivée de 2027. Elle pèse environ 5,6 tonnes, près de 18 fois plus que la première, en 1907.\n\nEn France, il sera 6 h du matin vendredi.",
+    "hashtags": ["timessquare", "newyork", "nouvelan", "2027", "actu"]
+  }
+}

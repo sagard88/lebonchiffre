@@ -1,0 +1,62 @@
+{
+  "publier_a": "2026-12-31T08:00",
+  "accent": "turquoise",
+  "style": "photo",
+  "rubrique": "Nouvel An",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "11 h",
+      "phrase": "Ce jeudi, heure de Paris : Kiribati passe en 2027",
+      "contexte": "13 heures avant nous.",
+      "image": "ile.jpg",
+      "cadrage": "30% 15%",
+      "credit": "Photo : Calvin Smith, CC BY 2.0",
+      "source": "timeanddate, National Geographic"
+    },
+    {
+      "type": "texte",
+      "titre": "Le premier réveillon de la planète",
+      "paragraphes": [
+        "Les Kiribati sont un pays d'îles, au milieu de l'océan Pacifique.",
+        "Sur l'une d'elles, **Kiritimati**, l'horloge a **14 heures d'avance** sur le temps universel. À Paris, il n'est que 11 h ce jeudi quand on y fête 2027.",
+        "Elle entre dans la nouvelle année avant tous les autres lieux du monde."
+      ],
+      "source": "timeanddate, Wikipédia"
+    },
+    {
+      "type": "texte",
+      "titre": "Un pays qui a sauté un jour",
+      "paragraphes": [
+        "Avant 1995, les Kiribati étaient coupées en deux : une partie du pays vivait **un jour après** l'autre.",
+        "Le gouvernement a alors changé l'heure des îles de l'est. Elles sont passées directement **du 30 décembre 1994 au 1er janvier 1995**.",
+        "Résultat : tout le pays partage enfin la même date."
+      ],
+      "source": "National Geographic, Wikipédia"
+    },
+    {
+      "type": "liste",
+      "titre": "Le passage à 2027, à l'heure de Paris",
+      "lignes": [
+        { "gauche": "Kiritimati (Kiribati)", "droite": "jeudi, 11 h", "fort": true },
+        { "gauche": "Paris", "droite": "jeudi à minuit" },
+        { "gauche": "Hawaï", "droite": "vendredi, 11 h" },
+        { "gauche": "Samoa américaines", "droite": "vendredi, 12 h" }
+      ],
+      "source": "timeanddate"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "timeanddate : passage à 2027 dans le monde",
+        "National Geographic : premiers et derniers réveillons",
+        "Wikipédia : l'heure aux Kiribati"
+      ],
+      "question": "Vous préféreriez fêter le Nouvel An en premier ou en dernier ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Ce jeudi 31 décembre, à 11 h à Paris, l'île de Kiritimati, aux Kiribati, passe en 2027. C'est la première au monde.\n\nLes Samoa américaines, parmi les derniers lieux habités, attendront vendredi à 12 h, heure de Paris : 25 heures plus tard.",
+    "hashtags": ["nouvelan", "2027", "kiribati", "actu"]
+  }
+}
