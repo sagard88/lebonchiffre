@@ -1,0 +1,60 @@
+{
+  "accent": "turquoise",
+  "rubrique": "ONU",
+  "style": "photo",
+  "publier_a": "2027-01-01T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "59 jours",
+      "phrase": "Le mandat de la première femme à diriger l'ONU",
+      "contexte": "Depuis ce 1er janvier 2027. Et elle ne pourra pas rester.",
+      "image": "pollard.jpg",
+      "cadrage": "50% 10%; transform: translateY(-7%)",
+      "credit": "Photo 2025 : Dean Calma / AIEA, CC BY 4.0",
+      "source": "ONU Info"
+    },
+    {
+      "type": "texte",
+      "titre": "Pour la première fois, une femme à la tête de l'ONU",
+      "paragraphes": [
+        "**Catherine Pollard**, du Guyana, dirige l'Organisation des Nations unies depuis ce vendredi 1er janvier 2027.",
+        "Mais seulement **par intérim** : son mandat va jusqu'au 28 février, le temps de trouver un vrai successeur à António Guterres.",
+        "Et le texte qui la nomme est clair : elle **ne peut pas être candidate** au poste définitif."
+      ],
+      "source": "ONU Info, Time"
+    },
+    {
+      "type": "image",
+      "titre": "Pourquoi une intérimaire ?",
+      "texte": "Les grandes puissances ne s'accordent sur aucun nom. Le Conseil de sécurité a fait 11 votes d'essai depuis juillet, sans résultat. Une direction par intérim, c'est une première depuis 1961.",
+      "image": "siege.jpg",
+      "cadrage": "30% 50%",
+      "credit": "Siège de l'ONU, New York. Photo : Nanagrams, CC BY-SA 4.0",
+      "source": "ONU Info, AP, Time"
+    },
+    {
+      "type": "texte",
+      "titre": "Qui est Catherine Pollard ?",
+      "paragraphes": [
+        "Ce n'est pas une responsable politique : elle travaille à l'ONU **depuis 1989**, soit environ 37 ans de maison.",
+        "Depuis 2019, elle y était secrétaire générale adjointe chargée de la **gestion** de l'organisation.",
+        "Le 28 février est la fin prévue de son mandat. D'ici là, le Conseil de sécurité doit enfin **s'entendre sur un nom**."
+      ],
+      "source": "ONU Info, Time, AP"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "ONU Info, décembre 2026",
+        "Associated Press, décembre 2026",
+        "Time, 24 décembre 2026"
+      ],
+      "question": "Une femme à ce poste pour de bon : oui ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Depuis ce 1er janvier 2027, la Guyanienne Catherine Pollard est la première femme à diriger l'ONU. Mais c'est un intérim : son mandat s'arrête le 28 février et elle ne peut pas être candidate à la suite.\n\nEn cause : les grandes puissances n'arrivent pas à s'entendre sur le successeur d'António Guterres.",
+    "hashtags": ["onu", "actu", "monde", "catherinepollard"]
+  }
+}
