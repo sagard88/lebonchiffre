@@ -1,0 +1,65 @@
+{
+  "publier_a": "2027-01-01T14:00",
+  "accent": "jaune",
+  "style": "photo",
+  "rubrique": "Francs",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "55 M",
+      "phrase": "De billets en francs jamais échangés contre des euros",
+      "contexte": "Ce 1er janvier, l'euro en poche fête ses 25 ans.",
+      "image": "billet.jpg",
+      "cadrage": "50% 50%; object-fit: contain; transform: translateY(-170px)",
+      "credit": "Photo : Banque de France, domaine public",
+      "source": "Banque de France"
+    },
+    {
+      "type": "texte",
+      "titre": "Dix ans pour les rapporter",
+      "paragraphes": [
+        "Les pièces et billets en euros sont arrivés le **1er janvier 2002**.",
+        "Les Français pouvaient ensuite échanger leurs derniers billets en francs à la Banque de France jusqu'au **17 février 2012**.",
+        "À cette date, **55 millions de billets** de la dernière série manquaient à l'appel. Ils ne valent plus rien au guichet."
+      ],
+      "source": "Banque de France, bulletin n° 242 (2022)"
+    },
+    {
+      "type": "image",
+      "titre": "La dernière série de billets",
+      "image": "serie.png",
+      "cadrage": "50% 50%; object-fit: contain",
+      "credit": "Image : Enrico van Leeuwen, CC BY-SA 4.0",
+      "texte": "Marie et Pierre Curie, Gustave Eiffel, Paul Cézanne, Antoine de Saint-Exupéry : des visages de ces billets en francs.",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "type": "chiffres",
+      "titre": "Et l'argent, il est passé où ?",
+      "chiffres": [
+        {
+          "valeur": "526 M €",
+          "texte": "La valeur des 55 millions de billets non échangés. La loi prévoit que cette somme revient à l'État."
+        },
+        {
+          "valeur": "10 ans",
+          "texte": "Le temps laissé aux Français, de 2002 à 2012, pour échanger leurs derniers billets."
+        }
+      ],
+      "source": "Banque de France, The Connexion"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Banque de France, bulletin n° 242/2, 2022",
+        "Assemblée nationale : question écrite sur les francs non échangés",
+        "The Connexion : francs non échangés, 2012"
+      ],
+      "question": "Avez-vous encore des francs au fond d'un tiroir ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Il y a 25 ans, le 1er janvier 2002, les billets et pièces en euros arrivaient. Au 17 février 2012, dernier jour pour les échanger, 55 millions de billets en francs de la dernière série n'avaient pas été rapportés.\n\nIls représentaient 526 millions d'euros, une somme revenue à l'État.",
+    "hashtags": ["euro", "franc", "argent", "histoire", "actu"]
+  }
+}

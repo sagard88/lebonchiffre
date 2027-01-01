@@ -1,0 +1,63 @@
+{
+  "publier_a": "2027-01-01T08:00",
+  "accent": "violet",
+  "style": "photo",
+  "rubrique": "Cinéma",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "95 ans",
+      "phrase": "Après ce délai, le film Frankenstein est à tous",
+      "contexte": "Ce vendredi 1er janvier, aux États-Unis.",
+      "image": "frankenstein.jpg",
+      "cadrage": "50% 0%",
+      "credit": "Photo : Universal Studios, domaine public",
+      "source": "Smithsonian, ABC"
+    },
+    {
+      "type": "texte",
+      "titre": "Le monstre de 1931 sort du coffre",
+      "paragraphes": [
+        "Aux États-Unis, un film de 1931 est protégé pendant **95 ans**. Ce délai vient d'expirer.",
+        "Depuis ce 1er janvier 2027, chacun peut y **copier, partager et réutiliser** le « Frankenstein » avec Boris Karloff, sans payer de droits.",
+        "Le célèbre cri « **It's alive!** » (« Il est vivant ! ») vient de ce film, pas du roman de Mary Shelley."
+      ],
+      "source": "Smithsonian, ABC, Duke University"
+    },
+    {
+      "type": "liste",
+      "titre": "Aussi libres aux États-Unis ce matin",
+      "lignes": [
+        { "gauche": "Film", "droite": "« Dracula », avec Bela Lugosi", "fort": true },
+        { "gauche": "Film", "droite": "« Les Lumières de la ville », de Chaplin" },
+        { "gauche": "Film", "droite": "« Docteur Jekyll et M. Hyde »" },
+        { "gauche": "Chanson", "droite": "« As Time Goes By »" },
+        { "gauche": "Roman", "droite": "« Les Vagues », de Virginia Woolf" }
+      ],
+      "source": "Smithsonian, ABC : œuvres de 1931"
+    },
+    {
+      "type": "texte",
+      "titre": "Attention, tout n'est pas libre",
+      "paragraphes": [
+        "Seul le **film de 1931** entre dans le domaine public. Les nouveautés ajoutées par les suites et les remakes peuvent rester protégées.",
+        "Le roman « Frankenstein », écrit au XIXe siècle, était **déjà libre** depuis longtemps.",
+        "Cette règle est américaine : en France, le droit d'auteur se calcule autrement."
+      ],
+      "source": "Duke University, Smithsonian"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Smithsonian Magazine, décembre 2026",
+        "ABC7, « Dracula » et « Frankenstein »",
+        "Duke University, domaine public 2027"
+      ],
+      "question": "Que feriez-vous du monstre de Frankenstein ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Ce 1er janvier 2027, le film « Frankenstein » de 1931, avec Boris Karloff, entre dans le domaine public aux États-Unis, 95 ans après sa sortie. « Dracula », avec Bela Lugosi, aussi.\n\nSeuls les films de 1931 sont concernés : les ajouts des suites et des remakes peuvent rester protégés.",
+    "hashtags": ["frankenstein", "cinema", "domainepublic", "dracula", "actu"]
+  }
+}
