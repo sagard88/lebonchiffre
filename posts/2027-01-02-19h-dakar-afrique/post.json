@@ -1,0 +1,73 @@
+{
+  "accent": "rouge",
+  "rubrique": "Rallye Dakar",
+  "style": "photo",
+  "publier_a": "2027-01-02T19:00",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "20 ans",
+      "phrase": "D'absence : le Dakar revient en Afrique le 9 janvier",
+      "contexte": "Mais sans passer par la ville de Dakar.",
+      "image": "buggy.jpg",
+      "cadrage": "50% 50%; transform: translateY(-18%) scale(1.12)",
+      "credit": "Photo d'archive (2021) : EKSRX, CC BY 2.0",
+      "source": "RTBF, Le360"
+    },
+    {
+      "type": "texte",
+      "titre": "Le rallye Dakar retrouve l'Afrique",
+      "paragraphes": [
+        "La 49e édition de ce célèbre rallye-raid se court du **9 au 23 janvier 2027**, entre le Portugal et le Maroc.",
+        "Elle devait avoir lieu en **Arabie saoudite**. Fin octobre 2026, les organisateurs y ont renoncé, sur fond de tensions au Moyen-Orient.",
+        "La parenthèse est annoncée comme exceptionnelle : la 50e édition, en 2028, doit retourner en Arabie saoudite."
+      ],
+      "source": "RTBF, Le360"
+    },
+    {
+      "type": "image",
+      "titre": "2007, la dernière fois",
+      "texte": "Cette année-là, le rallye partait de Lisbonne, au Portugal, et rejoignait Dakar, au Sénégal. Il passait déjà par le Maroc. Depuis, plus aucune édition ne s'était courue en Afrique.",
+      "image": "lisbonne.jpg",
+      "cadrage": "50% 20%",
+      "credit": "Départ de Lisbonne, 2007. Photo : Jhuefilms, CC BY-SA 3.0",
+      "source": "Wikipédia (édition 2007)"
+    },
+    {
+      "type": "liste",
+      "titre": "Où est passé le Dakar ?",
+      "lignes": [
+        { "gauche": "2007", "droite": "Du Portugal au Sénégal" },
+        { "gauche": "2008", "droite": "Annulé : menaces terroristes" },
+        { "gauche": "2009-2019", "droite": "En Amérique du Sud" },
+        { "gauche": "2020-2026", "droite": "En Arabie saoudite" },
+        { "gauche": "2027", "droite": "Au Portugal et au Maroc", "fort": true }
+      ],
+      "source": "Le360, Wikipédia, Moto-Net"
+    },
+    {
+      "type": "texte",
+      "titre": "Ce qui attend les pilotes en 2027",
+      "paragraphes": [
+        "Un départ dans l'**Algarve**, au sud du Portugal, puis onze étapes à travers le Maroc et une arrivée à **Marrakech**.",
+        "Au total, **7 824 km**, dont 4 341 km chronométrés. Le reste sert à rejoindre les départs et les bivouacs."
+      ],
+      "source": "Le360, Africa Radio"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "RTBF, 30 octobre 2026",
+        "Le360 Sport, 2026",
+        "Africa Radio, 2026",
+        "Wikipédia, Rallye Dakar 2007",
+        "Moto-Net, annulation du Dakar 2008"
+      ],
+      "question": "Le Dakar devrait-il rester en Afrique ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Le rallye Dakar n'avait plus roulé en Afrique depuis 2007. Il y revient du 9 au 23 janvier 2027, entre le Portugal et le Maroc, après avoir renoncé à l'Arabie saoudite.\n\nAprès une édition 2008 annulée, il était parti en Amérique du Sud, puis en Arabie saoudite. Et la ville de Dakar ne sera toujours pas au programme.",
+    "hashtags": ["dakar", "actu", "rallye", "maroc", "sportauto"]
+  }
+}
