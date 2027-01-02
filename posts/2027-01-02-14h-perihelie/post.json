@@ -1,0 +1,58 @@
+{
+  "publier_a": "2027-01-02T14:00",
+  "accent": "orange",
+  "style": "photo",
+  "rubrique": "Soleil",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "5 M km",
+      "phrase": "La Terre est plus près du Soleil qu'en juillet",
+      "contexte": "Au plus près dans la nuit du 2 au 3 janvier.",
+      "image": "soleil.jpg",
+      "cadrage": "42% 50%; transform: translateY(-17%)",
+      "credit": "Soleil vu de la station spatiale, 2026. Photo : NASA",
+      "source": "EarthSky, timeanddate"
+    },
+    {
+      "type": "liste",
+      "titre": "La distance entre la Terre et le Soleil en 2027",
+      "lignes": [
+        { "gauche": "3 janvier", "droite": "147,1 millions de km", "fort": true },
+        { "gauche": "5 juillet", "droite": "152,1 millions de km" }
+      ],
+      "source": "timeanddate, EarthSky"
+    },
+    {
+      "type": "image",
+      "titre": "Alors pourquoi a-t-on froid ?",
+      "texte": "Ce n'est pas la distance qui fait les saisons, mais l'inclinaison de la Terre. En janvier, le nord penche à l'opposé du Soleil : ses rayons arrivent de biais.",
+      "image": "soleil2.jpg",
+      "cadrage": "35% 45%",
+      "credit": "Photo : Kevin M. Gill (ISS, 2026), CC BY 4.0",
+      "source": "EarthSky"
+    },
+    {
+      "type": "texte",
+      "titre": "Notre hiver est le plus court",
+      "paragraphes": [
+        "Près du Soleil, la Terre file plus vite : environ **30,3 km par seconde**, soit 1 km/s de plus qu'en juillet.",
+        "Résultat : dans l'hémisphère nord, l'hiver dure **presque 5 jours de moins** que l'été.",
+        "Le point le plus proche sera atteint dans la nuit de samedi 2 à dimanche 3 janvier, **vers 3 h 30**, heure de Paris."
+      ],
+      "source": "EarthSky, timeanddate"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "timeanddate : périhélie et aphélie 2027",
+        "EarthSky : la Terre au plus près du Soleil en janvier"
+      ],
+      "question": "Vous le saviez, qu'on est plus près en hiver ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Dans la nuit de samedi 2 à dimanche 3 janvier 2027, la Terre passe au plus près du Soleil : 147,1 millions de km, soit 5 millions de moins que début juillet.\n\nS'il fait froid, c'est à cause de l'inclinaison de la Terre, pas de la distance.",
+    "hashtags": ["soleil", "espace", "science", "hiver", "actu"]
+  }
+}

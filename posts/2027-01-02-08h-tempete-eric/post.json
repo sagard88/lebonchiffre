@@ -1,0 +1,60 @@
+{
+  "publier_a": "2027-01-02T08:00",
+  "accent": "bleu",
+  "style": "photo",
+  "rubrique": "Tempête Éric",
+  "pages": [
+    {
+      "type": "couverture",
+      "chiffre": "× 10",
+      "phrase": "Les foyers sans courant, multipliés en 8 heures",
+      "contexte": "Vendredi 1er janvier, pendant la tempête Éric.",
+      "image": "vagues.jpg",
+      "cadrage": "45% 50%; transform: translateY(-22%)",
+      "credit": "Archive : Ouessant, 2016. Photo : D. Schwartz, CC BY 3.0",
+      "source": "Enedis"
+    },
+    {
+      "type": "liste",
+      "titre": "Vendredi 1er janvier : les foyers privés d'électricité en France",
+      "lignes": [
+        { "gauche": "À 11 h", "droite": "52 000 foyers" },
+        { "gauche": "À 15 h", "droite": "400 000 foyers" },
+        { "gauche": "À 19 h", "droite": "550 000 foyers", "fort": true }
+      ],
+      "source": "Enedis, ICI, Euronews"
+    },
+    {
+      "type": "image",
+      "titre": "Un fil à terre ? N'y touchez jamais",
+      "texte": "Ni au câble, ni à ce qui le touche. En cas d'urgence, Enedis répond au 09 72 67 50, suivi des deux chiffres de votre département.",
+      "image": "ligne.jpg",
+      "cadrage": "38% 50%",
+      "credit": "Archive : Texas, 2008. Photo : Liz Roll / FEMA, domaine public",
+      "source": "Enedis"
+    },
+    {
+      "type": "texte",
+      "titre": "Des vents à 140 km/h",
+      "paragraphes": [
+        "Vendredi matin, la tempête Éric a soufflé jusqu'à **140 km/h** dans le Finistère.",
+        "Pour réparer les lignes, Enedis et ses prestataires ont préparé plus de **1 500 techniciens**.",
+        "Les chiffres de ce post datent de **vendredi soir** : la situation a pu évoluer depuis."
+      ],
+      "source": "ICI, Enedis"
+    },
+    {
+      "type": "fin",
+      "sources": [
+        "Enedis : point de situation du 1er janvier 2027, 19 h",
+        "ICI : direct tempête Éric, 1er janvier 2027",
+        "Euronews et Tendance Ouest, 1er janvier 2027"
+      ],
+      "question": "Et chez vous, le courant a-t-il tenu ?"
+    }
+  ],
+  "legende": {
+    "contexte": "Vendredi 1er janvier 2027, la tempête Éric a privé de courant 52 000 foyers à 11 h, puis 550 000 à 19 h, selon Enedis. Plus de dix fois plus en 8 heures.\n\nSi vous voyez un fil tombé à terre, ne le touchez pas. Enedis répond au 09 72 67 50 suivi des deux chiffres de votre département.",
+    "hashtags": ["tempeteeric", "meteo", "electricite", "actu"]
+  }
+}
